@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { CalendarClock } from 'lucide-react'
-import { clampedDate, shiftPayday, today, WEEKEND_SHIFTS } from '../lib/utils'
+import { clampedDate, shiftPayday, today, WEEKEND_SHIFTS, intlLocale } from '../lib/utils'
 import { Collapse } from './Collapse'
 import { Toggle } from './SettingsShared'
 import { switchProps } from '../lib/a11y'
@@ -27,8 +27,8 @@ function nextWeekendPayday({ freq, day1, day2, value }) {
 // `subtitleKey`/`exampleKey`: textos del subtítulo y de la línea de ejemplo (personal: "cobras el…";
 // espacio: "el periodo empieza el…").
 export function WeekendShiftField({ freq, day1, day2, value, onChange, variant = 'card', exampleKey = 'settingsCobro.weekend.example', subtitleKey = 'settingsCobro.weekend.subtitle' }) {
-  const { t, i18n } = useTranslation()
-  const locale = i18n.language?.startsWith('en') ? 'en-US' : 'es-MX'
+  const { t } = useTranslation()
+  const locale = intlLocale()
   const mode = WEEKEND_SHIFTS.includes(value) ? value : null
   const ex = mode ? nextWeekendPayday({ freq, day1, day2, value: mode }) : null
   const fmtDay = d => d.toLocaleDateString(locale, { day: 'numeric', month: 'short' }).replace('.', '')

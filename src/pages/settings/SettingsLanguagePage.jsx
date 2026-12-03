@@ -10,8 +10,8 @@ import styles from './SettingsLanguagePage.module.css'
 
 // Sub-página «Idioma» (v0.9.977, mockup aprobado; antes era una hoja en
 // móvil y una sección solo de escritorio). Aplica al tocar una opción.
-const SUB = { system: 'systemSub', es: 'esSub', en: 'enSub' }
-const MARK = { system: null, es: 'ES', en: 'EN' }
+const SUB = { system: 'systemSub', es: 'esSub', en: 'enSub', pt: 'ptSub' }
+const MARK = { system: null, es: 'ES', en: 'EN', pt: 'PT' }
 
 export function SettingsLanguagePage({ profile, onUpdate, onBack, slideClass }) {
   const { t } = useTranslation()

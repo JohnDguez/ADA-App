@@ -23,6 +23,7 @@
 
 import { useEffect, useSyncExternalStore } from 'react'
 import i18n from '../i18n'
+import { intlLocale } from './utils'
 import { apiUrl } from './apiUrl'
 import { isAndroidBilling, getPlayCatalog } from './playBilling'
 
@@ -68,7 +69,7 @@ function emit() {
 export function formatPrice(amount, currency) {
   const whole = Math.abs(amount % 1) < 0.005
   try {
-    return new Intl.NumberFormat(i18n.language === 'en' ? 'en-US' : 'es-MX', {
+    return new Intl.NumberFormat(intlLocale(), {
       style: 'currency',
       currency,
       currencyDisplay: 'narrowSymbol',

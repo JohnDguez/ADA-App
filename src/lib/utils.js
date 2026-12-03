@@ -30,7 +30,7 @@ export const WEEKDAYS_SHORT = ['Dom','Lun','Mar','Mié','Jue','Vie','Sáb']
 // calzar con el estilo que ya tenía la app; inglés ya viene capitalizado
 // (no le hace nada distinto, cap() es no-op ahí).
 function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1) }
-export function intlLocale() { return i18n.language === 'en' ? 'en-US' : 'es-MX' }
+export function intlLocale() { return i18n.language === 'en' ? 'en-US' : i18n.language === 'pt' ? 'pt-BR' : 'es-MX' }
 
 function buildWeekdayNames(format) {
   const locale = intlLocale()

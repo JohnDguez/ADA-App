@@ -200,7 +200,8 @@
       "title": "Idioma",
       "system": "Sistema",
       "spanish": "Español",
-      "english": "English"
+      "english": "English",
+      "portuguese": "Português"
     },
     "toast": {
       "emptyName": "Escribe un nombre",
@@ -2879,7 +2880,8 @@
     "description": "Elige el idioma de LunaPay. El cambio se aplica al instante.",
     "systemSub": "Usa el idioma de tu dispositivo",
     "esSub": "Interfaz en español",
-    "enSub": "Interfaz en inglés"
+    "enSub": "Interfaz en inglés",
+    "ptSub": "Interfaz en portugués"
   },
   "notifOffNotice": {
     "title": "Notificaciones desactivadas",

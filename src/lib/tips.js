@@ -96,7 +96,7 @@ export function tipContent(tip, t) {
       action: tip.action ? t(`tips.${tip.id}.action`, { defaultValue: '' }) : '',
     }
   }
-  const lang = (i18n.language || 'es').startsWith('en') ? 'en' : 'es'
+  const lang = (i18n.language || 'es').startsWith('en') ? 'en' : 'es' // pt cae en es (tips remotos sin pt)
   const c = tip[lang]
   const d = tip.es
   return { title: c.title || d.title, text: c.text || d.text, action: tip.action ? (c.action || d.action) : '' }

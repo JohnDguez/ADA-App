@@ -27,6 +27,14 @@ describe('reglas del proyecto', () => {
     expect({ onlyEs, onlyEn }).toEqual({ onlyEs: [], onlyEn: [] })
   })
 
+  it('pt.json tiene exactamente las mismas claves que es.json', () => {
+    const es = flatKeys(JSON.parse(readFileSync(join(root, 'src/i18n/es.json'), 'utf8')))
+    const pt = flatKeys(JSON.parse(readFileSync(join(root, 'src/i18n/pt.json'), 'utf8')))
+    const onlyEs = es.filter(k => !pt.includes(k))
+    const onlyPt = pt.filter(k => !es.includes(k))
+    expect({ onlyEs, onlyPt }).toEqual({ onlyEs: [], onlyPt: [] })
+  })
+
   it('los textos de la interfaz en español no usan lenguaje informal ni mexicanismos (Regla 51)', () => {
     const es = JSON.parse(readFileSync(join(root, 'src/i18n/es.json'), 'utf8'))
     const flat = (o, p = '') => Object.entries(o).flatMap(([k, v]) =>

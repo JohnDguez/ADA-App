@@ -15,6 +15,7 @@ export function useLanguageOptions() {
     { id: 'system', label: t('settingsAccount.languageModal.system') },
     { id: 'es',     label: t('settingsAccount.languageModal.spanish') },
     { id: 'en',     label: t('settingsAccount.languageModal.english') },
+    { id: 'pt',     label: t('settingsAccount.languageModal.portuguese') },
   ]
 }
 

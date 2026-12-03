@@ -1,0 +1,3203 @@
+{
+  "buttons": {
+    "understood": "Entendi",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "accept": "Aceitar",
+    "close": "Fechar",
+    "edit": "Editar",
+    "back": "Voltar",
+    "undo": "Desfazer",
+    "showPassword": "Mostrar senha",
+    "hidePassword": "Ocultar senha",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "markPaid": "Marcar como pago",
+    "markUnpaid": "Desmarcar pagamento",
+    "options": "Opções",
+    "colorN": "Cor {{n}}",
+    "avatarN": "Avatar {{n}}",
+    "profilePhoto": "Sua foto de perfil"
+  },
+  "confirmExit": {
+    "title": "Fechar o LunaPay?",
+    "description": "O app será fechado.",
+    "exit": "Fechar",
+    "stay": "Cancelar",
+    "pressBack": "Pressione voltar mais uma vez para sair"
+  },
+  "confirmClose": {
+    "title": "Descartar alterações",
+    "description": "Você tem informações não salvas. Se fechar, elas serão perdidas.",
+    "discard": "Descartar",
+    "keepEditing": "Continuar editando"
+  },
+  "frequency": {
+    "weekly": "Semanal",
+    "biweekly": "Quinzenal",
+    "monthly": "Mensal",
+    "bimonthly": "Bimestral",
+    "quarterly": "Trimestral",
+    "semiannual": "Semestral",
+    "annual": "Anual"
+  },
+  "theme": {
+    "system": "Sistema",
+    "light": "Claro",
+    "dark": "Escuro"
+  },
+  "settingsPage": {
+    "title": "Perfil",
+    "feedbackLabel": "Envie seu feedback",
+    "menu": {
+      "account": "Conta",
+      "categories": "Categorias",
+      "cobro": "Período de recebimento e renda",
+      "notifications": "Notificações",
+      "appearance": "Aparência",
+      "sharedSpace": "Espaço Compartilhado",
+      "subscription": "Minha assinatura",
+      "getPremium": "Obter Premium",
+      "export": "Exportar dados",
+      "cards": "Meus cartões",
+      "import": "Importar dados"
+    },
+    "premiumBadge": "Conta Premium",
+    "tutorialAgain": "Ver o tutorial novamente",
+    "logout": "Sair",
+    "avatarModal": {
+      "title": "Foto de perfil",
+      "upload": "Enviar foto",
+      "chooseAvatar": "Escolher avatar",
+      "subtitle": "Envie uma foto sua ou escolha um dos avatares",
+      "uploadHint": "JPG, PNG ou WebP · máx. 2 MB"
+    },
+    "galleryModal": {
+      "title": "Escolher avatar"
+    },
+    "toast": {
+      "uploadError": "Erro ao enviar a imagem",
+      "photoUpdated": "Foto atualizada",
+      "avatarUpdateError": "Erro ao atualizar o avatar",
+      "avatarUpdated": "Avatar atualizado"
+    },
+    "sections": {
+      "money": "Seu dinheiro",
+      "preferences": "Preferências",
+      "accountData": "Conta e dados",
+      "help": "Ajuda"
+    },
+    "subtitle": "Gerencie sua conta e suas preferências.",
+    "subscriptionActive": "Premium ativo",
+    "manage": "Gerenciar",
+    "getPremiumSub": "Desbloqueie todas as funções",
+    "seePlans": "Ver planos",
+    "headTitle": "Configurações"
+  },
+  "settingsSubscription": {
+    "title": "Minha assinatura",
+    "description": "Consulte seu plano, troque de plano ou cancele sua assinatura Premium.",
+    "loading": "Carregando sua assinatura…",
+    "noSubscription": "Não encontramos uma assinatura associada à sua conta.",
+    "managedByGooglePlay": "Sua assinatura é gerenciada pela Google Play Store, não por aqui.",
+    "openPlayStore": "Abrir assinaturas do Google Play",
+    "adminGranted": "Você tem acesso ao Premium concedido pelo administrador.",
+    "viewPlans": "Ver planos",
+    "currentPlan": "Plano atual",
+    "renewsOn": "Renova em {{date}}",
+    "willCancelOn": "Será cancelada em {{date}}. Você mantém o Premium até essa data.",
+    "saveYear": "Você economiza {{amount}} por ano",
+    "switchTo": "Mudar para o plano {{plan}}",
+    "cancelButton": "Cancelar assinatura",
+    "reactivateButton": "Reativar assinatura",
+    "processing": "Processando…",
+    "keepButton": "Não, manter",
+    "pendingCancelText": "Sua assinatura será cancelada em {{date}}. Você mantém o Premium até essa data.",
+    "cancelModal": {
+      "title": "Cancelar assinatura",
+      "description": "Você mantém o Premium até {{date}}. Depois dessa data perderá o acesso, mas pode reativar antes se mudar de ideia.",
+      "confirm": "Sim, cancelar"
+    },
+    "switchModal": {
+      "title": "Mudar para o plano {{plan}}",
+      "description": "O ajuste aparece proporcional na sua próxima fatura — nada é cobrado nem reembolsado de imediato.",
+      "confirm": "Sim, mudar de plano"
+    },
+    "toast": {
+      "canceled": "Sua assinatura será cancelada ao final do período atual",
+      "reactivated": "Sua assinatura foi reativada",
+      "planChanged": "Seu plano foi atualizado",
+      "genericError": "Não foi possível concluir a ação. Tente novamente."
+    },
+    "desk": {
+      "changePlan": "Mudar de plano",
+      "changeNote": "A mudança vale a partir da sua próxima renovação.",
+      "cancelTitle": "Cancelar",
+      "cancelNote": "Você mantém o Premium até {{date}}. Depois passa para o plano gratuito."
+    },
+    "mobile": {
+      "plan": "Plano",
+      "adminTitle": "Premium pelo administrador",
+      "adminSub": "Acesso concedido, sem cobranças",
+      "playTitle": "Gerenciado no Google Play",
+      "playSub": "Sua assinatura não pode ser editada por aqui",
+      "reactivateSub": "Renova automaticamente de novo"
+    },
+    "includesTitle": "O que seu plano inclui",
+    "planName": "Premium {{plan}}",
+    "saveShort": "Economize {{amount}}"
+  },
+  "settingsAccount": {
+    "title": "Conta",
+    "description": "Atualize suas informações pessoais, proteja o acesso à sua conta ou exclua-a se não precisar mais dela.",
+    "row": {
+      "name": "Nome",
+      "account": "Conta",
+      "google": "Google",
+      "email": "E-mail",
+      "password": "Senha",
+      "language": "Idioma"
+    },
+    "dangerZone": {
+      "label": "Zona de perigo",
+      "deleteDataTitle": "Apagar meus dados",
+      "deleteDataSubtitle": "Apaga seus pagamentos e rendas. Sua conta permanece.",
+      "deleteAccountTitle": "Excluir minha conta",
+      "deleteAccountSubtitle": "Exclui sua conta e tudo o que há nela. Não pode ser desfeito.",
+      "deleteDataBtn": "Apagar dados",
+      "deleteAccountBtn": "Excluir conta"
+    },
+    "dangerModal": {
+      "titleData": "Excluir todos os dados",
+      "titleAccount": "Excluir conta",
+      "descriptionData": "Esta ação excluirá todos os seus pagamentos e rendas permanentemente. Sua conta continuará ativa. Esta ação não pode ser desfeita.",
+      "descriptionAccount": "Esta ação excluirá sua conta e todos os seus dados permanentemente. Você não poderá recuperá-los. Esta ação não pode ser desfeita.",
+      "confirmLabel": "Confirme com sua senha",
+      "verifying": "Verificando…",
+      "deleteDataButton": "Excluir todos os meus dados",
+      "deleteAccountButton": "Excluir minha conta"
+    },
+    "editModal": {
+      "titleName": "Editar nome",
+      "titleEmail": "Alterar e-mail",
+      "titlePassword": "Alterar senha",
+      "resetLinkSent": "Enviamos um link para {{email}}",
+      "nameLabel": "Nome",
+      "emailLabel": "Novo e-mail",
+      "currentPasswordLabel": "Senha atual",
+      "forgotPassword": "Esqueceu sua senha?",
+      "newPasswordLabel": "Nova senha",
+      "confirmPasswordLabel": "Confirmar nova senha",
+      "requirementLength": "Mínimo de 8 caracteres",
+      "requirementUppercase": "Pelo menos uma letra maiúscula",
+      "requirementNumber": "Pelo menos um número",
+      "requirementSymbol": "Pelo menos um símbolo especial (!@#$...)",
+      "passwordMismatch": "As senhas não coincidem",
+      "saving": "Salvando…"
+    },
+    "languageModal": {
+      "title": "Idioma",
+      "system": "Sistema",
+      "spanish": "Español",
+      "english": "English",
+      "portuguese": "Português"
+    },
+    "toast": {
+      "emptyName": "Digite um nome",
+      "emptyEmail": "Digite um e-mail",
+      "nameUpdated": "Nome atualizado",
+      "emailUpdated": "E-mail atualizado — verifique sua caixa de entrada",
+      "currentPasswordRequired": "Digite sua senha atual",
+      "passwordRequirementsNotMet": "A nova senha não atende aos requisitos",
+      "passwordUpdated": "Senha atualizada",
+      "wrongCurrentPassword": "Senha atual incorreta",
+      "confirmPasswordRequired": "Digite sua senha para confirmar",
+      "wrongPassword": "Senha incorreta",
+      "deleteDataError": "Erro ao excluir os dados",
+      "allDataDeleted": "Todos os seus dados foram excluídos",
+      "deleteAccountError": "Erro ao excluir a conta",
+      "languageUpdated": "Idioma atualizado"
+    },
+    "subscriptionBlock": {
+      "title": "Primeiro cancele sua assinatura",
+      "descriptionStripe": "Para excluir sua conta, cancele antes sua assinatura em Configurações → Assinatura. Assim você não será cobrado novamente. Seu acesso Premium continua até o fim do período pago.",
+      "descriptionTrial": "Para excluir sua conta, cancele antes seu período de teste em Configurações → Assinatura. Se não cancelar, a primeira cobrança será feita ao terminar o teste.",
+      "descriptionPlay": "Sua assinatura é cobrada pelo Google Play e só pode ser cancelada lá: Play Store → Pagamentos e assinaturas. Cancele e volte para excluir sua conta.",
+      "plan_monthly": "LunaPay Premium · Mensal",
+      "plan_annual": "LunaPay Premium · Anual",
+      "planGeneric": "LunaPay Premium",
+      "planTrial": "LunaPay Premium · Teste grátis",
+      "planPlay": "LunaPay Premium · Google Play",
+      "renewsOn": "Renova em {{date}}",
+      "trialEnds": "Termina em {{date}}",
+      "stripeManaged": "Gerenciada em Configurações → Assinatura",
+      "playManaged": "Gerenciada na Play Store",
+      "goSubscription": "Ir para Assinatura",
+      "openPlay": "Abrir o Google Play",
+      "understood": "Entendi"
+    },
+    "tablet": {
+      "profile": "Perfil",
+      "security": "Segurança"
+    },
+    "desk": {
+      "freePlan": "Plano gratuito",
+      "yourData": "Seus dados",
+      "edit": "Editar",
+      "changePhoto": "Alterar foto",
+      "uploading": "Enviando…",
+      "change": "Alterar"
+    }
+  },
+  "settingsCobro": {
+    "title": "Período de recebimento e renda",
+    "description": "Defina de quanto em quanto tempo você recebe e quanto ganha, para que seu disponível seja exato.",
+    "periodSection": "Período de recebimento",
+    "frequencyLabel": "Frequência",
+    "payDayLabel": "Dia de recebimento",
+    "payDaysLabel": "Dias de recebimento",
+    "daysPickHelp": "Toque no primeiro dia e depois no segundo.",
+    "daysPair": "{{a}} e {{b}}",
+    "daysSummary": "Dias {{a}} e {{b}}",
+    "daysChoose": "Escolher dias",
+    "otherOption": "Personalizado",
+    "day1Label": "Dia 1 (1–31)",
+    "day2Label": "Dia 2 (1–31)",
+    "day1Placeholder": "ex.: 13",
+    "day2Placeholder": "ex.: 28",
+    "monthlyPlaceholder": "ex.: 5",
+    "monthlyHelperPrefix": "Seu período de recebimento começa no dia",
+    "monthlyHelperSuffix": "de cada mês.",
+    "currencyLabel": "Moeda",
+    "incomeSection": "Renda por período",
+    "incomeLabel": "Renda por período",
+    "incomeSubtitle": "Ative para ver alertas de orçamento",
+    "amountLabel": "Valor",
+    "toast": {
+      "invalidAmount": "Digite um valor válido",
+      "salaryUpdated": "Salário atualizado",
+      "currencyUpdated": "Moeda atualizada"
+    },
+    "nextPayday": "Próximo recebimento: {{date}}",
+    "monthShortHint": "Em meses com menos dias, usa-se o último dia do mês.",
+    "currencySection": "Moeda",
+    "dayPair": "{{d1}} e {{d2}}",
+    "freqSub": {
+      "weekly": "toda semana",
+      "biweekly": "duas vezes por mês",
+      "monthly": "uma vez por mês"
+    },
+    "nextPaydayLabel": "Próximo recebimento",
+    "mobileDescription": "Defina de quanto em quanto tempo você recebe e quanto ganha.",
+    "mobile": {
+      "today": "Hoje",
+      "tomorrow": "Amanhã",
+      "inDays": "Em {{count}} dias",
+      "perPeriod": {
+        "weekly": "toda semana",
+        "biweekly": "a cada quinzena",
+        "monthly": "todo mês"
+      },
+      "monthEquiv": "≈ {{amount}} por mês",
+      "dayLabel": "Dia de recebimento",
+      "frequency": "Frequência"
+    },
+    "weekend": {
+      "title": "Ajustar em fim de semana",
+      "subtitle": "Se o seu dia de recebimento cair em sábado ou domingo",
+      "near": {
+        "title": "Para o dia útil mais próximo",
+        "sub": "Sábado para sexta, domingo para segunda"
+      },
+      "prev": {
+        "title": "Para a sexta anterior",
+        "sub": "Sábado e domingo são pagos na sexta"
+      },
+      "next": {
+        "title": "Para a segunda seguinte",
+        "sub": "Sábado e domingo são pagos na segunda"
+      },
+      "example": "O dia {{date}} cai em {{weekday}} · você recebe em {{shifted}}",
+      "exampleSpace": "O dia {{date}} cai em {{weekday}} · o período começa em {{shifted}}",
+      "subtitleSpace": "Se o dia do pagamento cair em sábado ou domingo"
+    }
+  },
+  "settingsNotifications": {
+    "title": "Notificações",
+    "description": "Decida quando e sobre o quê avisamos, para que nenhum pagamento passe despercebido.",
+    "activeLabel": "Notificações ativas",
+    "enableLabel": "Ativar notificações",
+    "activeSubtitle": "Você recebe alertas neste dispositivo",
+    "enableSubtitle": "Receba lembretes de pagamentos",
+    "notificationHour": "Horário da notificação",
+    "overdueLabel": "Pagamentos vencidos",
+    "overdueSub": "Quando um pagamento não foi feito a tempo",
+    "dueTodayLabel": "Vencem hoje",
+    "dueTodaySub": "Pagamentos que chegam à data limite hoje",
+    "upcomingLabel": "Próximos pagamentos",
+    "upcomingSub": "Lembrete dias antes do vencimento",
+    "notifyAt": "Avisamos você às",
+    "cardsLabel": "Cartões de crédito",
+    "cardsStatus_one": "Fechamento e vencimento · {{count}} dia antes",
+    "cardsStatus_other": "Fechamento e vencimento · {{count}} dias antes",
+    "tileOn": "Ativado",
+    "tileOff": "Desativado",
+    "hourSheetTitle": "Horário do aviso",
+    "hourDone": "Pronto",
+    "tileDaysBefore_one": "{{count}} dia antes",
+    "tileDaysBefore_other": "{{count}} dias antes",
+    "tablet": {
+      "stepsTitle": "Como avisamos sobre um pagamento",
+      "stepBefore": "Antes",
+      "stepDay": "No dia",
+      "stepAfter": "Depois",
+      "upcomingSub": "Com antecedência",
+      "dueTodaySub": "No mesmo dia",
+      "overdueSub": "Se você não pagar",
+      "daysFor": "Para Próximos pagamentos e Cartões de crédito"
+    },
+    "installNeededTitle": "Para receber avisos no iPhone ou iPad, instale o LunaPay:",
+    "installStep1": "No Safari, toque em Compartilhar (o quadrado com a seta).",
+    "installStep2": "Escolha «Adicionar à Tela de Início» e confirme.",
+    "installStep3": "Abra o LunaPay pelo ícone e ative as notificações aqui.",
+    "blockedNotice": "As notificações estão bloqueadas no seu navegador. Ative-as nas configurações do site e tente novamente.",
+    "daysBeforeLabel": "Dias de antecedência",
+    "payDayLabel": "Dia de recebimento",
+    "payDaySub": "Resumo dos pagamentos pendentes ao receber",
+    "toast": {
+      "disabled": "Notificações desativadas",
+      "permissionDenied": "Permissão negada — ative nas configurações do navegador",
+      "enableError": "Erro ao ativar as notificações",
+      "enabled": "Notificações ativadas"
+    },
+    "hourNeedsOn": "Ative primeiro as notificações para escolher o horário.",
+    "daysChip_one": "{{count}} dia",
+    "daysChip_other": "{{count}} dias",
+    "daysForShort": "Dias de antecedência · para próximos pagamentos e cartões"
+  },
+  "settingsAppearance": {
+    "title": "Aparência",
+    "description": "Escolha como o LunaPay aparece no seu dispositivo.",
+    "swipeHint": "Deslize para alterar"
+  },
+  "settingsCategories": {
+    "title": "Categorias",
+    "description": "Personalize o ícone e a cor das suas categorias ou crie as suas próprias.",
+    "addModalTitleEdit": "Editar categoria",
+    "addModalTitleNew": "Adicionar categoria",
+    "nameLabel": "Nome",
+    "namePlaceholder": "ex.: Academia",
+    "nameReadonlyHelper": "As categorias padrão não podem ser renomeadas, para não afetar pagamentos já registrados.",
+    "iconLabel": "Ícone",
+    "iconSearchPlaceholder": "Buscar ícone…",
+    "noIconResults": "Nenhum resultado para \"{{search}}\"",
+    "colorLabel": "Cor",
+    "saving": "Salvando…",
+    "deleteCategory": "Excluir categoria",
+    "deleteChecking": "Verificando pagamentos…",
+    "deleteConfirmNone": "Excluir \"{{name}}\"? Ela não tem pagamentos registrados.",
+    "deleteConfirmCount_one": "Excluir \"{{name}}\"? O {{count}} pagamento dela será movido para \"Outros\".",
+    "deleteConfirmCount_other": "Excluir \"{{name}}\"? Os {{count}} pagamentos dela serão movidos para \"Outros\".",
+    "deleting": "Excluindo…",
+    "toast": {
+      "emptyName": "Digite um nome",
+      "duplicateName": "Já existe uma categoria com esse nome",
+      "renamedPrefix": "Categoria renomeada para",
+      "addedSuffix": "adicionada",
+      "updated": "Categoria atualizada",
+      "deletedPrefix": "Categoria",
+      "deletedSuffix": "excluída"
+    },
+    "addButton": "Adicionar categoria",
+    "deskCustom": "Personalizada",
+    "deskDefault": "Padrão",
+    "deskSearch": "Buscar categoria",
+    "deskNew": "Nova categoria",
+    "deskNewShort": "Nova",
+    "deskNoResults": "Nenhuma categoria corresponde à sua busca.",
+    "deskDefaults_one": "Padrão · {{count}}",
+    "deskDefaults_other": "Padrão · {{count}}",
+    "deskMine_one": "Suas · {{count}}",
+    "deskMine_other": "Suas · {{count}}",
+    "desk": {
+      "formDesc": "Escolha nome, ícone e cor. Assim ela aparecerá nos seus pagamentos.",
+      "previewHint": "Pré-visualização"
+    },
+    "mobile": {
+      "tapHint": "Toque em uma categoria para ver o histórico",
+      "noResults": "Nenhuma categoria corresponde à sua busca.",
+      "previewSub": "Assim aparecerá nos seus pagamentos",
+      "hueLabel": "Tom",
+      "brightnessLabel": "Brilho",
+      "hexLabel": "Código da cor",
+      "customColor": "Cor personalizada",
+      "inkNote": "O ícone muda sozinho para claro ou escuro para sempre ficar legível.",
+      "confirmSheetSub": "Categoria sua"
+    }
+  },
+  "homePage": {
+    "tabs": {
+      "currentPeriod": "Período atual",
+      "nextPeriod": "Próximo período",
+      "nextWithRange": "Próximo · {{range}}",
+      "prev": "Período anterior",
+      "next": "Período seguinte"
+    },
+    "periodDay": "Dia {{day}} de {{total}}",
+    "statPaid": "Pago",
+    "statPending": "Pendente",
+    "statTotal": "Total",
+    "nextStartsLabel": "Começa em",
+    "nextStartsDays_one": "{{count}} dia",
+    "nextStartsDays_other": "{{count}} dias",
+    "statToConfirm": "A confirmar",
+    "statPayments": "Pagamentos",
+    "periodPrefix": "Período",
+    "variablePendingConfirm_one": "{{count}} pagamento variável a confirmar",
+    "variablePendingConfirm_other": "{{count}} pagamentos variáveis a confirmar",
+    "paidCount_one": "{{count}} pago",
+    "paidCount_other": "{{count}} pagos",
+    "desktop": {
+      "toPay": "A pagar",
+      "statOverdue": "Vencido",
+      "statVariables": "Variáveis",
+      "statFixed": "Fixos",
+      "estimatedSub_one": "estimado · {{count}} pagamento",
+      "estimatedSub_other": "estimado · {{count}} pagamentos",
+      "statTotal": "Total do período",
+      "statCount_one": "{{count}} pagamento",
+      "statCount_other": "{{count}} pagamentos"
+    },
+    "overdueTitle": "Vencidos",
+    "pendingSectionTitle": "Pagamentos pendentes",
+    "emptyState": {
+      "currentPeriodTitle": "Sem pagamentos pendentes neste período",
+      "afterPeriodTitle": "Sem pagamentos registrados para o período seguinte",
+      "nextPeriodTitle": "Sem pagamentos registrados para o próximo período",
+      "subtitle": "Toque aqui ou no botão + abaixo para adicionar um"
+    },
+    "markedUnpaid": "Marcado como não pago",
+    "unpostponed": "Voltou para pendente",
+    "shared": "Compartilhado",
+    "viewInSharedSpace": "Ver no espaço compartilhado",
+    "postponedCount_one": "{{count}} adiado",
+    "postponedCount_other": "{{count}} adiados",
+    "overdueAlert_one": "{{count}} vencido",
+    "overdueAlert_other": "{{count}} vencidos"
+  },
+  "paymentsPage": {
+    "title": "Gastos e rendas",
+    "subtitle": "Histórico, análise e balanço das suas finanças do período.",
+    "noIncomeText": "Registre uma renda deste período para ver quanto sobra disponível",
+    "addIncome": "Adicionar renda",
+    "availableThisPeriod": "Disponível neste período",
+    "overBudget": "Orçamento excedido",
+    "extrasTitle": "Rendas extras",
+    "spent": "Gasto",
+    "periodIncome": "Renda do período",
+    "incomeCount_one": "{{count}} renda",
+    "incomeCount_other": "{{count}} rendas",
+    "sharedFund": "Fundo compartilhado",
+    "addFunds": "Adicionar fundos",
+    "movementCount_one": "{{count}} movimentação",
+    "movementCount_other": "{{count}} movimentações",
+    "allFilter": "Todos",
+    "totalMonths": "Total de {{count}} meses",
+    "monthlyAverage": "Média mensal",
+    "monthsChip_one": "{{count}} mês",
+    "monthsChip_other": "{{count}} meses",
+    "monthlyExpenses": "Gastos mensais",
+    "byMonth": "Por mês",
+    "monthLabel": "Mês:",
+    "yearLabel": "Ano:",
+    "byCategory": "Por categoria",
+    "noExpensesTitle": "Sem gastos registrados",
+    "customizeCategories": "Personalizar categorias",
+    "paymentsTitle": "Pagamentos",
+    "col": {
+      "date": "Data",
+      "name": "Nome",
+      "category": "Categoria",
+      "method": "Método",
+      "contributors": "Contribuem",
+      "amount": "Valor"
+    },
+    "total": "Total:",
+    "noPaymentsCurrentPeriod": "Sem pagamentos feitos no período atual",
+    "noPaymentsInMonth": "Sem pagamentos feitos em {{month}} de {{year}}",
+    "variable": "Variável",
+    "menuEdit": "Editar",
+    "menuSplit": "Dividir entre os membros",
+    "menuMarkUnpaid": "Marcar como não pago",
+    "menuDelete": "Excluir",
+    "confirmDeletePaymentHistory": "Excluir este pagamento do histórico?",
+    "confirmDeleteYes": "Sim, excluir",
+    "noteOptional": "Nota (opcional)",
+    "blockedAction": "Você não tem permissão para {{action}} neste Espaço Compartilhado.",
+    "actionMarkPayments": "marcar pagamentos",
+    "actionDeletePayments": "excluir pagamentos",
+    "actionRegisterContributions": "registrar parcelas pagas",
+    "remanente": {
+      "title": "Sobrou um saldo do período anterior!",
+      "question": "Quer adicioná-lo a este período?",
+      "confirm": "Sim, adicionar ao período",
+      "no": "Não",
+      "customToggle": "Adicionar valor personalizado",
+      "customPlaceholder": "Valor personalizado",
+      "add": "Adicionar"
+    },
+    "incomeModal": {
+      "title": "Adicionar renda extra",
+      "typeLabel": "Tipo",
+      "amountLabel": "Valor",
+      "notePlaceholder": "Ex.: Bônus de produtividade",
+      "saving": "Salvando...",
+      "save": "Salvar renda"
+    },
+    "manageIncomeModal": {
+      "title": "Rendas extras do período",
+      "empty": "Sem rendas extras neste período",
+      "saving": "Salvando...",
+      "confirmDelete": "Excluir esta renda?"
+    },
+    "addFundModal": {
+      "title": "Adicionar fundos",
+      "info": "Este valor será descontado do seu saldo pessoal, como se fosse um gasto seu.",
+      "available": "Disponível: {{amount}}",
+      "exceeds": "Excede o seu disponível ({{amount}})",
+      "remaining": "Sobrarão {{amount}} depois desta contribuição",
+      "notePlaceholder": "Ex.: Economia deste mês",
+      "saving": "Salvando…",
+      "save": "Contribuir para o Fundo",
+      "toast": {
+        "negativeAvailable": "Você não pode contribuir — seu saldo pessoal está negativo",
+        "exceedsAvailable": "Você não pode contribuir com mais do que tem disponível ({{amount}})",
+        "error": "Erro ao contribuir para o Fundo",
+        "success": "Contribuição registrada"
+      },
+      "availableLabel": "Seu disponível pessoal"
+    },
+    "manageFundModal": {
+      "title": "Contribuições ao Fundo",
+      "empty": "Sem contribuições registradas",
+      "confirmDelete": "Excluir esta contribuição?",
+      "entryTypes": {
+        "migration": "Saldo inicial migrado",
+        "reversal": "Estorno",
+        "spend": "Gasto do espaço",
+        "deposit": "Contribuição"
+      },
+      "toast": {
+        "deleteError": "Erro ao excluir"
+      }
+    },
+    "actionEditPayments": "editar pagamentos",
+    "actionAddPayments": "adicionar pagamentos",
+    "menuAriaLabel": "Mais opções",
+    "columnDate": "Data",
+    "columnName": "Nome",
+    "columnCategory": "Categoria",
+    "columnAmount": "Valor",
+    "byMethod": "Por forma de pagamento",
+    "tabPayments": "Pagamentos",
+    "tabAnalysis": "Análise",
+    "myCards": "Meus cartões",
+    "myCardsCount_one": "{{count}} cartão registrado",
+    "myCardsCount_other": "{{count}} cartões registrados",
+    "myCardsEmpty": "Adicione seu primeiro cartão",
+    "tabScheduled": "Programados"
+  },
+  "recurrentsPage": {
+    "title": "Gastos recorrentes",
+    "subtitle": "Gerencie seus pagamentos fixos e variáveis.",
+    "searchPlaceholder": "Buscar por nome ou categoria...",
+    "activeLabel": "Ativos",
+    "pausedCount_one": "{{count}} pausado",
+    "pausedCount_other": "{{count}} pausados",
+    "monthlySum": "Soma mensal",
+    "monthlyPaymentsLabel": "por mês, todas as frequências",
+    "filters": {
+      "all": "Todos",
+      "active": "Ativos",
+      "paused": "Pausados",
+      "recurrent": "Recorrentes",
+      "installments": "Parcelamentos"
+    },
+    "noResultsForSearch": "Sem resultados para a sua busca",
+    "noRecurrentsTitle": "Sem gastos recorrentes registrados",
+    "paymentCount_one": "{{count}} pagamento",
+    "paymentCount_other": "{{count}} pagamentos",
+    "perMonthSuffix": "/mês",
+    "completedCount_one": "{{count}} realizado",
+    "completedCount_other": "{{count}} realizados",
+    "nextDate": "Próximo: {{date}}",
+    "installmentProgress": "Pagamento {{current}} de {{total}}",
+    "paused": "Pausado",
+    "actionResume": "reativar pagamentos",
+    "actionPause": "pausar pagamentos",
+    "deleteConfirm": "Excluir \"{{name}}\"? Os pagamentos já realizados serão mantidos.",
+    "menuAriaLabel": "Mais opções",
+    "byFreq": "Por frequência",
+    "infoLabel": "Como é calculado",
+    "infoText": "Cada pagamento é convertido no equivalente mensal: semanal ×4,33, quinzenal ×2,17, bimestral ÷2, trimestral ÷3, semestral ÷6 e anual ÷12. Pagamentos pausados e variáveis não entram na conta.",
+    "installmentsCount_one": "{{count}} parcelamento",
+    "installmentsCount_other": "{{count}} parcelamentos",
+    "remaining": "A pagar",
+    "remainingPayments_one": "{{count}} pagamento restante",
+    "remainingPayments_other": "{{count}} pagamentos restantes",
+    "colName": "Nome",
+    "colFreq": "Frequência",
+    "colNext": "Próximo",
+    "colAmount": "Valor",
+    "variableNote_one": "{{count}} pagamento variável sem valor fixo não está incluído.",
+    "variableNote_other": "{{count}} pagamentos variáveis sem valor fixo não estão incluídos."
+  },
+  "recurrentDetailPanel": {
+    "totalPaidLabel": "Total pago",
+    "paidLabel": "Pago",
+    "nextLabel": "Próximo",
+    "completedLabel": "Concluídos",
+    "paidSuffix": "pagos",
+    "referenceAmount": "{{amount}} de referência",
+    "historyEmpty": "Ainda não há pagamentos registrados.",
+    "paymentNumber": "Pagamento {{num}}",
+    "amountAdjusted": "Valor ajustado",
+    "menuPause": "Pausar",
+    "menuResume": "Reativar",
+    "historyOnly": "Somente histórico",
+    "abono": "Parcela",
+    "alreadyAbonado": "Você já pagou {{amount}}"
+  },
+  "goalsPage": {
+    "title": "Metas e economias",
+    "noGoalsAtAllTitle": "Você ainda não tem nenhuma meta",
+    "noGoalsAtAllSubtitle": "Crie uma para começar a separar dinheiro do seu salário",
+    "totalRemaining": "Total restante",
+    "goalsCompleted": "Metas concluídas",
+    "tabs": {
+      "active": "Ativas",
+      "completed": "Concluídas"
+    },
+    "sortBy": "Ordenar por {{criteria}}",
+    "sortCriteria": {
+      "monto": "valor",
+      "nombre": "nome"
+    },
+    "noActiveGoalsTitle": "Você não tem metas ativas",
+    "noActiveGoalsSubtitle": "Crie uma nova ou veja suas metas concluídas",
+    "noCompletedGoalsTitle": "Ainda não há metas concluídas",
+    "noCompletedGoalsSubtitle": "Quando você concluir uma meta, ela aparecerá aqui.",
+    "premiumBanner": {
+      "title": "Assine o Premium para economizar para mais de uma meta ao mesmo tempo",
+      "text": "Crie quantas quiser — sua próxima viagem, um console, o que vier à cabeça — e economize para várias ao mesmo tempo, em vez de ficar com uma só ativa.",
+      "button": "Experimente o Premium GRÁTIS por {{days}} dias"
+    },
+    "addGoal": "Adicionar meta",
+    "toast": {
+      "noPermissionAdd": "Você não tem permissão para criar metas neste espaço",
+      "saveError": "Não foi possível salvar. Tente novamente."
+    },
+    "card": {
+      "deposited": "{{amount}} guardado",
+      "completedOn": "Concluída em {{date}}",
+      "remaining": "Falta: {{amount}}",
+      "daysRemaining_one": "Falta {{count}} dia",
+      "daysRemaining_other": "Faltam {{count}} dias",
+      "overdue": "Data vencida",
+      "savingsSub": "Economia livre",
+      "savingsFoot": "Economia automática",
+      "savingsFootFree": "Sem valor-alvo"
+    },
+    "subtitle": "Economize com propósito, uma meta de cada vez.",
+    "totalSaved": "Total economizado",
+    "desk": {
+      "newTitle": "Nova meta",
+      "newDesc": "Defina quanto você quer economizar e para quê.",
+      "previewTitle": "Pré-visualização",
+      "previewName": "Sua meta",
+      "previewNoDate": "Sem data limite",
+      "previewLeft": "Faltam",
+      "previewHint": "Você poderá contribuir em Metas quando quiser."
+    },
+    "auto": {
+      "paused": "Desconto pausado",
+      "line": "{{amount}} {{every}}",
+      "heroLine": "Você separa {{amount}} por período"
+    }
+  },
+  "goalDetailPanel": {
+    "back": "Voltar",
+    "moreOptions": "Mais opções",
+    "reopen": "Reabrir",
+    "createdOn": "Criada em {{date}}",
+    "amountToContribute": "Valor a contribuir",
+    "amountToWithdraw": "Valor a retirar",
+    "confirm": "Confirmar",
+    "contribute": "Contribuir",
+    "withdraw": "Retirar",
+    "withdrawBlockedHint": "Retirar está desativado — peça permissão ao dono do espaço.",
+    "completing": "Concluindo...",
+    "markComplete": "Marcar como concluída",
+    "historyTitle": "Histórico",
+    "historyEmpty": "Ainda não há movimentações nesta meta.",
+    "you": "Você",
+    "someone": "Alguém",
+    "contributedVerb": "contribuiu",
+    "withdrewVerb": "retirou",
+    "contributionLabel": "Contribuição",
+    "withdrawalLabel": "Retirada",
+    "revertAria": "Reverter contribuição",
+    "saving": "Salvando...",
+    "toast": {
+      "noPermissionContribute": "Você não tem permissão para contribuir com metas neste espaço",
+      "noPermissionWithdraw": "Você não tem permissão para retirar das metas neste espaço",
+      "invalidAmount": "Digite um valor válido",
+      "exceedsDeposited": "Você não pode retirar mais do que foi guardado ({{amount}})",
+      "saveError": "Erro ao salvar",
+      "contributed": "Contribuição registrada",
+      "withdrawn": "Retirada registrada — já está no seu Disponível",
+      "revertError": "Não foi possível reverter",
+      "reverted": "Contribuição revertida",
+      "completeError": "Não foi possível concluir a meta",
+      "completedWithIncome": "Meta concluída — {{amount}} foram contribuídos do seu salário",
+      "completedNoIncome": "Meta concluída — sem renda ativa, nada foi descontado, apenas o valor foi registrado",
+      "completed": "Meta concluída!"
+    },
+    "completedLabel": "concluído",
+    "savedLabel": "Economizado",
+    "remainingLabel": "Falta",
+    "targetLabel": "Meta",
+    "movementsCount_one": "{{count}} movimentação",
+    "movementsCount_other": "{{count}} movimentações",
+    "historyEmptyTitle": "Ainda não há movimentações",
+    "historyEmptyHint": "Suas contribuições e retiradas aparecerão aqui.",
+    "firstContribution": "Fazer a primeira contribuição",
+    "nothingToWithdraw": "Ainda não há nada para retirar",
+    "contributeTitle": "Contribuir para a meta",
+    "withdrawTitle": "Retirar da meta",
+    "remainingHint": "Faltam {{amount}} para a sua meta",
+    "availableHint": "Disponível para retirar: {{amount}}",
+    "autoNextLabel": "Próximo desconto",
+    "autoContributionLabel": "Desconto automático"
+  },
+  "goalFormModal": {
+    "titleEdit": "Editar meta",
+    "titleNew": "Nova meta",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Ex.: Comprar um PS5",
+    "notesLabel": "Notas (opcional)",
+    "notesPlaceholder": "Para que serve esta meta",
+    "iconColorLabel": "Ícone e cor",
+    "amountLabel": "Valor necessário",
+    "deadlineLabel": "Data limite (opcional)",
+    "deadlinePlaceholder": "Sem data limite",
+    "errors": {
+      "emptyName": "Dê um nome à sua meta",
+      "invalidAmount": "Digite quanto você quer economizar",
+      "invalidAuto": "Digite o valor do desconto automático"
+    },
+    "titleNewSaving": "Nova economia",
+    "titleEditSaving": "Editar economia",
+    "kindLabel": "Tipo",
+    "kindGoal": "Meta",
+    "kindSaving": "Economia livre",
+    "previewSaving": "Economia livre, sem valor-alvo",
+    "autoTitle": "Desconto automático",
+    "autoSub": "Separe um valor no dia de recebimento",
+    "autoAmount": "Valor a separar",
+    "autoEvery": "Frequência",
+    "every": {
+      "period": "A cada período",
+      "2periods": "A cada 2 períodos",
+      "week": "Toda semana",
+      "month": "Todo mês"
+    },
+    "autoNext": "Próximo desconto: {{date}}",
+    "autoPayday": "É descontado no dia de recebimento.",
+    "autoPause": "Pausar desconto",
+    "autoResume": "Retomar desconto",
+    "suggested": "Sugerido: {{amount}} por período.",
+    "suggestedUse": "Usar"
+  },
+  "variableAmountModal": {
+    "titleEstimate": "Valor a pagar",
+    "titlePay": "Registrar pagamento",
+    "descriptionEstimate": "digite o valor que você vai pagar",
+    "descriptionPay": "digite o valor que você pagou",
+    "amountLabelEstimate": "Valor",
+    "amountLabelPay": "Valor pago",
+    "errorEstimate": "Digite o valor a pagar",
+    "errorPay": "Digite o valor que você pagou",
+    "saveEstimate": "Salvar valor",
+    "savePay": "Confirmar pagamento"
+  },
+  "passwordSetupModal": {
+    "title": "Crie uma senha",
+    "description": "Para manter sua conta segura, você precisa de uma senha. Você a usará para confirmar ações importantes, como excluir dados.",
+    "passwordLabel": "Senha",
+    "confirmLabel": "Confirmar senha",
+    "confirmPlaceholder": "Repita sua senha",
+    "notStrong": "A senha não atende a todos os requisitos",
+    "submit": "Criar senha"
+  },
+  "authPage": {
+    "tabs": {
+      "login": "Entrar",
+      "register": "Cadastrar-se"
+    },
+    "forgotTitle": "Recuperar senha",
+    "forgotSubtitle": "Enviaremos um link para redefinir sua senha.",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "voce@email.com",
+    "passwordLabel": "Senha",
+    "termsPrefix": "Li e aceito os",
+    "termsLink": "Termos e Condições",
+    "termsSuffix": "de uso",
+    "submit": {
+      "loading": "Carregando…",
+      "login": "Entrar",
+      "register": "Criar conta",
+      "forgot": "Enviar link"
+    },
+    "forgotPasswordLink": "Esqueceu sua senha?",
+    "backToLogin": "Voltar ao login",
+    "orEmailLabel": "ou com seu e-mail",
+    "google": {
+      "connecting": "Conectando…",
+      "termsNote": "Ao continuar com o Google, você aceita nossos"
+    },
+    "errors": {
+      "emptyEmail": "Digite seu e-mail",
+      "resetEmailError": "Não foi possível enviar o e-mail. Verifique o endereço.",
+      "resetEmailSent": "Verifique seu e-mail — enviamos o link para redefinir sua senha.",
+      "emptyFields": "Preencha todos os campos",
+      "termsRequired": "Você deve aceitar os Termos e Condições para continuar",
+      "passwordNotStrongRegister": "A senha não atende a todos os requisitos de segurança",
+      "accountCreated": "Conta criada! Verifique seu e-mail para confirmar.",
+      "wrongCredentials": "E-mail ou senha incorretos",
+      "emailNotConfirmed": "Você ainda não confirmou seu e-mail. Verifique sua caixa de entrada e clique no link que enviamos.",
+      "googleFailed": "Não foi possível entrar com o Google. Tente novamente ou use seu e-mail e senha."
+    },
+    "desktop": {
+      "title": "Bem-vindo",
+      "subtitle": "Entre ou crie sua conta para organizar seus pagamentos."
+    },
+    "landing": {
+      "titleLine1": "Organize seus pagamentos,",
+      "titleLine2": "quinzena a quinzena",
+      "subtitle": "Sem conectar ao seu banco, sem complicação.",
+      "feature1Title": "Pagamentos e lembretes",
+      "feature1Desc": "Fixos, variáveis, recorrentes ou parcelados.",
+      "feature2Title": "Espaços Compartilhados",
+      "feature2Desc": "Divida as contas com seu parceiro ou colegas de casa.",
+      "feature3Title": "Metas de economia",
+      "feature3Desc": "Estabeleça objetivos e acompanhe seu progresso real.",
+      "createAccount": "Criar conta",
+      "login": "Entrar",
+      "privacy": "Privacidade",
+      "terms": "Termos",
+      "backAriaLabel": "Voltar",
+      "backLabel": "Voltar",
+      "tagline1": "Organize.",
+      "tagline2": "Pague.",
+      "tagline3": "Relaxe.",
+      "descTitle": "O LunaPay é o seu organizador de pagamentos pessoais e compartilhados.",
+      "descBody": "Registre pagamentos fixos, recorrentes e parcelados por período de recebimento, receba avisos antes do vencimento e acompanhe suas metas de economia.",
+      "chip1": "Sem conectar seu banco",
+      "chip2": "Semanal, quinzenal ou mensal",
+      "chip3": "Avisos no seu horário",
+      "demoPeriod": "Esta quinzena",
+      "demoAmount": "$4,280.00",
+      "demoPending": "a pagar · 6 pagamentos",
+      "demoNotifApp": "LunaPay · 8:00",
+      "demoNotifTitle": "Amanhã vence a Netflix",
+      "demoNotifAmount": "$219.00",
+      "privacyFull": "Política de privacidade",
+      "termsFull": "Termos e condições",
+      "lunaAlt": "Luna, a mascote do LunaPay",
+      "slide1Pill": "Organizador de pagamentos pessoais e compartilhados",
+      "slide1Title": "Seus pagamentos, por período de recebimento",
+      "slide1Desc": "Semanal, quinzenal ou mensal: cada pagamento chega quando você recebe.",
+      "slide2Pill": "Avisos no seu horário",
+      "slide2Title": "Avisamos antes do vencimento",
+      "slide2Desc": "Escolha quando receber o aviso e nunca pague atrasado.",
+      "slide3Pill": "Sem conectar seu banco",
+      "slide3Title": "Você registra, você decide",
+      "slide3Desc": "Pagamentos fixos, parcelados e metas de economia, do seu jeito.",
+      "slideDot": "Ir para a mensagem {{n}}"
+    }
+  },
+  "resetPasswordPage": {
+    "title": "Nova senha",
+    "subtitle": "Escolha uma senha segura para a sua conta.",
+    "newPasswordLabel": "Nova senha",
+    "newPasswordPlaceholder": "Mínimo de 8 caracteres",
+    "saving": "Salvando…",
+    "submit": "Salvar senha",
+    "cancelLink": "Cancelar e sair"
+  },
+  "termsModal": {
+    "title": "Termos e Condições",
+    "lastUpdated": "Última atualização: junho de 2026",
+    "intro": "Bem-vindo ao {{appName}}. Ao criar uma conta, você aceita estes Termos e Condições de uso. Leia-os com atenção antes de continuar.",
+    "section1Title": "1. Descrição do serviço",
+    "section1Text": "O {{appName}} é um aplicativo de acompanhamento pessoal de pagamentos e compromissos financeiros. Seu objetivo é ajudar você a organizar e lembrar seus pagamentos de acordo com o seu período de recebimento. O {{appName}} não é uma instituição financeira, não gerencia dinheiro real, não realiza transferências e não tem acesso às suas contas bancárias.",
+    "section2Title": "2. Cadastro e conta",
+    "section2Text": "Para usar o {{appName}}, você deve criar uma conta com um e-mail válido ou por meio da sua conta do Google. Você é responsável por manter a confidencialidade das suas credenciais de acesso. Você deve ter mais de 18 anos para se cadastrar.",
+    "section3Title": "3. Uso aceitável",
+    "section3Text": "Você se compromete a usar o {{appName}} apenas para fins pessoais e lícitos. É proibido usar o aplicativo para atividades fraudulentas, falsificar identidades ou tentar violar a segurança do sistema.",
+    "section4Title": "4. Privacidade e dados",
+    "section4Text": "Os dados que você insere no {{appName}} (nome, pagamentos, valores) são armazenados de forma segura em servidores do Supabase. Não vendemos nem compartilhamos suas informações pessoais com terceiros para fins comerciais. Você pode excluir sua conta e seus dados a qualquer momento em Configurações.",
+    "section5Title": "5. Notificações push",
+    "section5Text": "Se você ativar as notificações, o {{appName}} enviará alertas relacionados aos seus pagamentos registrados. Você pode desativá-las a qualquer momento em Configurações ou nas configurações do seu dispositivo.",
+    "section6Title": "6. Limitação de responsabilidade",
+    "section6Text": "O {{appName}} é uma ferramenta de apoio pessoal. Não garantimos que o uso do aplicativo evite pagamentos atrasados, multas por atraso ou outras consequências financeiras. O usuário é o único responsável por suas decisões financeiras.",
+    "section7Title": "7. Disponibilidade do serviço",
+    "section7Text": "Nos esforçamos para manter o serviço disponível o tempo todo, mas não garantimos disponibilidade ininterrupta. Podemos realizar manutenções ou atualizações sem aviso prévio.",
+    "section8Title": "8. Modificações",
+    "section8Text": "Reservamo-nos o direito de modificar estes termos a qualquer momento. Avisaremos sobre mudanças significativas por meio do aplicativo. O uso continuado do {{appName}} após as mudanças implica a sua aceitação.",
+    "section9Title": "9. Cancelamento",
+    "section9Text": "Você pode deixar de usar o {{appName}} e excluir sua conta a qualquer momento. Reservamo-nos o direito de suspender contas que violem estes termos.",
+    "section10Title": "10. Contato",
+    "section10Text": "Se tiver dúvidas sobre estes termos, entre em contato conosco pelos canais disponíveis no aplicativo.",
+    "closing": "Ao criar sua conta, você confirma que leu e aceita estes Termos e Condições.",
+    "viewFullVersion": "Ver a versão completa e atualizada →"
+  },
+  "onboardingPage": {
+    "step1": {
+      "titleLine1": "Qual é",
+      "titleLine2": "o seu nome?",
+      "desc": "Este é o nome que você verá no seu perfil e que será visto pelos usuários com quem você tiver um espaço compartilhado.",
+      "nameLabel": "Seu nome",
+      "namePlaceholder": "Ex.: João Silva",
+      "nameError": "Digite seu nome"
+    },
+    "step2": {
+      "title": "Quando você recebe?",
+      "desc": "Isso nos ajuda a mostrar quais pagamentos cobrir em cada período.",
+      "weekdayLabel": "Dia da semana",
+      "weekdayHint": "Avisaremos quais pagamentos cobrir antes de cada {{weekday}}.",
+      "biweeklyDaysLabel": "Dias da quinzena",
+      "custom": "Personalizado",
+      "day1Label28": "Dia 1 (1–28)",
+      "day2Label31": "Dia 2 (1–31)",
+      "pickTwoDays": "Toque no primeiro dia e depois no segundo.",
+      "biweeklyHint": "Avisaremos quais pagamentos cobrir antes dos dias {{d1}} e {{d2}} de cada mês.",
+      "freqSub": {
+        "weekly": "toda semana",
+        "biweekly": "duas vezes por mês",
+        "monthly": "uma vez por mês"
+      }
+    },
+    "step3": {
+      "title": "Quanto você ganha por período?",
+      "desc": "Opcional. Ajuda a ver quanto sobra livre depois dos seus pagamentos.",
+      "toggleLabel": "Ativar renda por período",
+      "toggleSub": "Você pode alterar depois em Perfil",
+      "amountLabel": "Valor por período"
+    },
+    "step4": {
+      "title": "Quer receber lembretes?",
+      "desc": "Avisaremos quando um pagamento estiver para vencer ou já tiver vencido.",
+      "enabledLabel": "Notificações ativadas",
+      "disabledLabel": "Ativar notificações",
+      "enabledSub": "Você receberá alertas dos seus pagamentos",
+      "disabledSub": "Você pode ativá-las depois em Perfil",
+      "readyTitle": "Pronto!",
+      "readyText": "Você pode personalizar quais notificações receber em Perfil."
+    },
+    "continue": "Continuar",
+    "start": "Começar!",
+    "back": "Voltar",
+    "finishError": "Não foi possível salvar seu perfil. Verifique sua conexão e tente novamente.",
+    "stepsAria": "Etapas",
+    "stepOf": "Etapa {{n}} de {{total}}",
+    "state": {
+      "done": "Pronto",
+      "current": "Em andamento",
+      "pending": "Pendente",
+      "optional": "Opcional"
+    },
+    "stepNames": {
+      "name": "Seu nome",
+      "cobro": "Frequência de recebimento",
+      "income": "Sua renda",
+      "notifs": "Notificações"
+    },
+    "desk": {
+      "incomeSummary": "Sua renda por período, com recebimento {{freq}}",
+      "benefit": {
+        "cobro": {
+          "title": "Antes do seu recebimento",
+          "sub": "Lembramos quais pagamentos cobrir em cada período"
+        },
+        "soon": {
+          "title": "Pagamentos a vencer",
+          "sub": "Um aviso quando a data de um pagamento se aproximar"
+        },
+        "overdue": {
+          "title": "Pagamentos vencidos",
+          "sub": "Para que nenhum pagamento passe despercebido"
+        }
+      },
+      "avatar": {
+        "title": "Imagem de perfil",
+        "upload": "Enviar foto",
+        "uploading": "Enviando…",
+        "remove": "Remover",
+        "orChoose": "Ou escolha um avatar",
+        "errorSize": "A imagem não pode ultrapassar 2 MB",
+        "errorType": "Somente imagens JPG, PNG ou WebP são permitidas",
+        "errorUpload": "Não foi possível enviar a foto. Tente novamente."
+      }
+    },
+    "progressShort": "{{n}}/{{total}}"
+  },
+  "paymentModal": {
+    "nameError": "Digite o nome do pagamento",
+    "duplicateNameError": "Já existe um pagamento ativo com o nome \"{{name}}\"",
+    "installment": {
+      "totalAmountError": "Informe o valor total a pagar",
+      "countError": "Informe o número de pagamentos",
+      "minError": "O mínimo é 2 pagamentos",
+      "startExceedsTotal": "A entrada não pode ser maior que o total",
+      "firstDateError": "Selecione a data do primeiro pagamento"
+    },
+    "amountOrVariableError": "Informe o valor ou marque como variável",
+    "dueDateError": "Selecione a data de vencimento",
+    "editInstallment": {
+      "title": "Editar parcelamento",
+      "badge": "Pagamento {{current}}/{{total}}",
+      "amountError": "Digite o valor de cada pagamento",
+      "totalBelowCurrentError": "O total não pode ser menor que o pagamento atual ({{current}})",
+      "nextDateError": "Selecione a data do próximo pagamento",
+      "remainingHelper_one": "Falta {{count}} pagamento para quitar",
+      "remainingHelper_other": "Faltam {{count}} pagamentos para quitar",
+      "saveButton": "Salvar alterações",
+      "cancelInstallments": "Cancelar parcelamento"
+    },
+    "fields": {
+      "name": "Nome",
+      "category": "Categoria",
+      "addCategory": "+ Adicionar",
+      "categoryNamePlaceholder": "Nome da categoria",
+      "add": "Adicionar",
+      "amountPerPayment": "Valor por pagamento",
+      "totalPayments": "Total de pagamentos",
+      "totalPaymentsPlaceholder": "Ex.: 20",
+      "nextPaymentDate": "Data do próximo pagamento"
+    },
+    "tabs": {
+      "single": "Pagamento único",
+      "recurrent": "Recorrente",
+      "installment": "Parcelamentos"
+    },
+    "title": {
+      "reactivate": "Reativar pagamento recorrente",
+      "editRecurrent": "Editar pagamento recorrente",
+      "edit": "Editar pagamento",
+      "installment": "Pagamento parcelado",
+      "recurrent": "Pagamento recorrente",
+      "new": "Novo pagamento"
+    },
+    "namePlaceholder": "Ex.: Netflix, Aluguel, Luz…",
+    "amountKind": {
+      "fixed": "Valor fixo",
+      "variable": "Valor variável",
+      "label": "Tipo de valor"
+    },
+    "amountVariableTitle": "Será informado ao pagar",
+    "variableToggleLabel": "Pagamento variável",
+    "variableToggleSub": "O valor muda a cada vez que você paga",
+    "amountLabel": "Valor",
+    "totalAmountToPay": "Valor total a pagar",
+    "totalAmountPlaceholder": "Ex.: 5000",
+    "numPayments": "Número de pagamentos",
+    "numPaymentsPlaceholder": "Ex.: 10",
+    "startFromLabel": "Começar a partir do pagamento nº",
+    "summary": {
+      "title": "Resumo",
+      "willPay": "Você pagará",
+      "paymentsOf": "{{count}} pagamentos de ${{amount}}",
+      "every": "um a cada",
+      "frequency": {
+        "weekly": "semana",
+        "biweekly": "quinzena",
+        "monthly": "mês",
+        "bimonthly": "2 meses",
+        "quarterly": "3 meses",
+        "semiannual": "6 meses",
+        "annual": "ano"
+      },
+      "nextPayment": "Seu próximo pagamento é em {{day}} de {{month}}",
+      "remainingTotal": "Total restante a pagar: ${{amount}}",
+      "installEmptyTitle": "Aqui você verá seu plano de pagamentos:",
+      "installWi1": "Quanto você paga a cada vez",
+      "installWi1Sub": "e o total da compra",
+      "installWi2": "Quando cai cada pagamento",
+      "installWi2Sub": "com a data, um por um",
+      "installWi3": "Quando termina",
+      "installWi3Sub": "e quanto ainda falta pagar",
+      "chipTotal": "Total",
+      "chipPayments": "Nº de pagamentos",
+      "eachPayment": "Cada pagamento",
+      "countEvery": "{{count}} pagamentos · um a cada {{freq}}",
+      "paidOf": "{{done}} de {{total}} pagos",
+      "totalLabel": "Total {{amount}}",
+      "remainingToPay": "Ainda falta pagar",
+      "lastPayment": "Último pagamento",
+      "calendar": "Calendário",
+      "paymentsCount": "{{count}} pagamentos",
+      "paymentsLeft": "{{count}} pagamentos restantes",
+      "payN": "Pagamento {{n}}",
+      "morePayments": "… e mais {{count}} pagamentos"
+    },
+    "firstPaymentDate": "Data do primeiro pagamento",
+    "dueDate": "Data de vencimento",
+    "alreadyPaidToggle": "Já paguei",
+    "paidDateLabel": "Data em que você pagou",
+    "dueDayLabel": "Dia de vencimento",
+    "nextLabel": "Próximo: {{date}}",
+    "biweeklyBaseDateLabel": "Data-base de início (quinzenal)",
+    "weeklyStartDateLabel": "Data do primeiro pagamento",
+    "nextDueLabel": "Próximo vencimento: {{date}}",
+    "recurrentNote": "Um novo pagamento será gerado automaticamente a cada {{interval}}.",
+    "nextDueThen": "Próximo recebimento: {{date}} · depois {{freq}}",
+    "recurrentEvery": {
+      "monthly": "todo mês",
+      "bimonthly": "a cada 2 meses",
+      "quarterly": "a cada 3 meses",
+      "semiannual": "a cada 6 meses",
+      "annual": "todo ano"
+    },
+    "recurrentIntervals": {
+      "weekly": "7 dias",
+      "biweekly": "14 dias",
+      "monthly": "mês"
+    },
+    "impact": {
+      "label": "Impacto nas suas finanças",
+      "message": "Veja como este novo gasto impacta suas finanças nesse período",
+      "warning": "Cuidado! Pode afetar suas finanças",
+      "warningShort": "Cuidado!",
+      "warningChip": "Cuidado: afeta suas finanças",
+      "ok": "Tudo certo",
+      "periodLabel": "Período {{range}}.",
+      "currentlyAvailable": "Disponível atualmente {{amount}} MXN",
+      "pendingCount_one": "{{count}} pagamento pendente {{amount}}",
+      "pendingCount_other": "{{count}} pagamentos pendentes {{amount}}",
+      "variableCount_one": "{{count}} pagamento variável",
+      "variableCount_other": "{{count}} pagamentos variáveis",
+      "variableCountUncounted_one": "{{count}} pagamento variável não contabilizado",
+      "variableCountUncounted_other": "{{count}} pagamentos variáveis não contabilizados",
+      "nextPeriodAvailable": "Disponível no período seguinte",
+      "salaryHint": "Configure seu salário em Configurações para ver seu disponível completo.",
+      "lockTitle": "Veja quanto sobra antes de gastar",
+      "lockText": "Com o Premium, cada pagamento que você digita mostra na hora como afeta seu período: se dá para cobrir e quanto sobra.",
+      "example": "Exemplo",
+      "whatTitle": "Aqui você verá, na hora:",
+      "whatAvailable": "Quanto sobra",
+      "whatAvailableSub": "disponível nesse período",
+      "whatNegative": "Se você ficar no negativo",
+      "whatNegativeSub": "antes de salvar o pagamento",
+      "whatNext": "Como fica o período seguinte",
+      "whatNextSub": "com este gasto incluído",
+      "missingLabel": "Para calcular, falta:",
+      "chipAmount": "Valor",
+      "chipDate": "Data",
+      "remaining": "Ficaria disponível",
+      "today": "Hoje {{amount}}",
+      "withPayment": "Com este pagamento",
+      "thisPayment": "Este pagamento",
+      "okFits": "Tudo certo, dá para cobrir",
+      "nextPeriod": "Período seguinte"
+    },
+    "save": {
+      "reactivate": "Reativar",
+      "saveChanges": "Salvar alterações",
+      "createPayments": "Criar pagamentos",
+      "saveAsPaid": "Salvar como pago",
+      "savePayment": "Salvar pagamento"
+    },
+    "deletePayment": "Excluir pagamento",
+    "editCopy": {
+      "title": "Editar pagamento",
+      "dueDate": "vence em {{date}}",
+      "banner": "Aqui você só pode ajustar o valor deste pagamento. Para mudar nome, frequência, data ou categoria, edite o recorrente completo.",
+      "editMasterButton": "Editar recorrente",
+      "amountError": "Digite um valor válido"
+    },
+    "backfill": {
+      "label": "Registrar pagamentos anteriores como gastos",
+      "helperOn": "Os pagamentos 1 a {{n}} são registrados com a data deles e contam em Gastos e nos seus relatórios.",
+      "helperOff": "Os pagamentos 1 a {{n}} só aparecerão no histórico deste parcelamento, sem somar aos seus gastos. Use se você já os tinha registrado."
+    },
+    "voice": {
+      "button": "Ditar pagamento",
+      "listening": "Ouvindo… toque para parar",
+      "heard": "Entendi: «{{text}}». Revise os dados antes de salvar.",
+      "noAmount": "Entendi «{{text}}», mas não o valor. Digite manualmente.",
+      "noSpeech": "Não consegui ouvir. Tente novamente.",
+      "permission": "Ative a permissão do microfone para ditar pagamentos.",
+      "unavailable": "O ditado por voz não está disponível neste dispositivo.",
+      "failed": "Não foi possível usar o ditado. Tente novamente.",
+      "helpLink": "Como funciona?",
+      "langLabel": "Idioma da voz",
+      "helpIntro": "Diga uma frase com o valor e o que foi. Exemplos:",
+      "helpEs1": "«Gasté 250 pesos en el súper»",
+      "helpEs2": "«Pagué la luz ayer 480»",
+      "helpEs3": "«Tengo que pagar la renta 8500 el 5 de noviembre»",
+      "helpEs4": "«Gasolina 600 pesos hoy»",
+      "helpEn1": "“Spent 250 on groceries”",
+      "helpEn2": "“Paid the electric bill yesterday 80”",
+      "helpEn3": "“I have to pay rent 1200 on November 5”",
+      "helpEn4": "“Gas 40 dollars today”",
+      "helpTips": "Entende «hoje», «ontem», «amanhã», dias da semana e datas. Se você disser «tenho que pagar…», é salvo como pendente; caso contrário, como já pago. Fale no idioma escolhido abaixo e sempre revise os dados.",
+      "listeningTitle": "Estou ouvindo…",
+      "listeningHint": "Diga o nome, o valor e, se quiser, de quanto em quanto tempo se repete.",
+      "done": "Pronto",
+      "heardType": "Entendi: «{{text}}». Coloquei como {{type}}; revise os dados antes de salvar.",
+      "helpEsType": "«Netflix 189 cada mes» → Recorrente · «Laptop 15000 a 12 meses» → Parcelamento",
+      "helpEnType": "“Netflix 15 every month” → Recorrente · “Laptop 900 over 12 months” → Parcelamento",
+      "retryTitle": "Não consegui ouvir",
+      "retryHint": "Sem pressa: leia os exemplos e toque em «Tentar novamente» quando estiver pronto.",
+      "retryButton": "Tentar novamente"
+    },
+    "scan": {
+      "button": "Escanear cupom",
+      "scanning": "Escaneando…",
+      "done": "Li o cupom. Revise os dados antes de salvar.",
+      "noAmount": "Li o cupom, mas não encontrei o total. Digite manualmente.",
+      "nothing": "Não consegui ler os dados do cupom. Tente com melhor iluminação ou digite manualmente.",
+      "failed": "Não foi possível escanear o cupom. Tente novamente.",
+      "disclaimer": "Escanear cupom: tire a foto com boa luz, de frente e sem cortes. O LunaPay apenas tenta preencher os campos; revise bem todos os dados antes de registrar o pagamento. É sua responsabilidade que estejam corretos."
+    },
+    "linkCard": {
+      "label": "Vincular à data do cartão",
+      "subOn": "É pago com a fatura do seu cartão. Não cria pagamentos em Início.",
+      "subOff": "Cria uma parcela pendente em Início para cada pagamento.",
+      "summary": "Você pagará {{count}} parcelas de ${{amount}}, uma em cada fechamento do seu cartão.",
+      "firstCut": "A primeira entra no seu próximo fechamento, em {{day}} de {{month}}."
+    },
+    "typePicker": {
+      "title": "Que tipo de pagamento é?",
+      "subtitle": "Escolha um para mostrar só o necessário",
+      "change": "Alterar",
+      "changed": "Você mudou para {{type}}. Mantivemos nome, categoria e valor.",
+      "single": {
+        "title": "Pagamento único",
+        "desc": "Só desta vez. Mercado, gasolina, um jantar."
+      },
+      "recurrent": {
+        "title": "Recorrente",
+        "desc": "Se repete sozinho toda semana, quinzena ou mês. Aluguel, luz, Netflix."
+      },
+      "installment": {
+        "title": "Parcelado",
+        "desc": "Um total dividido em pagamentos. Notebook em 12 meses."
+      }
+    },
+    "more": {
+      "title": "Mais opções",
+      "less": "Menos opções",
+      "active_one": "{{count}} ativo",
+      "active_other": "{{count}} ativos",
+      "variable": "Variável",
+      "fixed": "Fixo",
+      "paid": "Pago",
+      "unpaid": "Sem pagar"
+    },
+    "steps": {
+      "label": "Etapa {{n}} de 2",
+      "data": "Dados do pagamento",
+      "amountDate": "Quanto e quando",
+      "next": "Próximo",
+      "back": "Voltar"
+    },
+    "alreadyPaidSub": "Registra como pago hoje",
+    "farPrompt": {
+      "title": "Este pagamento é para mais adiante",
+      "text": "Você o salvou para {{date}}. Ele se repete, como um aluguel ou uma assinatura?",
+      "yes": "Sim, tornar recorrente",
+      "no": "Não, só desta vez"
+    },
+    "desk": {
+      "title": "Novo pagamento",
+      "subtitle": "Registre um gasto e veja como ele afeta seu período.",
+      "tileDesc": {
+        "single": "Um único pagamento",
+        "recurrent": "Se repete a cada período",
+        "installment": "Compra parcelada"
+      },
+      "installmentEmpty": "Digite o valor total e o número de pagamentos para ver o resumo.",
+      "impactEmpty": "Digite um valor e uma data para ver como afeta seu período.",
+      "impactVariable": "Um pagamento variável não conta até você confirmar o valor.",
+      "impactPaid": "Como já está pago, é registrado hoje e não é projetado."
+    },
+    "spaceTag": "Espaço compartilhado · {{name}}",
+    "spaceTagNoName": "Espaço compartilhado",
+    "spacePersonal": "Pessoal",
+    "spaceSwitchTitle": "Registrar em"
+  },
+  "pageHeader": {
+    "greetingMorning": "Bom dia!",
+    "greetingAfternoon": "Boa tarde!",
+    "greetingEvening": "Boa noite!",
+    "settingsAriaLabel": "Configurações",
+    "notificationsAriaLabel": "Notificações",
+    "getPremiumButton": "Obter Premium",
+    "getPremiumAriaLabel": "Obter Premium"
+  },
+  "bottomNav": {
+    "home": "Início",
+    "payments": "Pagamentos",
+    "recurrents": "Recorrentes",
+    "goals": "Metas",
+    "add": "Adicionar pagamento",
+    "settings": "Configurações"
+  },
+  "deskSidebar": {
+    "menu": "Menu",
+    "theme": "Tema",
+    "planFree": "Plano gratuito",
+    "planPremium": "Plano Premium"
+  },
+  "addDropdown": {
+    "manual": "Digitar",
+    "manualHint": "Valor, data e categoria",
+    "voice": "Dizer por voz",
+    "voiceHint": "«Aluguel, 6500, dia 24»",
+    "scan": "Escanear cupom",
+    "scanHint": "Foto do recibo"
+  },
+  "deskSettings": {
+    "freqHelp": "De quanto em quanto tempo você recebe",
+    "daysHelp": "Os dias em que você recebe",
+    "nextHelp": "Calculado com a sua configuração",
+    "incomeOff": "Sem salário fixo",
+    "incomeOn": "Tenho uma renda fixa"
+  },
+  "deskGoals": {
+    "ofTarget": "de {{amount}} · {{pct}}%",
+    "listTitle": "Minhas metas e economias",
+    "toGo": "para cumprir todas as suas metas",
+    "savedSub_one": "em {{count}} meta ativa",
+    "savedSub_other": "em {{count}} metas ativas",
+    "lastDone": "a última: {{name}}",
+    "noneDone": "ainda nenhuma",
+    "noDeadline": "Sem data limite",
+    "depositedOf": "guardado de {{amount}} · {{pct}}%",
+    "overallTitle": "Progresso total",
+    "ofGoals": "das suas metas",
+    "saved": "Economizado",
+    "total": "Meta total",
+    "left": "Restante",
+    "upcoming": "Próximas datas",
+    "selectHint": "Selecione uma meta para ver os detalhes"
+  },
+  "deskRecurrents": {
+    "ofTarget": "de {{amount}} · {{pct}}%",
+    "listTitle": "Meus recorrentes",
+    "ofTotal": "de {{count}} pagamentos recorrentes",
+    "pausedLabel": "Pausados",
+    "pausedSub": "não geram cobranças",
+    "installmentsLabel": "Parcelamentos",
+    "noInstallments": "sem planos ativos",
+    "paidOf": "{{paid}} de {{total}} pagos",
+    "selectHint": "Selecione um pagamento para ver os detalhes",
+    "collapseAll": "Recolher tudo",
+    "expandAll": "Expandir tudo"
+  },
+  "deskPayments": {
+    "hint": "Clique em uma categoria para filtrar os pagamentos e o gráfico.",
+    "hintActive": "Filtrando por {{cat}}. Clique de novo para remover o filtro.",
+    "usedPct": "{{pct}} % da renda usada",
+    "ofIncome": "de {{amount}}",
+    "addShort": "Adicionar",
+    "spentCenter": "Gasto",
+    "clearFilter": "Remover filtro",
+    "paymentsIn": "Pagamentos · {{cat}}",
+    "monthlyIn": "Gastos mensais · {{cat}}",
+    "noPaymentsInCategory": "Sem pagamentos de {{cat}} neste período",
+    "showMoreCats": "Ver os {{count}} restantes",
+    "showLessCats": "Ver menos"
+  },
+  "deskHome": {
+    "import": "Importar",
+    "periodTitle": "Pagamentos",
+    "gaugeTitle": "Progresso do período",
+    "gaugePaid": "Pago",
+    "gaugeEmpty": "Ainda sem pagamentos",
+    "legendPaid": "Pago",
+    "legendPending": "Pendente",
+    "legendOverdue": "Vencido",
+    "afterTitle": "Período seguinte",
+    "nextTitle": "Próximo período",
+    "nextFixed_one": "{{count}} fixo",
+    "nextFixed_other": "{{count}} fixos",
+    "nextVariable_one": "{{count}} variável",
+    "nextVariable_other": "{{count}} variáveis",
+    "overdueTitle": "Vencidos",
+    "toPayTitle": "A pagar",
+    "totalLabel": "Total do período",
+    "paidLabel": "Pago",
+    "pendingLabel": "Pendente",
+    "overdueLabel": "Vencidos",
+    "totalEmpty": "Ainda sem pagamentos",
+    "paidSub_one": "{{count}} pagamento concluído",
+    "paidSub_other": "{{count}} pagamentos concluídos",
+    "pendingSub_one": "{{count}} pagamento a pagar",
+    "pendingSub_other": "{{count}} pagamentos a pagar",
+    "pendingVariables_one": "{{count}} variável sem valor",
+    "pendingVariables_other": "{{count}} variáveis sem valor",
+    "overdueUnit_one": "pagamento",
+    "overdueUnit_other": "pagamentos",
+    "allGood": "Tudo em dia",
+    "paidPct": "{{pct}}% pago",
+    "goPayments": "Ir para Pagamentos",
+    "goSection": "Ir para a seção",
+    "barTipEmpty": "Sem pagamentos neste dia",
+    "barTipCount_one": "{{count}} pagamento",
+    "barTipCount_other": "{{count}} pagamentos",
+    "barTipMore": "e mais {{count}}",
+    "barTipHint": "Semana {{n}} do próximo período",
+    "nextBarsLabel": "Pagamentos por dia do próximo período, semana {{n}} de {{total}}",
+    "tabletNotStarted": "Ainda não começou",
+    "tabletVariablesLabel": "Variáveis",
+    "tabletVariablesUnit": "a definir",
+    "tabletVariablesSome": "Falta definir o valor",
+    "tabletVariablesNone": "Tudo com valor fixo",
+    "barTipOutside": "Pertence ao período seguinte",
+    "weekLabel": "Semana {{n}}",
+    "prevWeek": "Semana anterior",
+    "nextWeek": "Semana seguinte"
+  },
+  "navRail": {
+    "expand": "Expandir menu",
+    "collapse": "Recolher menu",
+    "label": "Menu de navegação",
+    "manageSpace": "Gerenciar espaço"
+  },
+  "activeSpaceHeader": {
+    "newSpaceName": "Novo espaço compartilhado",
+    "personalName": "Pessoal",
+    "pinAriaLabelOn": "Remover como aba principal",
+    "pinAriaLabelOff": "Marcar como aba principal",
+    "menuLeave": "Sair do espaço",
+    "errors": {
+      "passwordRequired": "Digite sua senha para confirmar",
+      "wrongPassword": "Senha incorreta",
+      "leaveError": "Não foi possível sair do espaço"
+    },
+    "deleteModal": {
+      "title": "Excluir Espaço Compartilhado",
+      "description": "Será apagado permanentemente para você e para o seu convidado — todos os pagamentos e rendas do espaço, sem poder desfazer.",
+      "confirmButton": "Excluir espaço permanentemente"
+    },
+    "leaveModal": {
+      "title": "Sair do Espaço Compartilhado",
+      "description": "Você deixará de fazer parte de \"{{name}}\". Os pagamentos que você já adicionou ficam no espaço para o dono.",
+      "leaving": "Saindo…",
+      "confirmButton": "Sair do espaço"
+    },
+    "menuInviteCode": "Ver código de convite"
+  },
+  "notificationsPanel": {
+    "title": "Notificações",
+    "markAllRead": "Marcar todas como lidas",
+    "deleteAll": "Excluir todas",
+    "empty": "Sem notificações",
+    "timeNow": "agora",
+    "timeMinutes": "há {{count}} min",
+    "timeHours": "há {{count}} h",
+    "delete": "Excluir",
+    "section_today": "Hoje",
+    "section_yesterday": "Ontem",
+    "section_earlier": "Anteriores",
+    "groupMovements_one": "{{count}} movimentação em {{space}}",
+    "groupMovements_other": "{{count}} movimentações em {{space}}",
+    "groupNew_one": "{{count}} nova",
+    "groupNew_other": "{{count}} novas",
+    "filter_all": "Todas",
+    "filter_unread": "Não lidas",
+    "filter_overdue": "Vencidos",
+    "filter_upcoming": "Próximos",
+    "showing": "Mostrando {{shown}} de {{total}}",
+    "viewAll": "Ver todas",
+    "pageSubtitle_one": "{{count}} notificação",
+    "pageSubtitle_other": "{{count}} notificações",
+    "summary": "Resumo",
+    "summaryUnread": "Não lidas",
+    "summaryOverdue": "Pagamentos vencidos",
+    "summaryUpcoming": "Próximos a vencer",
+    "goPayments": "Ir para meus pagamentos"
+  },
+  "frequencyPicker": {
+    "fewerOptions": "Menos opções",
+    "moreOptions": "Mais opções"
+  },
+  "categories": {
+    "servicios": "Serviços",
+    "suscripciones": "Assinaturas",
+    "creditos": "Créditos",
+    "renta": "Aluguel",
+    "seguros": "Seguros",
+    "alimentacion": "Alimentação",
+    "transporte": "Transporte",
+    "medicina": "Medicina",
+    "doctor": "Médico",
+    "mantenimiento": "Manutenção",
+    "ahorro": "Economia",
+    "otros": "Outros"
+  },
+  "select": {
+    "placeholder": "Selecione",
+    "searchPlaceholder": "Buscar",
+    "noResults": "Sem resultados"
+  },
+  "payCard": {
+    "status": {
+      "postponed": "Adiado",
+      "paid": "Pago",
+      "paused": "Pausado",
+      "overdueYesterday": "Venceu ontem",
+      "overdueDays_one": "{{count}} dia de atraso",
+      "overdueDays_other": "{{count}} dias de atraso",
+      "dueToday": "Vence hoje",
+      "dueTomorrow": "Vence amanhã",
+      "dueInDays_one": "Vence em {{count}} dia",
+      "dueInDays_other": "Vence em {{count}} dias",
+      "pending": "Pendente",
+      "overdue": "Vencido"
+    },
+    "allPaymentsDone": "Você terminou todos os pagamentos!",
+    "addAmount": "Adicionar valor",
+    "editAmount": "Editar valor",
+    "variableTag": "Pagamento variável",
+    "menu": {
+      "contribute": "Pagar parcela",
+      "postpone": "Adiar",
+      "advance": "Antecipar pagamento",
+      "markUnpaid": "Marcar como não pago",
+      "payFromPayroll": "Pagar do meu salário",
+      "sharedPayment": "Pagamento compartilhado"
+    },
+    "actions": {
+      "postponePayments": "adiar pagamentos",
+      "advancePayments": "antecipar pagamentos"
+    },
+    "group": {
+      "installmentsCount": "{{paid}}/{{total}} pagamentos",
+      "paidCount": "pagas"
+    },
+    "markPaidAriaLabel": "Marcar como pago",
+    "menuTriggerAriaLabel": "Mais opções",
+    "includesPlans_one": "Inclui {{count}} compra parcelada · {{amount}}",
+    "includesPlans_other": "Inclui {{count}} compras parceladas · {{amount}}"
+  },
+  "dates": {
+    "weekAbbrev": "Sem",
+    "biweekAbbrev": "Qz",
+    "units": {
+      "week_one": "semana",
+      "week_other": "semanas",
+      "biweek_one": "quinzena",
+      "biweek_other": "quinzenas",
+      "bimonthly_one": "bimestre",
+      "bimonthly_other": "bimestres",
+      "quarterly_one": "trimestre",
+      "quarterly_other": "trimestres",
+      "semiannual_one": "semestre",
+      "semiannual_other": "semestres",
+      "annual_one": "ano",
+      "annual_other": "anos",
+      "monthly_one": "mês",
+      "monthly_other": "meses"
+    }
+  },
+  "confirmNextPeriodPayModal": {
+    "title": "Marcar como pago?",
+    "descriptionPrefix": "vence em {{day}} de {{month}}, dentro do",
+    "nextPeriodPhrase": "próximo período",
+    "descriptionSuffix": "Tem certeza de que quer marcá-lo como pago agora?",
+    "confirm": "Sim, marcar como pago"
+  },
+  "cobroPeriodFields": {
+    "periodLabel": "Período de pagamentos",
+    "payDayLabel": "Dia de pagamento",
+    "payDaysLabel": "Dias de pagamento",
+    "monthlyHelperPrefix": "O período começa no dia"
+  },
+  "datePicker": {
+    "selectPlaceholder": "Selecione uma data",
+    "quick": {
+      "today": "Hoje",
+      "tomorrow": "Amanhã",
+      "endOfMonth": "Fim do mês",
+      "nextMonth": "+1 mês"
+    }
+  },
+  "feedbackPromptModal": {
+    "title": "Conte como tem sido sua experiência com o app",
+    "subtitle": "Seus comentários são importantes para nós.",
+    "cta": "Enviar meu feedback",
+    "hint": "Um formulário externo será aberto em uma nova aba.",
+    "remindLater": "Lembrar em 3 dias"
+  },
+  "patchNotesModal": {
+    "title": "Novidades"
+  },
+  "premiumLock": {
+    "finePrint": "Somente para novos usuários. Ao final do teste, {{price}} {{currency}} por mês.",
+    "ctaNoTrial": "Obter Premium",
+    "finePromo": "Promoção: -{{pct}}%, a partir de {{price}}"
+  },
+  "goalsTray": {
+    "label": "Minhas metas",
+    "ariaLabel": "Minhas metas — deslize para cima para abrir"
+  },
+  "deleteGoalModal": {
+    "title": "Excluir \"{{name}}\"",
+    "descriptionWithMoney": "Você tem {{amount}} guardados nesta meta. O que quer fazer com esse dinheiro?",
+    "returnAndDelete": "Devolver ao Disponível e excluir",
+    "discardAndDelete": "Excluir sem devolver o dinheiro",
+    "descriptionNoMoney": "Esta ação não pode ser desfeita."
+  },
+  "installmentAbonarModal": {
+    "title": "Pagar parcela",
+    "badge": "Pagamento {{current}} de {{total}}",
+    "referenceAmount": "Valor de referência",
+    "totalDebt": "Total da dívida",
+    "amountLabel": "Quanto você vai pagar",
+    "amountError": "Digite quanto você vai pagar",
+    "paymentPlan": "Plano de pagamentos",
+    "confirmButton": "Confirmar pagamento da parcela",
+    "remainingPending": "Ficarão {{amount}} pendentes neste pagamento.",
+    "planAdjusts": "O plano é ajustado de {{oldTotal}} para {{newTotal}} pagamentos no total."
+  },
+  "newSharedSpacePanel": {
+    "premiumCtaTitle": "Assine o Premium para criar um Espaço Compartilhado",
+    "premiumCtaText": "Controle os gastos com seu parceiro, colegas de casa ou quem você quiser — até 2 pessoas a mais, em um espaço separado da sua conta pessoal.",
+    "createTitle": "Criar Espaço Compartilhado",
+    "spaceNameLabel": "Nome do espaço",
+    "spaceNamePlaceholder": "Ex.: Casa compartilhada",
+    "creating": "Criando…",
+    "create": "Criar",
+    "nameRequiredError": "Dê um nome ao espaço",
+    "createGenericError": "Não foi possível criar o espaço",
+    "ownedText": "Você já é dono de um Espaço Compartilhado — só pode ter um próprio.",
+    "joinTitle": "Entrar em um Espaço Compartilhado",
+    "joinText_one": "Você pode entrar em mais {{count}} espaço compartilhado. O código de acesso tem 6 dígitos — deve ser fornecido pelo criador do espaço.",
+    "joinText_other": "Você pode entrar em mais {{count}} espaços compartilhados. O código de acesso tem 6 dígitos — deve ser fornecido pelo criador do espaço.",
+    "joining": "Entrando…",
+    "join": "Entrar",
+    "joinCodeLengthError": "O código deve ter 6 dígitos",
+    "joinCodeInvalid": "Código inválido",
+    "maxJoined": "Você já participa do máximo de 3 espaços compartilhados como convidado.",
+    "deskTitle": "Novo espaço compartilhado",
+    "deskSub": "Divida os gastos com seu parceiro ou colegas de casa, sem misturar com sua conta pessoal.",
+    "upsellTitle": "Crie seu próprio espaço",
+    "upsellSub": "Uma função Premium",
+    "perk1Title": "Até 2 pessoas a mais",
+    "perk1Sub": "em um espaço separado da sua conta",
+    "perk2Title": "Gastos de todos em um só lugar",
+    "perk2Sub": "quem pagou o quê e quanto falta",
+    "perk3Title": "Avisos de mudanças",
+    "perk3Sub": "você sabe quando alguém registra um pagamento",
+    "createSub": "Você pode ter um próprio",
+    "ownedTitle": "Você já tem seu espaço",
+    "ownedSub": "Você só pode ter um próprio",
+    "goToSpace": "Ir para o meu espaço",
+    "joinSubFree": "Grátis, sem Premium",
+    "joinSub": "Se você foi convidado para um",
+    "codeAria": "Código de acesso de 6 dígitos"
+  },
+  "premiumPage": {
+    "title": "Assine o Premium",
+    "subtitle": "Desbloqueie todas as funções e leve suas finanças para o próximo nível.",
+    "benefits": {
+      "simulatorTitle": "Simule suas finanças",
+      "simulatorDesc": "Veja como um gasto ou renda afetará seu período atual e os seguintes, antes de confirmar.",
+      "sharedTitle": "Crie seu Espaço Compartilhado",
+      "sharedDesc": "Gerencie gastos com seu parceiro ou colegas de casa em um espaço próprio.",
+      "pdfTitle": "Exporte relatórios em PDF",
+      "pdfDesc": "Gere relatórios dos seus gastos prontos para imprimir ou compartilhar.",
+      "csvTitle": "Exporte seus dados em CSV",
+      "csvDesc": "Baixe todas as suas informações para analisá-las onde quiser.",
+      "goalsTitle": "Metas sem limite",
+      "goalsDesc": "Crie todas as metas de economia que quiser, sem ficar com uma só.",
+      "simulatorShort": "Veja o efeito antes de confirmar.",
+      "sharedShort": "Gastos com seu parceiro ou colegas de casa.",
+      "goalsShort": "Quantas você quiser.",
+      "reportsTitle": "Relatórios e exportação",
+      "reportsShort": "Imprima, compartilhe ou analise.",
+      "reportsDesc": "Gere relatórios em PDF e baixe seus dados em CSV para analisá-los onde quiser."
+    },
+    "trialPill": "{{days}} dias grátis, cancele quando quiser",
+    "annualSaving": "Você economiza {{saving}} · {{perMonth}} por mês",
+    "choosePlan": "Escolha seu plano",
+    "monthly": "Mensal",
+    "monthlyPriceSuffix": "{{currency}} / mês",
+    "mostPopular": "Mais popular",
+    "annual": "Anual",
+    "annualPriceSuffix": "{{currency}} / ano",
+    "continueWithPlan": "Continuar com o plano {{plan}}",
+    "termsAccept": "Aceito a cobrança recorrente do plano escolhido até eu cancelar, conforme os Termos e Condições.",
+    "backToPlans": "Voltar aos planos",
+    "checkoutLoading": "Carregando formulário de pagamento…",
+    "checkoutConfirming": "Confirmando seu pagamento…",
+    "checkoutError": "Não foi possível carregar o formulário de pagamento. Tente novamente.",
+    "checkoutRetry": "Tentar novamente",
+    "androidPurchaseProcessing": "Processando sua compra…",
+    "androidPurchaseError": "Não foi possível concluir a compra. Tente novamente.",
+    "referralCta": "Convide 3 amigos e ganhe 2 meses GRÁTIS",
+    "restrictionsApply": "Aplicam-se restrições.",
+    "cancelAnytime": "Cancele quando quiser. Sem cobranças ocultas.",
+    "restorePurchases": "Restaurar compras.",
+    "restoringPurchases": "Restaurando suas compras…",
+    "restoreSuccess": "Pronto! Seu Premium já está ativo.",
+    "restoreEmpty": "Não encontramos compras para restaurar nesta conta do Google.",
+    "restoreError": "Não foi possível restaurar suas compras. Tente novamente.",
+    "restoreErrorDetail": "Detalhe: {{detail}}",
+    "alreadyPremiumSamePlatform": "Você já é Premium. Gerencie sua assinatura em Configurações > Minha assinatura.",
+    "alreadyPremiumViaStripe": "Você já tem o Premium ativo, gerenciado pela web (Stripe).",
+    "alreadyPremiumViaGooglePlay": "Você já tem o Premium ativo, gerenciado pela Google Play Store no app.",
+    "adminGrantedBanner": "Você tem acesso ao Premium concedido pelo administrador. Se quiser apoiar o projeto, pode assinar mesmo assim:",
+    "startTrial": "Iniciar teste grátis de {{days}} dias",
+    "termsAcceptTrial": "Aceito que, ao terminar os {{days}} dias grátis, o plano escolhido seja cobrado de forma recorrente até eu cancelar, conforme os Termos e Condições.",
+    "trialFinePrint": "Somente para usuários que nunca assinaram antes. Ao terminar o teste de {{days}} dias, será cobrado {{price}} {{suffix}}.",
+    "back": "Voltar",
+    "titleLead": "Assine",
+    "checkoutTitle": "Pagamento seguro",
+    "introMonths_one": "Preço especial no primeiro mês",
+    "introMonths_other": "Preço especial nos primeiros {{count}} meses",
+    "introYears_one": "Preço especial no primeiro ano",
+    "introYears_other": "Preço especial nos primeiros {{count}} anos",
+    "introForever": "Preço especial",
+    "introFineMonths_one": "No primeiro mês são cobrados {{intro}}; depois, {{price}} {{suffix}}.",
+    "introFineMonths_other": "Nos primeiros {{count}} meses são cobrados {{intro}} por mês; depois, {{price}} {{suffix}}.",
+    "introFineYears_one": "No primeiro ano são cobrados {{intro}}; depois, {{price}} {{suffix}}.",
+    "introFineYears_other": "Nos primeiros {{count}} anos são cobrados {{intro}} por ano; depois, {{price}} {{suffix}}."
+  },
+  "spaceSwitcher": {
+    "noPending": "Sem pagamentos pendentes",
+    "pendingCount_one": "{{count}} pendente",
+    "pendingCount_other": "{{count}} pendentes",
+    "overdueCount_one": "{{count}} vencido",
+    "overdueCount_other": "{{count}} vencidos",
+    "railLabel": "Espaços",
+    "moreSpaces_one": "mais {{count}} espaço",
+    "moreSpaces_other": "mais {{count}} espaços",
+    "showLess": "Mostrar menos",
+    "railCreatePremium": "Criar espaço compartilhado"
+  },
+  "coachmarks": {
+    "skipTutorial": "Pular tutorial",
+    "next": "Próximo",
+    "home": {
+      "metricCard": {
+        "title": "Seu período em um relance",
+        "text": "Aqui você vê quanto precisa pagar neste período. Toque em \"Período atual\" ou \"Próximo período\" para mudar a visualização."
+      },
+      "addButton": {
+        "title": "Adicione seu primeiro pagamento",
+        "text": "Tudo começa aqui — a partir deste botão você registra qualquer gasto, seja único, recorrente ou parcelado."
+      },
+      "rail": {
+        "title": "Aqui você verá seus pagamentos",
+        "text": "De relance, você saberá quais já venceram, quais vencem neste período e quais continuam pendentes."
+      },
+      "paidCollapse": {
+        "title": "O que você já pagou",
+        "text": "Fica guardado aqui, recolhido, para não atrapalhar — mas você pode revisar ou desfazer quando quiser."
+      },
+      "spaceSwitcher": {
+        "title": "Mude de espaço quando quiser",
+        "text": "Toque aqui para ver sua conta Pessoal e seus Espaços Compartilhados, ou para criar um novo com um código."
+      },
+      "settingsGear": {
+        "title": "Todo o seu perfil, a um toque",
+        "text": "Daqui você acessa as Configurações: sua conta, categorias, período de recebimento, notificações e aparência."
+      }
+    },
+    "nuevoPago": {
+      "tabs": {
+        "title": "3 formas de registrar um pagamento",
+        "text": "\"Único\" é um gasto de uma só vez. \"Recorrente\" se repete toda semana/quinzena/mês. \"Parcelado\" é para pagamentos em parcelas com um número fixo de prestações."
+      },
+      "category": {
+        "title": "Escolha ou crie uma categoria",
+        "text": "Cada categoria traz seu próprio ícone e cor — você pode personalizá-los depois em Configurações."
+      },
+      "variable": {
+        "title": "Escolha «Valor variável»",
+        "text": "Use em pagamentos como luz ou água, em que o valor exato só é conhecido quando chega a conta."
+      }
+    },
+    "gastos": {
+      "disponible": {
+        "title": "O que sobra disponível",
+        "text": "Aqui você verá quanto sobra neste período, calculado com seu salário (se você configurou) mais as rendas extras que registrar."
+      },
+      "addIncome": {
+        "title": "Registre suas rendas",
+        "text": "Freelance, um bônus ou sobrou algo do período passado? Adicione aqui para que o disponível seja exato."
+      },
+      "categoryChips": {
+        "title": "Filtre por categoria",
+        "text": "Toque em qualquer uma para ver só esses gastos no gráfico abaixo."
+      },
+      "monthlyChart": {
+        "title": "Sua tendência mensal",
+        "text": "Compare quanto você gastou mês a mês — útil para identificar padrões."
+      }
+    },
+    "recurrentes": {
+      "stats": {
+        "title": "Seus pagamentos ativos, em um relance",
+        "text": "Aqui você vê quantos recorrentes tem ativos ou pausados e quanto somam por mês."
+      },
+      "filtroTipo": {
+        "title": "Recorrentes vs. Parcelamentos",
+        "text": "Um recorrente não tem data final (como a Netflix). Um parcelamento tem — um número fixo de pagamentos, como um celular em 12 meses."
+      }
+    },
+    "perfil": {
+      "cobro": {
+        "title": "Configure seu período de recebimento",
+        "text": "Aqui você define de quanto em quanto tempo recebe — semanal, quinzenal ou mensal — para que o app organize tudo em torno disso."
+      },
+      "categorias": {
+        "title": "Deixe as categorias do seu jeito",
+        "text": "Mude o ícone e a cor de qualquer categoria ou crie as suas próprias."
+      },
+      "notificaciones": {
+        "title": "Não deixe um pagamento passar",
+        "text": "Ative os lembretes para que o app avise antes do vencimento de cada pagamento."
+      }
+    },
+    "metas": {
+      "resumen": {
+        "title": "Assim você controla suas metas",
+        "text": "Aqui você verá quanto falta economizar no total e quantas metas você já concluiu."
+      },
+      "tabs": {
+        "title": "Ativas vs. concluídas",
+        "text": "Alterne entre as metas em que você ainda está economizando e as que já terminou."
+      },
+      "lista": {
+        "title": "Toque em qualquer meta",
+        "text": "Entre para contribuir, retirar, editar ou marcá-la como concluída."
+      },
+      "addPill": {
+        "title": "Crie sua primeira meta",
+        "text": "Dê um nome, um valor-alvo e, se quiser, uma data limite — tudo começa aqui."
+      }
+    },
+    "stepOf": "Etapa {{n}} de {{total}}"
+  },
+  "splitContributionsModal": {
+    "rowDone": "Pronto",
+    "confirm": "Confirmar",
+    "saveTotalError": "Erro ao salvar o valor",
+    "settleError": "Erro ao marcar como pago",
+    "fundInsufficientNotice": "O Fundo Compartilhado não foi suficiente para cobrir todo o pagamento — já foi aplicado o máximo possível ({{amount}}). Complete o restante com o salário de algum membro.",
+    "complete": "Completo",
+    "remaining": "Restam: {{amount}}",
+    "membersLabel": "Membros",
+    "sharedFundName": "Fundo Compartilhado",
+    "notRegistered": "Sem registrar",
+    "noBalance": "Sem saldo",
+    "exceedsAvailable": "Você não pode exceder o disponível ({{amount}})",
+    "saveError": "Erro ao salvar",
+    "memberFallback": "Membro",
+    "youSuffix": " (você)",
+    "availableHint": "Disponível: {{available}} de {{total}}",
+    "marking": "Marcando…",
+    "pay": "Pagar",
+    "fillRemaining": "Completar com o restante ({{amount}})"
+  },
+  "goalsOverlay": {
+    "newGoalAriaLabel": "Nova meta",
+    "closeAriaLabel": "Fechar Metas — deslize para baixo"
+  },
+  "settingsSharedSpacePage": {
+    "joinFab": "Entrar em Espaço Compartilhado",
+    "regenerate": "Gerar",
+    "copyCode": "Copiar código",
+    "regenConfirm": "Gerar um novo código? O anterior deixará de funcionar.",
+    "permTileOn": "Permitido",
+    "permTileOff": "Não permitido",
+    "permSummary": "{{on}} de {{total}} permissões",
+    "removeFromSpace": "Remover do espaço",
+    "title": "Espaço Compartilhado",
+    "description": "Crie um espaço, entre com um código ou gerencie membros e permissões do espaço que você já tem.",
+    "invitedSpacesLabel": "Espaços aos quais você foi convidado",
+    "joinDescription": "O código de acesso deve ter 6 dígitos. Deve ser fornecido pelo criador do espaço.",
+    "period": "Período: {{freq}}",
+    "notifyMeLabel": "Notificar sobre mudanças",
+    "notifyMeSubGuest": "Avisos quando o dono adicionar, marcar como pago ou excluir um pagamento aqui",
+    "notifyMeSubOwner": "Avisos quando o seu convidado adicionar, marcar como pago ou excluir um pagamento aqui",
+    "leave": "Sair",
+    "changesSaved": "Alterações salvas",
+    "expelError": "Não foi possível remover o convidado",
+    "expelSuccess": "Convidado removido",
+    "clearDataError": "Não foi possível apagar os dados",
+    "clearDataSuccess": "Pagamentos e rendas do espaço apagados",
+    "accessCodeLabel": "Código de acesso",
+    "copied": "Copiado",
+    "inviteHint_one": "Você pode convidar mais {{count}} usuário",
+    "inviteHint_other": "Você pode convidar mais {{count}} usuários",
+    "spaceFullText": "Espaço cheio — remova alguém para dar lugar a outra pessoa",
+    "guestFallback": "Convidado",
+    "expel": "Remover",
+    "expelling": "Removendo…",
+    "confirmExpel": "Remover {{name}}? Os pagamentos que a pessoa já adicionou ficam no espaço.",
+    "permGroupPayments": "Pagamentos e fundo",
+    "permAdd": "Adicionar pagamentos",
+    "permEdit": "Editar pagamentos",
+    "permMarkPaid": "Marcar como pago/não pago",
+    "permDelete": "Excluir pagamentos",
+    "permAddIncome": "Adicionar rendas extras",
+    "permAddFunds": "Adicionar fundos ao Fundo Compartilhado",
+    "permGroupGoals": "Metas",
+    "permAddGoals": "Criar metas",
+    "permEditGoals": "Editar metas",
+    "permDeleteGoals": "Excluir metas",
+    "permContributeGoals": "Contribuir para metas",
+    "permWithdrawGoals": "Retirar de metas",
+    "permWithdrawGoalsSub": "Pode retirar dinheiro que outros membros contribuíram",
+    "clearDataButton": "Apagar pagamentos e rendas",
+    "confirmClearText": "TODOS os pagamentos e rendas de \"{{name}}\" serão apagados, sem poder desfazer. O espaço, o código e os membros permanecem iguais.",
+    "clearing": "Apagando…",
+    "clearAll": "Apagar tudo",
+    "deleteSpaceButton": "Excluir espaço",
+    "deskJoin": "Entrar com código",
+    "deskNew": "Novo espaço",
+    "deskOwnerBadge": "Seu espaço",
+    "deskMembers_one": "{{count}} membro",
+    "deskMembers_other": "{{count}} membros",
+    "deskConfig": "Configurações do espaço",
+    "deskMembersTitle": "Membros",
+    "deskDanger": "Zona de perigo",
+    "joinSub": "O código tem 6 dígitos. Quem o fornece é o criador do espaço.",
+    "emptyTitle": "Você ainda não está em nenhum espaço",
+    "emptySub": "Entre com um código ou crie o seu para compartilhar pagamentos e metas.",
+    "joinCardTitle": "Entrar com um código",
+    "joinCardSub": "Peça ao criador do espaço o código de 6 dígitos.",
+    "createCardTitle": "Criar um espaço",
+    "createCardSub": "Compartilhe pagamentos, metas e fundo com seu parceiro ou colegas de casa — até 2 pessoas a mais.",
+    "createCardButton": "Criar espaço",
+    "deskEmpty": "Você ainda não participa de nenhum espaço. Entre com um código ou crie o seu.",
+    "invitedSpacesCount": "Espaços aos quais você foi convidado · {{n}} de 3",
+    "deskNewTitle": "Novo espaço",
+    "deskNewDesc": "Crie um espaço para compartilhar pagamentos, metas e fundos com quem você convidar.",
+    "permissionSaveError": "Não foi possível salvar a alteração ({{code}})."
+  },
+  "app": {
+    "toast": {
+      "markPaidError": "Erro ao marcar como pago",
+      "registerPaymentError": "Erro ao registrar o pagamento",
+      "paymentNotFoundError": "Erro: pagamento não encontrado",
+      "saveAmountError": "Erro ao salvar o valor",
+      "payFromFundError": "Erro ao pagar com o Fundo",
+      "paidFromFund": "{{name}} pago com o Fundo — {{amount}}",
+      "registered": "{{name}} registrado — {{amount}}",
+      "registerContributionError": "Erro ao registrar o pagamento da parcela",
+      "contributionRegistered": "Pagamento da parcela registrado — {{amount}}",
+      "amountSavedFor": "Valor salvo para {{name}} — {{amount}}",
+      "unmarkError": "Erro ao desmarcar o pagamento",
+      "markedUnpaid": "{{name}} marcado como não pago",
+      "postponeError": "Erro ao adiar",
+      "postponed": "{{name}} adiado",
+      "genericError": "Erro",
+      "returnedToCurrentPeriod": "Pagamento devolvido ao período atual",
+      "paymentDeleted": "Pagamento excluído",
+      "reactivateError": "Erro ao reativar",
+      "reactivated": "{{name}} reativado",
+      "saveError": "Erro ao salvar",
+      "paymentUpdated": "Pagamento atualizado",
+      "added": "{{name}} adicionado",
+      "paymentAdded": "Pagamento adicionado",
+      "installmentCreated": "Pagamento {{current}} de {{total}} criado",
+      "remanenteConflict": "Esse período já tem um saldo de {{amount}} — veja em \"Rendas extras do período\"",
+      "paused": "{{name}} pausado",
+      "setDefaultTabError": "Erro ao salvar sua aba principal",
+      "defaultTabSet": "\"{{name}}\" é sua aba principal",
+      "fallbackPaymentName": "Pagamento",
+      "fallbackSpaceName": "Espaço",
+      "fetchPaymentsError": "Não foi possível carregar seus pagamentos. Verifique sua conexão.",
+      "fallbackIncomeName": "renda extra",
+      "installmentCharged": "Parcela {{n}}/{{total}} de «{{name}}» lançada no seu cartão",
+      "cardDebtRestored": "Somado à dívida de {{name}}: {{amount}}",
+      "cardPlanCreated": "«{{name}}» foi vinculada a {{card}}",
+      "paymentAddedFar": "Salvo para {{date}}",
+      "edit": "Editar",
+      "repeatMonthly": "Repetir todo mês"
+    },
+    "confirm": {
+      "deleteThisPayment": "Excluir este pagamento?",
+      "deleteRecurrent": "Excluir o pagamento recorrente \"{{name}}\"?\nOs pagamentos já realizados serão mantidos no histórico.",
+      "cancelInstallments": "Cancelar as parcelas restantes de \"{{name}}\"?\nOs pagamentos já realizados serão mantidos no histórico.",
+      "cancelInstallmentsNoHistory": "Cancelar as parcelas restantes de \"{{name}}\"?"
+    }
+  },
+  "patchNotes": {
+    "v0_9_1036": {
+      "item0": "Início: agora você vê três períodos em um carrossel (atual, próximo e seguinte) com setas e pontos para deslizar entre eles.",
+      "item1": "Cartões redesenhados: o detalhe mostra «Próximo fechamento» e «Dívida total» com um detalhamento claro, e seus pagamentos aparecem aplicados às parcelas de compras parceladas.",
+      "item2": "Se um pagamento cobrir o fechamento completo, o cartão encerra o ciclo e a sobra fica a seu favor para o próximo.",
+      "item3": "Luna com globo de cristal: ao tocá-lo, você vai para seus pagamentos pendentes ou vencidos.",
+      "item4": "Novo início do app (onboarding) para celular e tablet, com a opção «Ajustar em fim de semana».",
+      "item5": "Configurações › Período de recebimento: escolha seus dois dias de recebimento quinzenal em uma tabela de 1 a 31, em vez de digitá-los.",
+      "item6": "Importar: as movimentações que formam um pagamento recorrente ficam vinculadas ao histórico dele, com os pagamentos futuros incluídos.",
+      "item7": "Metas e Recorrentes no celular: agora você pode rolar até o fim do histórico no detalhe.",
+      "item8": "Novo pagamento: escolha «Valor fixo» ou «Valor variável» ao lado do valor, sem procurar em «Mais opções»."
+    },
+    "v0_9_991": {
+      "item0": "Novo design em todo o app: Início, Gastos, Recorrentes, Metas e Configurações refeitos para celular, tablet e computador, com tema claro e escuro.",
+      "item1": "Celular: novo Início, barra inferior com Configurações, seletor de espaços renovado e linhas de pagamento mais limpas.",
+      "item2": "Tablet: barra lateral com todos os seus espaços e telas pensadas para tablet na vertical e na horizontal.",
+      "item3": "Computador: tela cheia com menu lateral, menu «⋮» em cada pagamento (também com clique direito), notificações em janela flutuante e mensagens de ajuda ao passar o mouse.",
+      "item4": "Todas as janelas (novo pagamento, cartões, categorias, metas, confirmações, horário do aviso, conta…) agora compartilham o mesmo estilo: folha no celular e caixa de diálogo no tablet e no computador.",
+      "item5": "Novo: «Ajustar em fim de semana». Se o seu dia de recebimento cair em sábado ou domingo, escolha movê-lo para o dia útil mais próximo, para a sexta anterior ou para a segunda seguinte (também em espaços compartilhados).",
+      "item6": "Ao alterar sua renda, o app pergunta desde quando a mudança vale.",
+      "item7": "Espaço Compartilhado redesenhado: permissões de cada convidado como fichas, criar um novo espaço sem sair da tela e moeda em seletor.",
+      "item8": "Configurações redesenhadas: Notificações, Aparência, Idioma, Conta, Exportar e uma nova página completa para Importar seus pagamentos.",
+      "item9": "Pagamentos recorrentes e parcelados: agora você sempre vê os do período atual e dos dois seguintes, não importa se você recebe por semana, quinzena ou mês.",
+      "item10": "Gráfico do próximo período por semanas e medidor «Progresso do período» corrigido.",
+      "item11": "Premium renovado: planos mais claros, teste grátis e promoções à vista, e preços tomados direto da loja. Ao assinar, mostramos como ficaria o pagamento para adicioná-lo aos seus lembretes.",
+      "item12": "Compras pelo Google Play mais confiáveis: corrigimos assinaturas que ficavam sem confirmação.",
+      "item13": "Para excluir sua conta com uma assinatura vigente, o app agora pede que você a cancele primeiro.",
+      "item14": "Telas de carregamento com esqueletos, interruptores que ficam bons no claro e no escuro, e animações de entrada e saída mais fluidas."
+    },
+    "v0_9_183": {
+      "item0": "Novo: fixe sua aba principal. Toque no ícone de pin ao lado do nome de Pessoal ou de um Espaço Compartilhado para que essa seja a primeira que você vê sempre que abrir ou recarregar o app."
+    },
+    "v0_9_135": {
+      "item0": "Novo: Espaço Compartilhado — divida as contas da casa, o aluguel ou o mercado com seu parceiro ou colega de casa, em um espaço separado da sua conta Pessoal.",
+      "item1": "Se você é Premium, pode criar seu próprio Espaço Compartilhado (com seu próprio período de recebimento) e convidar alguém com um código de 6 dígitos.",
+      "item2": "Sem precisar do Premium, você pode entrar em até 3 Espaços Compartilhados com o código que compartilharem com você.",
+      "item3": "O dono decide o que cada convidado pode fazer no espaço: adicionar pagamentos, editá-los, marcá-los como pagos, excluí-los ou adicionar rendas extras — cada permissão é ativada separadamente.",
+      "item4": "Tudo é sincronizado na hora entre quem compartilha o espaço, sem precisar recarregar o app.",
+      "item5": "Alterne entre sua conta Pessoal e seus Espaços Compartilhados pelo novo seletor empilhado, acima de Início, Gastos e Recorrentes."
+    },
+    "v0_9_88": {
+      "item0": "Novo: em um pagamento variável pendente (como luz ou água), agora você pode anotar o valor assim que souber — pelo menu de opções, \"Adicionar valor\". Fica salvo e pronto para quando você confirmar o pagamento, sem afetar pagamentos passados ou futuros dessa mesma série."
+    },
+    "v0_9_71": {
+      "item0": "Configurações agora está organizado em um menu — Conta, Categorias, Período de recebimento e renda, Notificações e Aparência, cada um em sua própria tela.",
+      "item1": "Novo: personalize suas categorias com ícones e cores próprios, e crie as suas em Configurações → Categorias."
+    },
+    "v0_9_51": {
+      "item0": "Evoluímos! Agora somos o LunaPay — o mesmo controle da sua quinzena, com novo nome e logo."
+    },
+    "v0_9_48": {
+      "item0": "Os valores agora sempre mostram 2 casas decimais, útil para pagamentos com cartão ou outros valores exatos."
+    },
+    "v0_9_37": {
+      "item0": "Corrigido: o aviso de novidades não aparece mais toda vez que você abre o app."
+    },
+    "v0_9_36": {
+      "item0": "Os menus e janelas pop-up agora entram com uma animação suave vinda de baixo."
+    },
+    "v0_9_34": {
+      "item0": "Agora você pode editar ou excluir uma renda extra já registrada, pelo botão \"Editar\" ao lado de \"Rendas extras deste período\"."
+    },
+    "v0_9_33": {
+      "item0": "Corrigido: o cartão do início agora reconhece corretamente os pagamentos variáveis pendentes, em vez de marcá-los como \"sem pendências\"."
+    },
+    "v0_9_32": {
+      "item0": "Corrigido: as notificações não chegam mais repetidas a cada hora — voltam a respeitar o horário que você configurou."
+    },
+    "v0_9_31": {
+      "item0": "Agora você pode editar a data em que pagou um pagamento único, na tela de edição."
+    },
+    "v0_9_30": {
+      "item0": "Novo fundo animado na tela de início, que muda conforme a hora do dia."
+    }
+  },
+  "errorBoundary": {
+    "title": "Algo deu errado",
+    "message": "O LunaPay encontrou um erro inesperado e não pôde continuar. Recarregue o app para continuar de onde você parou.",
+    "reload": "Recarregar",
+    "signOut": "Sair e tentar novamente"
+  },
+  "payDetailPanel": {
+    "emptyTitle": "Selecione um pagamento",
+    "emptySubtitle": "Aqui você verá o detalhe de cada pagamento",
+    "paidOn": "Pago em",
+    "frequency": "Frequência"
+  },
+  "settingsExport": {
+    "title": "Exportar dados",
+    "intro": "Baixe um arquivo CSV com seus registros ou gere um relatório PDF com gráficos e resumo.",
+    "dataToInclude": "O que incluir",
+    "expenses": "Gastos",
+    "income": "Rendas",
+    "filters": "Filtros",
+    "period": "Período",
+    "since": "A partir de {{date}}",
+    "customHint": "Escolha as datas",
+    "custom": "Personalizado",
+    "spaceLabel": "Espaço",
+    "space": {
+      "personal": "Pessoal"
+    },
+    "dateRange": "Intervalo de datas",
+    "from": "De",
+    "to": "Até",
+    "recordsFound": "Registros encontrados",
+    "downloadCsv": "Baixar CSV",
+    "downloading": "Baixando…",
+    "toast": {
+      "exportError": "Não foi possível gerar o arquivo. Tente novamente."
+    },
+    "premiumMessage": "Exportar seus dados é uma função Premium.",
+    "unknownMember": "Membro",
+    "csv": {
+      "date": "Data",
+      "recordType": "Tipo de registro",
+      "concept": "Descrição",
+      "category": "Categoria",
+      "amount": "Valor",
+      "paid": "Pago",
+      "amountType": "Tipo de valor",
+      "space": "Espaço",
+      "contributors": "Contribuintes",
+      "expenseType": "Gasto",
+      "incomeType": "Renda",
+      "yes": "Sim",
+      "no": "Não",
+      "variable": "Variável",
+      "fixed": "Fixo",
+      "paymentMethod": "Forma de pagamento"
+    },
+    "shortcuts": {
+      "currentPeriod": "Período atual",
+      "previousPeriod": "Período anterior",
+      "currentMonth": "Mês atual",
+      "last3Months": "Últimos 3 meses",
+      "last6Months": "Últimos 6 meses",
+      "allTime": "Todo o histórico"
+    },
+    "format": "Formato",
+    "pdf": {
+      "balance": "Balanço",
+      "categoryChart": "Gastos por categoria",
+      "categoryChartContinued": "Gastos por categoria (continuação)",
+      "expenseList": "Lista de gastos",
+      "memberSpending": "Gasto por membro",
+      "colType": "Tipo",
+      "colNote": "Nota",
+      "goalsTitle": "Metas",
+      "created": "Criadas",
+      "completed": "Concluídas",
+      "contributions": "Contribuições",
+      "withdrawals": "Retiradas",
+      "colGoal": "Meta",
+      "fund": "Fundo Compartilhado",
+      "generate": "Gerar PDF",
+      "trendChart": "Gastos e rendas por mês",
+      "pending": "Pendente",
+      "reportTitle": "Relatório financeiro",
+      "subCategoryChart": "Ordenado do maior para o menor gasto",
+      "subTrendChart": "Comparativo dos meses com atividade recente",
+      "subExpenseList": "Detalhe de cada gasto no intervalo escolhido",
+      "subMemberSpending": "Quanto cada um colocou",
+      "subIncome": "Todas as rendas registradas no intervalo escolhido",
+      "subGoals": "Resumo das suas metas de economia no intervalo escolhido",
+      "methodChart": "Por forma de pagamento",
+      "colMethod": "Método",
+      "methodFilterLine": "Método: {{method}}"
+    },
+    "salaryType": "Salário",
+    "fundDepositType": "Contribuição ao Fundo",
+    "method": {
+      "label": "Forma de pagamento",
+      "all": "Todos"
+    },
+    "desk": {
+      "format": "Formato",
+      "csvSub": "Todos os seus registros em uma tabela",
+      "pdfSub": "Relatório com gráficos e resumo"
+    }
+  },
+  "sync": {
+    "syncing": "Sincronizando",
+    "notifTitle": "Não foi possível salvar uma alteração",
+    "body": {
+      "markPaid": "{{name}} não foi marcado como pago. Nenhuma alteração foi feita.",
+      "markUnpaid": "{{name}} não foi desmarcado como pago. Nenhuma alteração foi feita.",
+      "postpone": "{{name}} não foi adiado. Nenhuma alteração foi feita.",
+      "unpostpone": "{{name}} não voltou dos adiados. Nenhuma alteração foi feita.",
+      "update": "As alterações de {{name}} não foram salvas. Nenhuma alteração foi feita.",
+      "delete": "{{name}} não foi excluído. Nenhuma alteração foi feita.",
+      "updateMaster": "As alterações de {{name}} não foram salvas. Nenhuma alteração foi feita.",
+      "pause": "{{name}} não foi pausado. Nenhuma alteração foi feita.",
+      "resume": "{{name}} não foi reativado. Nenhuma alteração foi feita.",
+      "deleteMaster": "{{name}} não foi excluído. Nenhuma alteração foi feita.",
+      "abonar": "O pagamento da parcela de {{name}} não foi registrado. Nenhuma alteração foi feita.",
+      "goalCreate": "A meta {{name}} não foi criada. Nenhuma alteração foi feita.",
+      "goalUpdate": "As alterações da meta {{name}} não foram salvas. Nenhuma alteração foi feita.",
+      "goalAportar": "A contribuição para {{name}} não foi registrada. Nenhuma alteração foi feita.",
+      "goalRetirar": "A retirada de {{name}} não foi registrada. Nenhuma alteração foi feita.",
+      "goalComplete": "A meta {{name}} não foi marcada como concluída. Nenhuma alteração foi feita.",
+      "goalDelete": "A meta {{name}} não foi excluída. Nenhuma alteração foi feita.",
+      "create": "{{name}} não foi criado. Nenhuma alteração foi feita.",
+      "incomeCreate": "A renda {{name}} não foi registrada. Nenhuma alteração foi feita.",
+      "incomeUpdate": "As alterações da renda {{name}} não foram salvas. Nenhuma alteração foi feita.",
+      "incomeDelete": "A renda {{name}} não foi excluída. Nenhuma alteração foi feita.",
+      "cardCreate": "O cartão {{name}} não foi salvo. Nenhuma alteração foi feita.",
+      "cardUpdate": "As alterações de {{name}} não foram salvas. Nenhuma alteração foi feita.",
+      "cardDelete": "{{name}} não foi excluído. Nenhuma alteração foi feita."
+    }
+  },
+  "cards": {
+    "title": "Meus cartões",
+    "description": "Registre seus cartões para identificar de onde sai o seu dinheiro.",
+    "disclaimer": {
+      "title": "Só para organizar seus gastos",
+      "text": "Seus cartões não são formas de pagamento e o LunaPay não tem acesso às suas contas nem aos seus dados bancários. Eles servem apenas para você identificar com o que pagou e organizar melhor seus gastos."
+    },
+    "kind": {
+      "credit": "Crédito",
+      "debit": "Débito"
+    },
+    "network": {
+      "visa": "Visa",
+      "mastercard": "Mastercard",
+      "amex": "Amex"
+    },
+    "bankGroups": {
+      "banks": "Bancos",
+      "digital": "Bancos digitais",
+      "stores": "Lojas de departamento",
+      "other": "Outro"
+    },
+    "otherBank": "Outro banco",
+    "fallbackName": "seu cartão",
+    "cutAndDue": "Fechamento dia {{cut}} · Vencimento dia {{due}}",
+    "addButton": "Adicionar cartão",
+    "empty": {
+      "creditTitle": "Você ainda não tem cartões de crédito",
+      "debitTitle": "Você ainda não tem cartões de débito",
+      "subtitle": "Toque para adicionar um"
+    },
+    "deleteTitle": "Excluir cartão",
+    "deleteMessage": "{{name}} será excluído de Meus cartões.",
+    "form": {
+      "titleNew": "Novo cartão",
+      "titleEdit": "Editar cartão",
+      "kindLocked": "O tipo de cartão não pode ser alterado depois de registrado.",
+      "bank": "Banco",
+      "bankPlaceholder": "Escolha seu banco",
+      "alias": "Apelido",
+      "aliasPlaceholder": "Ex.: Salário",
+      "last4": "Últimos 4",
+      "aliasHelper": "O apelido e os últimos 4 dígitos são opcionais; ajudam a distinguir dois cartões do mesmo banco.",
+      "network": "Bandeira",
+      "form": "Tipo",
+      "physical": "Físico",
+      "digital": "Digital",
+      "days": "Fechamento e vencimento",
+      "debitNote": "Os cartões de débito não têm saldo nem datas: só somam o que você marcar como pago com eles.",
+      "saveNew": "Salvar cartão",
+      "saveEdit": "Salvar alterações"
+    },
+    "errors": {
+      "bank": "Escolha o banco do seu cartão.",
+      "days": "Escolha o dia de fechamento e o dia de vencimento.",
+      "last4": "Os últimos 4 devem ser 4 números."
+    },
+    "picker": {
+      "cutLabel": "Dia de fechamento",
+      "dueLabel": "Dia de vencimento",
+      "hint": "Fecha em {{cut}} · você paga até {{due}} ({{days}} dias)",
+      "nextMonth": "O vencimento cai no mês seguinte ao fechamento.",
+      "sameDay": "O vencimento não pode ser no mesmo dia do fechamento.",
+      "help": "Arraste qualquer um dos dois marcadores, toque em um dia para mover o que está selecionado acima ou digite."
+    },
+    "statementPaymentName": "Pagamento do cartão {{name}}",
+    "statementBadge": "Fatura",
+    "cycleSpend": "Gasto neste fechamento: {{amount}}",
+    "pendingCreditTotal": "Dívida total",
+    "nextCut": {
+      "covered": "Coberto · sobram {{amount}}"
+    },
+    "tablet": {
+      "nextCut": "Próximo fechamento",
+      "nextDue": "Próximo pagamento",
+      "spent": "Gasto neste período",
+      "mostUsed": "Cartão mais usado",
+      "moves": "Movimentações",
+      "owed": "A pagar",
+      "cutWhen": "Fechamento {{when}}",
+      "dueWhen": "Pagamento {{when}}",
+      "share": "{{pct}}% do total",
+      "when_today": "hoje",
+      "when_tomorrow": "amanhã",
+      "when_inDays": "em {{n}} dias",
+      "moves_one": "{{count}} movimentação",
+      "moves_other": "{{count}} movimentações",
+      "none": "—",
+      "colDate": "Data",
+      "colName": "Descrição",
+      "colCategory": "Categoria",
+      "colSpace": "Espaço",
+      "colAmount": "Valor",
+      "cutLabel": "Fechamento",
+      "nextCutLabel": "Próximo fechamento",
+      "dueLabel": "Vencimento"
+    },
+    "detail": {
+      "paidWithCard": "Pago com este cartão",
+      "personalSpace": "Pessoal",
+      "sharedSpaceFallback": "Espaço compartilhado",
+      "noHistory": "Sem pagamentos neste período",
+      "abono": "Pagamento do cartão",
+      "owedThisPeriod": "Você deve neste período"
+    },
+    "alreadyAbonado": "Você já pagou {{amount}}",
+    "earlyPaymentName": "Pagamento de {{name}}",
+    "payStatement": {
+      "title": "Pagar {{name}}",
+      "subtitle": "Fatura de {{amount}}",
+      "fullLabel": "Pagamento total",
+      "partialLabel": "Valor a pagar",
+      "noteFull": "Você paga o total da fatura.",
+      "notePartial": "Ficarão {{amount}} pendentes e passarão para a próxima fatura.",
+      "noteOver": "Você paga {{amount}} a mais; ficarão a seu favor na próxima fatura.",
+      "switchPartial": "Pagar outro valor",
+      "switchFull": "Pagar o total",
+      "confirmFull": "Pagar {{amount}}",
+      "confirmPartial": "Pagar {{amount}}"
+    },
+    "payNow": {
+      "button": "Pagar agora",
+      "title": "Pagar {{name}} agora",
+      "subtitle": "Você gastou {{amount}} neste fechamento.",
+      "subtitleZero": "Sem gastos neste fechamento.",
+      "amountLabel": "Valor a pagar",
+      "amountError": "Digite um valor maior que $0.",
+      "noteFull": "Você paga tudo o que foi gasto até hoje.",
+      "notePartial": "Faltam {{amount}} para o fechamento.",
+      "noteFavor": "Você deve {{owed}}; os {{favor}} restantes ficam a seu favor.",
+      "noteOver": "O excedente fica a seu favor.",
+      "confirm": "Confirmar pagamento",
+      "success": "Você pagou {{amount}} para {{name}}",
+      "subtitleCovered": "Seu pagamento já cobre este fechamento."
+    },
+    "owedThisPeriodChip": "Você deve neste período: {{amount}}",
+    "owedChip": "A pagar: {{amount}}",
+    "bento": {
+      "donutLabel": "Distribuição do que você deve",
+      "statement": "Pendente de fechamentos anteriores",
+      "cycle": "Ciclo em andamento",
+      "plans": "Planos futuros",
+      "totalHint": "Inclui todas as suas mensalidades",
+      "abonosApplied": "Contribuições",
+      "totalOwed": "Total a pagar",
+      "noDebt": "Sem dívida",
+      "plansTitle": "Compras parceladas",
+      "plansCount_one": "{{count}} plano",
+      "plansCount_other": "{{count}} planos",
+      "nextCutPlans": "próximo fechamento {{amount}}",
+      "nextCut": "Próximo fechamento: {{day}} {{month}}",
+      "cycleDay": "Dia {{day}} de {{total}} do ciclo",
+      "dueOn": "Vence: {{day}} {{month}}",
+      "showBreakdown": "Ver detalhamento",
+      "hideBreakdown": "Ocultar detalhamento"
+    },
+    "plans": {
+      "settleName": "Quitação {{name}}",
+      "coveredByAbono": "Pagamento aplicado: {{amount}}",
+      "settleTitle": "Quitar {{name}}",
+      "settleSubtitle": "Pague de uma vez as parcelas que ainda não entraram na sua fatura. O plano não somará mais parcelas.",
+      "settled": "«{{name}}» quitada: {{amount}}",
+      "active": "Em andamento",
+      "done": "Quitados",
+      "owed": "Falta pagar",
+      "nextCutShort": "Próx. fechamento",
+      "cuotaN": "Parcela {{n}} de {{total}}",
+      "startsNext": "Começa no seu próximo fechamento",
+      "perMonthLong": "{{amount}} por mês",
+      "settleMenu": "Quitar plano · {{amount}}",
+      "options": "Opções",
+      "settledTag": "quitada",
+      "delete": "Excluir",
+      "doneMeta": "{{n}} de {{n}} parcelas",
+      "empty": "Você ainda não tem compras parceladas vinculadas a este cartão.",
+      "deleteTitle": "Excluir plano",
+      "deleteMessage": "«{{name}}» deixará de somar parcelas ao seu cartão. O que já está nas suas faturas permanece como está."
+    },
+    "desk": {
+      "owedTotal": "A pagar nos cartões",
+      "cardsCount": "Cartões",
+      "upcoming": "Próximos vencimentos",
+      "topUsed": "Mais usados",
+      "nothingYet": "Ainda não há nada para mostrar.",
+      "cutOf": "Fechamento {{name}}",
+      "dueOf": "Pagamento {{name}}",
+      "footNote": "Só para organizar seus gastos. O LunaPay não acessa suas contas nem dados bancários.",
+      "formDesc": "Escolha o banco e os dados. O cartão é atualizado enquanto você digita.",
+      "detailDescCredit": "Detalhe do seu cartão de crédito: dívida, ciclo e histórico.",
+      "detailDescDebit": "Os cartões de débito mostram apenas o que foi gasto.",
+      "noDebt": "Sem dívida — você está em dia",
+      "debitNote": "Débito: não tem fechamento, data de pagamento nem dívida.",
+      "byCategory": "Gasto por categoria",
+      "cycleTitle": "Ciclo do cartão",
+      "paidHint": "Compras do período atual",
+      "plansDesc": "Todas as compras parceladas deste cartão."
+    },
+    "mobile": {
+      "owedOf": "A pagar · {{name}}",
+      "spentOf": "Gasto · {{name}}",
+      "cycle": "Ciclo",
+      "cycleDay": "Dia {{day}} de {{total}}",
+      "limit": "Vencimento",
+      "plansActive_one": "{{count}} ativo",
+      "plansActive_other": "{{count}} ativos",
+      "history": "Movimentações",
+      "see": "Ver",
+      "more": "Mais info",
+      "less": "Menos",
+      "quickAll": "Tudo {{amount}}",
+      "quickStatement": "Fatura {{amount}}",
+      "quickCuota": "Parcela mensal {{amount}}",
+      "typeAmount": "Digite um valor ou toque em um atalho.",
+      "debitPreview": "Débito"
+    }
+  },
+  "paymentMethod": {
+    "addCard": "Adicionar cartão",
+    "label": "Pago com",
+    "cash": "Dinheiro",
+    "groupCash": "Sem cartão",
+    "changeAction": "Alterar forma de pagamento",
+    "changeTitle": "Com o que foi pago?",
+    "payTitle": "Com o que você pagou?",
+    "payConfirm": "Pagar",
+    "deletedCredit": "Cartão de crédito excluído",
+    "deletedDebit": "Cartão de débito excluído",
+    "deletedCard": "Cartão excluído",
+    "cutSoon": "Este cartão fecha em {{date}}. Este pagamento entrará nesse fechamento.",
+    "cutSameDay": "Este cartão fecha em {{date}}. Este pagamento entrará no próximo fechamento."
+  },
+  "apiErrors": {
+    "operationFailed": "Erro na operação",
+    "connectionError": "Erro de conexão",
+    "sessionNotFound": "Sessão não encontrada",
+    "registerContributionFailed": "Erro ao registrar o pagamento da parcela",
+    "registerContributionConnectionError": "Erro de conexão ao registrar o pagamento da parcela",
+    "markPaidFailed": "Erro ao marcar como pago",
+    "markPaidConnectionError": "Erro de conexão ao marcar como pago",
+    "payFromFundFailed": "Erro ao pagar com o Fundo",
+    "payFromFundConnectionError": "Erro de conexão ao pagar com o Fundo",
+    "updateFundFailed": "Erro ao atualizar o Fundo",
+    "updateFundConnectionError": "Erro de conexão ao atualizar o Fundo",
+    "saveAmountFailed": "Erro ao salvar o valor",
+    "saveAmountConnectionError": "Erro de conexão ao salvar o valor",
+    "unmarkPaymentFailed": "Erro ao desmarcar o pagamento",
+    "unmarkPaymentConnectionError": "Erro de conexão ao desmarcar o pagamento",
+    "addFundsFailed": "Erro ao contribuir para o Fundo",
+    "addFundsConnectionError": "Erro de conexão ao contribuir para o Fundo",
+    "deleteFundEntryFailed": "Erro ao excluir",
+    "deleteFundEntryConnectionError": "Erro de conexão ao excluir"
+  },
+  "luna": {
+    "when": {
+      "today": "hoje",
+      "tomorrow": "amanhã",
+      "inDays_one": "em {{count}} dia",
+      "inDays_other": "em {{count}} dias"
+    },
+    "nextPayment": "Próximo: {{name}} · {{when}}",
+    "progress": "{{done}} de {{total}} pagamentos",
+    "happy": {
+      "title": "Em dia"
+    },
+    "attentive": {
+      "titleToday": "Hoje vence {{name}}",
+      "titleTomorrow": "Amanhã vence {{name}}",
+      "subMore_one": "+{{count}} pagamento esta semana",
+      "subMore_other": "+{{count}} pagamentos esta semana",
+      "subNone": "Sem mais pagamentos esta semana"
+    },
+    "worried": {
+      "title_one": "{{count}} pagamento vencido",
+      "title_other": "{{count}} pagamentos vencidos",
+      "subMore": "{{names}} e mais {{count}}"
+    },
+    "celebrating": {
+      "title": "Período concluído",
+      "sub": "Você pagou tudo"
+    },
+    "sleeping": {
+      "title": "Tudo tranquilo",
+      "sub": "Próximo: {{name}} · {{when}}"
+    },
+    "waving": {
+      "title": "Oi, eu sou a Luna",
+      "sub": "Adicione seu primeiro pagamento"
+    }
+  },
+  "inviteCodeModal": {
+    "title": "Código de convite",
+    "description": "Compartilhe com quem você quiser convidar para o seu espaço.",
+    "copy": "Copiar código",
+    "copied": "Copiado",
+    "copyError": "Não foi possível copiar o código",
+    "hint": "Você pode encontrá-lo depois em Configurações › Espaço compartilhado › {{name}}, ou no menu ⋮ do título do espaço.",
+    "close": "Pronto"
+  },
+  "updatePrompt": {
+    "title": "Há uma nova versão",
+    "description": "Atualize o LunaPay pelo Google Play para ter as últimas melhorias.",
+    "update": "Atualizar",
+    "later": "Agora não"
+  },
+  "premiumThanks": {
+    "title": "Obrigado por assinar!",
+    "subtitle": "Você já é Premium. Aproveite todas as funções do LunaPay.",
+    "question": "Quer controlar este pagamento?",
+    "hint": "Adicione como pagamento recorrente para que o LunaPay avise quando chegar a hora de renovar. Você pode alterar os dados antes de salvar.",
+    "addPayment": "Adicionar como novo pagamento",
+    "later": "Agora não",
+    "previewTitle": "Assim ficaria o seu pagamento",
+    "category": "Assinaturas",
+    "repeatsMonthly": "Se repete todo mês",
+    "repeatsAnnual": "Se repete todo ano",
+    "firstCharge": "Primeira cobrança",
+    "nextRenewal": "Próxima renovação"
+  },
+  "rateApp": {
+    "title": "Está gostando do LunaPay?",
+    "description": "Sua avaliação no Google Play nos ajuda muito a melhorar e a fazer mais pessoas encontrarem o app.",
+    "rate": "Avaliar no Google Play",
+    "later": "Agora não",
+    "alreadyRated": "Já avaliei"
+  },
+  "addMenu": {
+    "scan": "Escanear cupom",
+    "voice": "Ditar pagamento",
+    "manual": "Digitar",
+    "labelScan": "Escanear",
+    "labelVoice": "Ditar",
+    "labelManual": "Manual",
+    "guideTitle": "Registre um pagamento mais rápido",
+    "guideScan": "Escaneie um cupom",
+    "guideVoice": "Dite o pagamento com a sua voz",
+    "guideManual": "Ou digite manualmente",
+    "guideOk": "Entendi"
+  },
+  "currency": {
+    "names": {
+      "MXN": "Peso mexicano",
+      "USD": "Dólar americano",
+      "EUR": "Euro",
+      "COP": "Peso colombiano",
+      "ARS": "Peso argentino",
+      "CLP": "Peso chileno",
+      "PEN": "Sol peruano"
+    },
+    "placeholder": "Escolha uma moeda",
+    "sheetTitle": "Moeda",
+    "spaceSheetTitle": "Moeda do espaço",
+    "noConvertHint": "Só muda o símbolo dos seus valores. Não converte o que você já registrou.",
+    "onbLabel": "Moeda",
+    "onbError": "Escolha sua moeda",
+    "onbHint": "Você pode alterá-la depois em Configurações.",
+    "spaceLabel": "Moeda do espaço",
+    "spaceHint": "Todos os membros verão os valores deste espaço nesta moeda. Só o dono pode alterá-la. Sua moeda pessoal não muda.",
+    "spaceRequired": "Escolha a moeda do espaço",
+    "guestHint": "É definida pelo dono do espaço"
+  },
+  "pushReminder": {
+    "title": "Não deixe um pagamento passar",
+    "description": "Ative as notificações e o LunaPay avisa no momento certo.",
+    "dueTitle": "Pagamentos que vencem hoje ou amanhã",
+    "dueSub": "Com o nome e o valor, no horário que você escolher.",
+    "spaceTitle": "Movimentações do seu espaço compartilhado",
+    "spaceSub": "Quando alguém adiciona ou marca um pagamento.",
+    "nopromoTitle": "Nada de promoções",
+    "nopromoSub": "Apenas avisos dos seus próprios pagamentos.",
+    "activate": "Ativar notificações",
+    "later": "Agora não"
+  },
+  "tips": {
+    "label": "Dica",
+    "next": "Próximo",
+    "remToday": {
+      "title": "Pagou algo hoje?",
+      "text": "Registre agora, antes que esqueça. Com voz ou com uma foto, leva 10 segundos.",
+      "action": "Registrar pagamento"
+    },
+    "remFood": {
+      "title": "Já registrou sua comida?",
+      "text": "Os pequenos gastos do dia (comida, café, petiscos) são os que mais se esquecem e os que mais somam.",
+      "action": "Registrar pagamento"
+    },
+    "remChanged": {
+      "title": "Algum pagamento mudou de valor?",
+      "text": "Se a sua conta de luz ou de celular veio diferente, ajuste para que seu período seja real.",
+      "action": "Ir para Recorrentes"
+    },
+    "remExtra": {
+      "title": "Recebeu algo extra?",
+      "text": "Se você recebeu dinheiro fora do seu período, adicione para que seu balanço feche."
+    },
+    "remNext": {
+      "title": "Veja seus próximos pagamentos",
+      "text": "Deslize para o Próximo período e veja o que vem aí, para não ser pego de surpresa."
+    },
+    "remCash": {
+      "title": "Pagou algo em dinheiro?",
+      "text": "Anote com o método Dinheiro para saber quanto sai da sua carteira.",
+      "action": "Registrar pagamento"
+    },
+    "voice": {
+      "title": "Dite seus pagamentos",
+      "text": "Basta dizer o nome e o valor, como «gasolina 600 pesos», e o LunaPay preenche o formulário para você.",
+      "action": "Experimentar agora"
+    },
+    "scan": {
+      "title": "Escaneie seu cupom",
+      "text": "Em vez de digitar, tire uma foto do cupom e o LunaPay preenche o valor e o nome para você.",
+      "action": "Experimentar agora"
+    },
+    "variable": {
+      "title": "Pagamentos variáveis",
+      "text": "Para contas que mudam a cada mês, ative Pagamento variável e confirme o valor quando pagar."
+    },
+    "postpone": {
+      "title": "Adie em vez de esquecer",
+      "text": "No menu ⋮ de um pagamento, você pode adiá-lo para que ele não apareça como vencido."
+    },
+    "pause": {
+      "title": "Pause um pagamento recorrente",
+      "text": "Cancelou uma assinatura por um tempo? Pause o recorrente em vez de apagá-lo.",
+      "action": "Ir para Recorrentes"
+    },
+    "goals": {
+      "title": "Crie metas",
+      "text": "Economize para algo concreto na aba Metas e acompanhe seu progresso.",
+      "action": "Ir para Metas"
+    },
+    "shared": {
+      "title": "Divida gastos",
+      "text": "Criar um Espaço Compartilhado é Premium; entrar com um código é grátis.",
+      "action": "Ir para Espaço Compartilhado"
+    },
+    "export": {
+      "title": "Exporte seus dados",
+      "text": "Baixe seu histórico quando precisar em Configurações (função Premium).",
+      "action": "Ir para Exportar dados"
+    },
+    "installments": {
+      "title": "Compras parceladas",
+      "text": "Registre uma compra parcelada e veja quanto paga por mês e quantos pagamentos faltam.",
+      "action": "Registrar compra parcelada"
+    },
+    "cobroDate": {
+      "title": "Mude a data de um recebimento",
+      "text": "Se você recebe antes ou depois do normal, ajuste a data só desse recebimento. Depois volta o seu dia de sempre.",
+      "action": "Mover este recebimento"
+    },
+    "spaceSplit": {
+      "title": "Divida um pagamento entre membros",
+      "text": "Em um pagamento compartilhado, você pode repartir o valor e cada um coloca a sua parte. Todos veem quem já pagou."
+    },
+    "spaceInvite": {
+      "title": "Convide mais pessoas",
+      "text": "Compartilhe o código do espaço para que outra pessoa entre e veja os pagamentos em comum.",
+      "action": "Ir para Espaço Compartilhado"
+    },
+    "spaceFund": {
+      "title": "Use o Fundo Compartilhado",
+      "text": "Se o grupo junta dinheiro em um fundo, os pagamentos podem ser cobertos de lá sem que ninguém adiante."
+    }
+  },
+  "cutNotice": {
+    "lineCutToday": "Fecha hoje",
+    "lineCutDate": "Fecha {{date}}",
+    "linePay": "paga {{date}}",
+    "more": "e mais {{count}}",
+    "titleOne": "{{name}} fecha {{when}}",
+    "titleMany": "{{count}} cartões fecham neste período",
+    "subtitle": "Toque para ver seus cartões",
+    "dueOn": "O pagamento vence em {{date}}",
+    "today": "hoje",
+    "tomorrow": "amanhã",
+    "onDate": "em {{date}}",
+    "close": "Fechar aviso",
+    "badgeToday": "Fechamento hoje",
+    "badgeTomorrow": "Fechamento amanhã",
+    "badgeDate": "Fechamento em {{date}}"
+  },
+  "importCsv": {
+    "title": "Importar dados",
+    "emptyLink": "Importar de um CSV",
+    "personalNote": "As movimentações são importadas para a sua conta pessoal, mesmo que você tenha um Espaço Compartilhado aberto.",
+    "steps": {
+      "file": "Arquivo",
+      "columns": "Colunas",
+      "review": "Revisão",
+      "recurring": "Se repetem"
+    },
+    "stepOf": "Etapa {{n}} de {{total}}",
+    "file": {
+      "title": "Escolha seu arquivo CSV",
+      "subtitle": "Serve o arquivo que seu banco ou outro app de finanças exporta. Ele é processado no seu dispositivo: não é enviado a nenhum servidor.",
+      "pick": "Selecionar arquivo",
+      "drop": "ou arraste até aqui",
+      "reading": "Lendo o arquivo…",
+      "errorEmpty": "Não encontramos movimentações neste arquivo.",
+      "errorRead": "Não foi possível ler o arquivo. Verifique se é um CSV.",
+      "errorBig": "O arquivo é grande demais. O máximo é de 5.000 movimentações.",
+      "own": "Reconhecemos um arquivo exportado pelo LunaPay: não é preciso configurar colunas."
+    },
+    "columns": {
+      "title": "Para que serve cada coluna",
+      "subtitle": "Toque no uso de uma coluna se não for o correto.",
+      "dateAmbiguous": "As datas do seu arquivo podem ser lidas de duas maneiras. Escolhemos dia/mês/ano; altere se a pré-visualização não coincidir.",
+      "negative": "Seus gastos vêm com sinal de menos (−)?",
+      "negativeHint": "Ex.: −320,00 é um gasto de $320.",
+      "preview": "Assim será lido",
+      "previewBad": "Não foi possível ler",
+      "needFields": "Escolha pelo menos as colunas de data, descrição e valor.",
+      "continue": "Continuar",
+      "okTitle": "Reconhecemos suas colunas",
+      "usedAs": "O LunaPay a usa como",
+      "example": "Ex.: {{v}}",
+      "emptyCol": "(vazia)",
+      "colFallback": "Coluna {{n}}",
+      "pickTitle": "Para que serve «{{col}}»?",
+      "roles": {
+        "date": "Data",
+        "concept": "Descrição",
+        "amount": "Valor",
+        "debit": "Débito (gasto)",
+        "credit": "Crédito (renda)",
+        "category": "Categoria",
+        "none": "Não usar"
+      },
+      "roleHint": {
+        "date": "Quando a movimentação ocorreu",
+        "concept": "Nome ou descrição",
+        "amount": "Quanto custou ou foi pago",
+        "debit": "Só se o seu banco separa os gastos",
+        "credit": "Só se o seu banco separa as rendas",
+        "category": "Opcional; se faltar, usa-se «Outros»",
+        "none": "Ignorar esta coluna"
+      },
+      "dateQ": "Como as datas estão escritas?",
+      "dateReads": "{{v}} → {{d}}",
+      "dateNo": "Não é possível ler assim",
+      "fmt": {
+        "dmy": "Dia / Mês / Ano",
+        "mdy": "Mês / Dia / Ano",
+        "ymd": "Ano-Mês-Dia"
+      },
+      "dateTitle": "Formato das datas"
+    },
+    "review": {
+      "ok": "Corretos",
+      "rev": "A revisar",
+      "err": "Erros",
+      "byMonth": "Por mês",
+      "byConcept": "Por descrição",
+      "search": "Buscar descrição",
+      "selectView": "Selecionar os {{count}} desta visualização",
+      "clearView": "Remover a seleção desta visualização",
+      "selectGroup": "Selecionar os {{count}} deste grupo",
+      "clearGroup": "Remover a seleção deste grupo",
+      "changeCategory": "Alterar categoria",
+      "categoryTitle": "Categoria",
+      "categoryApply": "Será aplicada a {{count}} movimentações",
+      "noCategory": "Sem categoria",
+      "noConcept": "Sem descrição",
+      "reason": {
+        "duplicate": "Possível duplicata: já existe um pagamento igual",
+        "uncategorized": "Sem categoria: será usado Outros",
+        "badDate": "Data inválida",
+        "badAmount": "Valor inválido"
+      },
+      "line": "Linha {{n}}",
+      "empty": "Não há movimentações nesta visualização",
+      "selected": "{{count}} selecionados",
+      "total": "Total",
+      "periodWarn": "{{count}} movimentações caem no seu período atual e reduzirão seu disponível em {{amount}}. As anteriores não o afetam.",
+      "skippedIncome": "{{count}} rendas ou pagamentos recebidos omitidos",
+      "skippedUnpaid": "{{count}} pagamentos pendentes omitidos",
+      "repeats": "Se repete · {{freq}}",
+      "import": "Importar {{count}} movimentações",
+      "importing": "Importando…",
+      "summary": "Resumo",
+      "errNote": "Os erros não são importados. Corrija o arquivo e carregue de novo se precisar deles.",
+      "groupMeta_one": "{{count}} movimentação · {{amount}}",
+      "groupMeta_other": "{{count}} movimentações · {{amount}}",
+      "clearGroupShort": "Remover",
+      "selectGroupShort": "Selecionar",
+      "skippedIncomeLabel": "Rendas ou pagamentos recebidos omitidos",
+      "skippedUnpaidLabel": "Pagamentos pendentes omitidos",
+      "futureNote": "{{count}} movimentações têm data futura: serão salvas como pendentes, não como pagas. As de hoje ou anteriores são salvas como pagas."
+    },
+    "recurring": {
+      "title": "Pagamentos que se repetem",
+      "subtitle": "Detectamos movimentações com a mesma descrição e frequência regular. Ative-as para criá-las como recorrentes a partir do próximo recebimento; o histórico permanece como gastos únicos.",
+      "freq": {
+        "weekly": "Toda semana",
+        "biweekly": "A cada 2 semanas",
+        "monthly": "Todo mês"
+      },
+      "fixed": "Valor fixo",
+      "variable": "Valor variável",
+      "next": "Próximo recebimento: {{date}}",
+      "detected": "{{count}} pagamentos detectados",
+      "cta": "Importar e criar {{count}}",
+      "toggle": "Criar como recorrente"
+    },
+    "toast": {
+      "success": "{{count}} movimentações foram importadas",
+      "successRecurring": "{{count}} movimentações foram importadas e {{recurring}} recorrentes foram criados",
+      "error": "Não foi possível importar. Nenhuma movimentação foi salva."
+    },
+    "desk": {
+      "description": "Traga suas movimentações de um CSV do seu banco ou de outro app de finanças."
+    }
+  },
+  "premiumPromo": {
+    "cardTitle": "Leve o LunaPay para o próximo nível",
+    "cardSub": "Espaços compartilhados, metas ilimitadas, lembretes push e mais.",
+    "stripTitle": "Desbloqueie o LunaPay Premium",
+    "stripSub": "Espaços compartilhados, metas ilimitadas e mais",
+    "cta": "Ver Premium"
+  },
+  "settingsLanguage": {
+    "title": "Idioma",
+    "description": "Escolha o idioma do LunaPay. A mudança é aplicada na hora.",
+    "systemSub": "Usar o idioma do seu dispositivo",
+    "esSub": "Interface em espanhol",
+    "enSub": "Interface em inglês",
+    "ptSub": "Interface em português"
+  },
+  "notifOffNotice": {
+    "title": "Notificações desativadas",
+    "text": "Você não receberá avisos das mudanças deste espaço. Ative-os para ficar sabendo na hora.",
+    "blocked": "O navegador os bloqueou, então não chegarão avisos deste espaço. Veja como habilitá-los.",
+    "action": "Ativar"
+  },
+  "webUpdate": {
+    "title": "Há uma nova versão",
+    "description": "Atualize para ver as últimas melhorias do LunaPay.",
+    "update": "Atualizar",
+    "later": "Agora não",
+    "tipPre": "Ou pressione",
+    "tipPost": "para recarregar"
+  },
+  "spaceChip": {
+    "label": "Espaço",
+    "sheetTitle": "Seus espaços",
+    "sheetIntro": "Pessoal é só seu. Os espaços compartilhados permitem dividir pagamentos com outras pessoas.",
+    "newTitle": "Espaços compartilhados",
+    "newIntro": "Divida gastos com seu parceiro, colegas de casa ou família, e todos veem quem pagou o quê.",
+    "addChip": "Espaço compartilhado",
+    "tagPersonal": "Só você",
+    "tagOwner_one": "Seu · {{count}} pessoa",
+    "tagOwner_other": "Seu · {{count}} pessoas",
+    "tagGuest_one": "Compartilhado · {{count}} pessoa",
+    "tagGuest_other": "Compartilhado · {{count}} pessoas",
+    "personalSub": "Seus pagamentos, só você",
+    "active": "Ativo",
+    "create": "Criar espaço compartilhado",
+    "haveCode": "Tenho um código de convite",
+    "perk1Title": "Paguem juntos",
+    "perk1Text": "Cada um vê e marca a sua parte",
+    "perk2Title": "Avisos para todos",
+    "perk2Text": "Ninguém esquece um pagamento"
+  },
+  "monthPicker": {
+    "label": "Selecionar mês e ano",
+    "prevYear": "Ano anterior",
+    "nextYear": "Ano seguinte"
+  },
+  "mobileRecurrents": {
+    "typeShort": "Tipo",
+    "typeAria": "Filtrar por tipo",
+    "installmentShort": "parcela {{current}}/{{total}}",
+    "pause": "Pausar",
+    "resume": "Retomar"
+  },
+  "mobileGoals": {
+    "overallPct": "{{pct}}% das suas metas ativas",
+    "savedTile": "Economizado",
+    "doneTile": "Concluídas",
+    "sortAria": "Ordenar metas",
+    "tapHint": "Toque em uma meta para ver os detalhes",
+    "leftTile": "A alcançar"
+  },
+  "salaryChange": {
+    "title": "Desde quando sua renda muda?",
+    "text": "Este período fica com <b>{{old}}</b>. O novo valor de <b>{{new}}</b> começa em {{date}}.",
+    "next": "A partir do próximo período",
+    "now": "A partir deste período"
+  },
+  "unsavedChanges": {
+    "title": "Você não salvou as alterações",
+    "text": "Você alterou <b>{{field}}</b> mas não salvou. Se sair agora, será perdido.",
+    "stay": "Continuar editando",
+    "leave": "Sair sem salvar"
+  },
+  "common": {
+    "loading": "Carregando"
+  },
+  "newSpaceModal": {
+    "tabCreate": "Criar espaço",
+    "tabJoin": "Entrar com um código",
+    "createTitle": "Criar um espaço",
+    "joinTitle": "Entrar com um código",
+    "joinHint": "Digite o código de 6 dígitos que quem criou o espaço compartilhou com você.",
+    "ownedText": "Você é dono de «{{name}}». Pode entrar em outros como convidado."
+  },
+  "cobroAdjust": {
+    "moveCobro": "Mover este recebimento",
+    "onlyThis": "Só muda este recebimento. Depois volta o seu dia de sempre.",
+    "permanentAsk": "Seu dia de recebimento mudou para sempre?",
+    "permanentGo": "Altere em Configurações",
+    "chip": "Ajustar data",
+    "done": "Data ajustada",
+    "remove": "Remover o ajuste de data",
+    "next": "Próximo recebimento",
+    "wasScheduled": "Programado: {{date}}",
+    "title": "Mover este recebimento",
+    "scheduledFor": "Programado para {{date}}",
+    "newDate": "Nova data de recebimento",
+    "otherDate": "Outra data",
+    "invalid": "Escolha uma data dentro deste período.",
+    "toast": {
+      "saved": "Data de recebimento ajustada",
+      "removed": "Ajuste removido"
+    },
+    "notice": {
+      "title": "Seu recebimento cai em {{weekday}} ({{date}})",
+      "question": "Quer mudar a data deste recebimento?"
+    },
+    "push": {
+      "title": "Seu recebimento cai em {{weekday}}",
+      "body": "Em {{date}}. Quer mudar a data deste recebimento?"
+    },
+    "chipDate": "Recebimento · {{date}}",
+    "chipDateLong": "Próximo recebimento · {{date}}"
+  },
+  "categoryHistory": {
+    "totalLabel": "Total em {{count}} meses",
+    "lastMonths": "Últimos {{count}} meses",
+    "singlesTile": "Pagamentos únicos",
+    "recurringTile": "Recorrentes",
+    "singlesSub": "{{category}} · {{amount}} em pagamentos únicos",
+    "scheduledTitle": "Programados",
+    "monthSummary_one": "{{count}} pagamento · {{total}}",
+    "monthSummary_other": "{{count}} pagamentos · {{total}}",
+    "noPaymentsTitle": "Ainda não há pagamentos aqui",
+    "noPaymentsText": "Registre um pagamento em {{category}} e você o verá neste histórico.",
+    "addPayment": "Adicionar pagamento",
+    "menuEdit": "Editar categoria",
+    "menuExport": "Exportar relatório",
+    "olderHint": "Para ver mais de {{count}} meses, exporte um relatório.",
+    "olderAction": "Exportar relatório",
+    "viewHistory": "Ver histórico",
+    "viewHistoryAria": "Ver o histórico de {{category}}",
+    "noSpending": "Sem gastos",
+    "loadError": "Não foi possível carregar o histórico.",
+    "retry": "Tentar novamente",
+    "postponed": "Adiado",
+    "tagRecurrent": "Recorrente",
+    "tagInstallment": "Parcelamento",
+    "perMonthFmt": "{{month}} {{year}}"
+  },
+  "scheduled": {
+    "title": "Pagamentos únicos programados",
+    "empty": "Sem pagamentos programados",
+    "menuAria": "Opções do pagamento",
+    "menuEdit": "Editar",
+    "menuMarkPaid": "Marcar como pago",
+    "menuDelete": "Excluir",
+    "recurringLinkText": "Procurando pagamentos que se repetem?",
+    "recurringLinkAction": "Ir para Recorrentes",
+    "tipText": "Você pode programar pagamentos recorrentes para não precisar adicioná-los manualmente toda vez.",
+    "tipAction": "Adicionar pagamento recorrente",
+    "total": "Total"
+  },
+  "announcements": {
+    "title": "Novidades",
+    "description": "O que há de novo e o que melhorou no LunaPay.",
+    "new": "Novo",
+    "view": "Ver novidade",
+    "dismiss": "Descartar",
+    "later": "Mais tarde",
+    "next": "Próximo",
+    "try": "Experimentar agora",
+    "empty": "Ainda não há novidades.",
+    "kind": {
+      "nov": "Novidade",
+      "mej": "Melhoria",
+      "avi": "Aviso"
+    },
+    "items": {
+      "ahorros-1071": {
+        "title": "Economize sem pensar",
+        "text": "Agora você pode separar dinheiro sem definir uma meta e deixar o LunaPay fazer isso por você a cada dia de recebimento.",
+        "cta": "Experimentar agora",
+        "rows": [
+          {
+            "title": "Economia livre",
+            "text": "Guarde sem valor-alvo."
+          },
+          {
+            "title": "Desconto automático",
+            "text": "Separa sozinho a cada recebimento."
+          },
+          {
+            "title": "Pause quando quiser",
+            "text": "Ative ou pare com um toque."
+          }
+        ]
+      },
+      "voz-foto-1073": {
+        "title": "Registre sem digitar",
+        "text": "Dite o pagamento ou tire uma foto do cupom e o LunaPay preenche o formulário para você.",
+        "cta": "Experimentar agora",
+        "rows": [
+          {
+            "title": "Por voz",
+            "text": "Diga «paguei 350 de luz» e pronto."
+          },
+          {
+            "title": "Com foto",
+            "text": "Escaneie o cupom e revise os dados."
+          },
+          {
+            "title": "Categoria automática",
+            "text": "O app adivinha; você corrige."
+          }
+        ]
+      },
+      "tarjetas-1073": {
+        "title": "Seus cartões, sob controle",
+        "text": "Registre seus cartões de crédito e débito para não perder nem o fechamento nem o pagamento.",
+        "cta": "Ver meus cartões",
+        "rows": [
+          {
+            "title": "Dia de fechamento",
+            "text": "Saiba quando fecha cada fatura."
+          },
+          {
+            "title": "Avisos a tempo",
+            "text": "Avisamos antes do fechamento e do pagamento."
+          },
+          {
+            "title": "Pagamentos com cartão",
+            "text": "Escolha com qual você pagou cada gasto."
+          }
+        ]
+      },
+      "espacios-1078": {
+        "title": "Contas claras em casa",
+        "text": "Divida o aluguel e as compras da casa com seu parceiro ou com quem mora com você, em um Espaço separado da sua conta pessoal.",
+        "cta": "Ver Espaços",
+        "rows": [
+          {
+            "title": "Fundo Compartilhado",
+            "text": "Uma economia comum da qual podem pagar juntos."
+          },
+          {
+            "title": "Divida gastos",
+            "text": "Cada um contribui com a sua parte."
+          },
+          {
+            "title": "Você define as regras",
+            "text": "Decida o que cada convidado pode fazer."
+          }
+        ]
+      },
+      "variables-1078": {
+        "title": "Pagamentos que mudam a cada mês",
+        "text": "Luz, água ou cartão: registre o pagamento como variável e informe o valor quando a conta chegar.",
+        "cta": "Criar um",
+        "rows": [
+          {
+            "title": "Se repete sozinho",
+            "text": "Aparece a cada período sem precisar criar de novo."
+          },
+          {
+            "title": "Informe o valor",
+            "text": "Um toque quando você já souber."
+          },
+          {
+            "title": "Sem mexer no passado",
+            "text": "Os pagamentos anteriores e futuros não mudam."
+          }
+        ]
+      },
+      "analisis-1078": {
+        "title": "Veja para onde vai seu dinheiro",
+        "text": "A Análise mostra seus gastos e rendas por período e por categoria.",
+        "cta": "Ver Gastos",
+        "rows": [
+          {
+            "title": "Por período",
+            "text": "Seus gastos e rendas de cada recebimento."
+          },
+          {
+            "title": "Por categoria",
+            "text": "Descubra em que você mais gasta."
+          },
+          {
+            "title": "Sempre em dia",
+            "text": "Atualiza a cada pagamento."
+          }
+        ]
+      },
+      "datos-1078": {
+        "title": "Seus dados, do seu jeito",
+        "text": "Importe seus pagamentos de outra planilha ou app e exporte os seus quando quiser.",
+        "cta": "Experimentar agora",
+        "rows": [
+          {
+            "title": "Importar",
+            "text": "Traga seus pagamentos sem digitá-los um por um."
+          },
+          {
+            "title": "Exportar para CSV",
+            "text": "Seus dados em uma planilha."
+          },
+          {
+            "title": "Exportar para PDF",
+            "text": "Um relatório pronto para compartilhar."
+          }
+        ]
+      },
+      "ajustes-1078": {
+        "title": "Ajuste o LunaPay ao seu jeito",
+        "text": "Escolha sua moeda, o horário dos seus avisos e com quanta antecedência quer que lembremos você.",
+        "cta": "Ver configurações",
+        "rows": [
+          {
+            "title": "Sua moeda",
+            "text": "MXN, USD, EUR e mais."
+          },
+          {
+            "title": "Horário dos avisos",
+            "text": "Quando receber suas notificações."
+          },
+          {
+            "title": "Aviso antecipado",
+            "text": "1, 2, 3, 5 ou 7 dias antes."
+          }
+        ]
+      }
+    }
+  }
+}

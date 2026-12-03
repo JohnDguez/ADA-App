@@ -5,7 +5,7 @@ import { Crown, Check, RefreshCw, Clock, Sparkles, Play, ExternalLink, X, ArrowL
 // sub-páginas ya migradas, v0.9.442-455) — import directo para tree-shaking real.
 import { Crown as CrownDuotone } from '@phosphor-icons/react/dist/csr/Crown'
 import { supabase } from '../../lib/supabase'
-import { fmt, getPremiumSource } from '../../lib/utils'
+import { fmt, getPremiumSource, intlLocale } from '../../lib/utils'
 import { ANDROID_PACKAGE_NAME } from '../../lib/constants'
 import { apiUrl } from '../../lib/apiUrl'
 import { showToast } from '../../components/Toast'
@@ -47,7 +47,7 @@ const BENEFIT_KEYS = ['simulatorTitle', 'sharedTitle', 'pdfTitle', 'csvTitle', '
 // Stripe). Sale del catálogo real de Stripe vía lib/premiumOffer.js (v0.9.961).
 
 export function SettingsSubscriptionPage({ profile, onOpenPremium, onBack, slideClass }) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const premiumOffer = usePremiumOffer()
   const ANNUAL_SAVING = premiumOffer.saving
 
@@ -115,7 +115,7 @@ export function SettingsSubscriptionPage({ profile, onOpenPremium, onBack, slide
   const otherPlan = subscription?.plan === 'monthly' ? 'annual' : 'monthly'
 
   function formatRenewDate(unixSeconds) {
-    const locale = i18n.language?.startsWith('en') ? 'en-US' : 'es-MX'
+    const locale = intlLocale()
     return new Date(unixSeconds * 1000).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric' })
   }
 

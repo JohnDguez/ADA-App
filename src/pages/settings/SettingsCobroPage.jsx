@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next'
 // sub-páginas ya migradas, v0.9.442-447) — import directo para tree-shaking real.
 import { Wallet } from '@phosphor-icons/react/dist/csr/Wallet'
 import { CalendarDays, CalendarRange, CalendarCheck, Coins, ChevronDown, ChevronRight, ChevronLeft } from 'lucide-react'
-import { getWeekdaysShort, nextCobroDate, cobroPeriod, periodSalary, dateToStr, fmt } from '../../lib/utils'
+import { getWeekdaysShort, nextCobroDate, cobroPeriod, periodSalary, dateToStr, fmt, intlLocale } from '../../lib/utils'
 import { SalaryChangePrompt } from '../../components/SalaryChangePrompt'
 import { setUnsavedGuard } from '../../lib/unsavedGuard'
 import { WeekendShiftField } from '../../components/WeekendShiftField'
@@ -41,7 +41,7 @@ const BIWEEKLY_PRESETS = [
 // Día(s) de cobro, Moneda, e Ingreso por periodo. Antes vivía todo esto
 // mezclado directo en SettingsPage.jsx, en dos secciones separadas.
 export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass }) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const desk = useDeskSettings()
   const isMobile = useIsMobile()
   const isDesk1100 = useIsDesktop()
@@ -128,7 +128,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass }) {
   }
 
   const nextDateObj = nextCobroDate(profile)
-  const locale = i18n.language?.startsWith('en') ? 'en-US' : 'es-MX'
+  const locale = intlLocale()
   const nextLongRaw = nextDateObj.toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' })
   const nextLong = nextLongRaw.charAt(0).toUpperCase() + nextLongRaw.slice(1)
   const nextMonthShort = nextDateObj.toLocaleDateString(locale, { month: 'short' }).replace('.', '').toUpperCase()

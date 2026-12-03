@@ -13,7 +13,7 @@ import { Modal } from '../../components/Modal'
 import mk from '../../components/Modal.module.css'
 import { apiUrl } from '../../lib/apiUrl'
 import { ANDROID_PACKAGE_NAME } from '../../lib/constants'
-import { getPremiumSource } from '../../lib/utils'
+import { getPremiumSource, intlLocale } from '../../lib/utils'
 import { AvatarImg } from '../../components/AvatarImg'
 import { SettingsSubLayout, useSettingsMode } from '../../components/SettingsSubLayout'
 import kit from '../../components/SettingsKit.module.css'
@@ -23,7 +23,7 @@ import dk from './SettingsAccountDesk.module.css'
 // Idioma, y la zona de peligro (Eliminar mis datos / Eliminar mi cuenta).
 // Antes vivía todo esto (menos Idioma) mezclado directo en SettingsPage.jsx.
 export function SettingsAccountPage({ onChangePhoto, uploadingAvatar, profile, user, onUpdate, onDataDeleted, onBack, onGoSubscription, slideClass }) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const mode = useSettingsMode()
   const [editSection, setEditSection] = useState(null)
   const [fieldVal,    setFieldVal]    = useState('')
@@ -47,7 +47,7 @@ export function SettingsAccountPage({ onChangePhoto, uploadingAvatar, profile, u
     + (profile?.google_play_product_id ? `&sku=${profile.google_play_product_id}` : '')
 
   function formatDate(unixSeconds) {
-    const locale = i18n.language?.startsWith('en') ? 'en-US' : 'es-MX'
+    const locale = intlLocale()
     return new Date(unixSeconds * 1000).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric' })
   }
 
