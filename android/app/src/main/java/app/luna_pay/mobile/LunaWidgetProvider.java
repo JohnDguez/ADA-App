@@ -6,33 +6,42 @@ import android.appwidget.AppWidgetProvider;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
+import android.content.res.Configuration;
 import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
+import android.os.Bundle;
 import android.widget.RemoteViews;
 
 /**
- * Widget 4x2 de Luna (pantalla de inicio de Android). Solo Personal; los
- * espacios compartidos tendrán su propio widget, sin mezclar datos.
+ * Widget de Luna (pantalla de inicio de Android). Solo Personal; los espacios
+ * compartidos tendrán su propio widget, sin mezclar datos.
  *
  * Se redibuja cuando: lo pide el sistema (cada ~30 min, ver
  * xml/luna_widget_info.xml), cambia la fecha/hora/zona del teléfono, se abre
- * la app (MainActivity.onResume) o la app manda una foto nueva de los pagos
- * (LunaWidgetPlugin). En todos los casos el estado se recalcula aquí, con
+ * la app (MainActivity.onResume), la app manda una foto nueva de los pagos
+ * (LunaWidgetPlugin) o el usuario cambia el tamaño del widget / gira el
+ * teléfono (onAppWidgetOptionsChanged). El estado se recalcula aquí, con
  * LunaWidgetState, sin ejecutar JS.
  *
- * Diseño aprobado en mockup (octubre 2026): fondo con degradado por estado
- * (colores de la app, claro/oscuro con values-night/colors.xml), Luna a la
- * izquierda, frase del estado, mini anillo "hechos/total". Tocarlo abre la app.
+ * Diseño (3 dic 2026, mockup «Escena»): toda la escena se dibuja en una
+ * imagen (LunaWidgetRenderer) con tres composiciones: ancho, cuadrado y
+ * vertical, según el tamaño real que da el lanzador. Tocarlo abre la app.
  */
 public class LunaWidgetProvider extends AppWidgetProvider {
+
+    private static final int DEFAULT_W_DP = 360;
+    private static final int DEFAULT_H_DP = 160;
 
     @Override
     public void onUpdate(Context context, AppWidgetManager manager, int[] appWidgetIds) {
         for (int id : appWidgetIds) {
-            manager.updateAppWidget(id, build(context));
+            manager.updateAppWidget(id, build(context, manager, id));
         }
+    }
+
+    @Override
+    public void onAppWidgetOptionsChanged(Context context, AppWidgetManager manager, int appWidgetId, Bundle newOptions) {
+        super.onAppWidgetOptionsChanged(context, manager, appWidgetId, newOptions);
+        manager.updateAppWidget(appWidgetId, build(context, manager, appWidgetId));
     }
 
     @Override
@@ -51,38 +60,36 @@ public class LunaWidgetProvider extends AppWidgetProvider {
         AppWidgetManager manager = AppWidgetManager.getInstance(context);
         int[] ids = manager.getAppWidgetIds(new ComponentName(context, LunaWidgetProvider.class));
         if (ids == null || ids.length == 0) return;
-        RemoteViews views = build(context);
         for (int id : ids) {
-            manager.updateAppWidget(id, views);
+            manager.updateAppWidget(id, build(context, manager, id));
         }
     }
 
-    private static RemoteViews build(Context context) {
+    /** Tamaño actual del widget en dp (depende de si el teléfono está vertical u horizontal). */
+    private static int[] sizeDp(Context context, AppWidgetManager manager, int id) {
+        Bundle o = manager.getAppWidgetOptions(id);
+        boolean land = context.getResources().getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE;
+        int w = o != null ? o.getInt(land ? AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH : AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0) : 0;
+        int h = o != null ? o.getInt(land ? AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT : AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0) : 0;
+        if (w <= 0 || h <= 0) { w = DEFAULT_W_DP; h = DEFAULT_H_DP; }
+        return new int[]{w, h};
+    }
+
+    private static RemoteViews build(Context context, AppWidgetManager manager, int id) {
         LunaWidgetState s = LunaWidgetState.compute(
                 LunaWidgetStore.loadSnapshot(context),
                 LunaWidgetStore.lastOpen(context),
                 System.currentTimeMillis());
 
-        // Los estados con fondo oscuro fijo usan el layout con texto claro; el
-        // resto toma el color de texto del tema (claro/oscuro) al inflarse.
-        RemoteViews v = new RemoteViews(context.getPackageName(),
-                s.isNight() ? R.layout.luna_widget_4x2_night : R.layout.luna_widget_4x2);
-
         // Textos en el idioma de la app (no el del teléfono).
         Context lc = LunaWidgetStore.localized(context);
 
-        v.setImageViewResource(R.id.luna_image, imageFor(s.key));
-        v.setInt(R.id.luna_root, "setBackgroundResource", backgroundFor(s.key));
-        v.setTextViewText(R.id.luna_title, titleFor(lc, s));
-        v.setTextViewText(R.id.luna_sub, subFor(lc, s));
+        int[] size = sizeDp(context, manager, id);
+        Bitmap scene = LunaWidgetRenderer.render(context, lc, s, size[0], size[1]);
 
-        boolean showProgress = s.total > 0;
-        v.setViewVisibility(R.id.luna_progress, showProgress ? android.view.View.VISIBLE : android.view.View.GONE);
-        if (showProgress) {
-            v.setImageViewBitmap(R.id.luna_ring, drawRing(context, s));
-            v.setTextViewText(R.id.luna_fraction, s.done + "/" + s.total);
-            v.setTextViewText(R.id.luna_count, lc.getString(R.string.luna_progress, s.done, s.total));
-        }
+        RemoteViews v = new RemoteViews(context.getPackageName(), R.layout.luna_widget);
+        v.setImageViewBitmap(R.id.luna_scene, scene);
+        v.setContentDescription(R.id.luna_scene, describe(lc, s));
 
         Intent launch = context.getPackageManager().getLaunchIntentForPackage(context.getPackageName());
         if (launch != null) {
@@ -93,31 +100,13 @@ public class LunaWidgetProvider extends AppWidgetProvider {
         return v;
     }
 
-    // ── Imagen y fondo por estado ────────────────────────────────────────
-    private static int imageFor(String key) {
-        switch (key) {
-            case LunaWidgetState.HAPPY:       return R.drawable.luna_happy;
-            case LunaWidgetState.ATTENTIVE:   return R.drawable.luna_attentive;
-            case LunaWidgetState.WORRIED:     return R.drawable.luna_worried;
-            case LunaWidgetState.CELEBRATING: return R.drawable.luna_celebrating;
-            case LunaWidgetState.SLEEPING:    return R.drawable.luna_sleeping;
-            case LunaWidgetState.DUSTY:       return R.drawable.luna_dusty;
-            case LunaWidgetState.AWAY:        return R.drawable.luna_away;
-            default:                          return R.drawable.luna_waving;
-        }
-    }
-
-    private static int backgroundFor(String key) {
-        switch (key) {
-            case LunaWidgetState.HAPPY:       return R.drawable.luna_widget_bg_happy;
-            case LunaWidgetState.ATTENTIVE:   return R.drawable.luna_widget_bg_attentive;
-            case LunaWidgetState.WORRIED:     return R.drawable.luna_widget_bg_worried;
-            case LunaWidgetState.CELEBRATING: return R.drawable.luna_widget_bg_celebrating;
-            case LunaWidgetState.SLEEPING:    return R.drawable.luna_widget_bg_sleeping;
-            case LunaWidgetState.DUSTY:       return R.drawable.luna_widget_bg_dusty;
-            case LunaWidgetState.AWAY:        return R.drawable.luna_widget_bg_away;
-            default:                          return R.drawable.luna_widget_bg_waving;
-        }
+    /** Texto para lectores de pantalla (la escena es una imagen). */
+    private static String describe(Context lc, LunaWidgetState s) {
+        StringBuilder b = new StringBuilder(titleFor(lc, s));
+        String sub = subFor(lc, s);
+        if (sub != null && !sub.isEmpty()) b.append(". ").append(sub);
+        if (s.total > 0) b.append(". ").append(lc.getString(R.string.luna_progress, s.done, s.total));
+        return b.toString();
     }
 
     // ── Textos (mismos del strip de la app, ver `luna.*` en es.json/en.json) ──
@@ -127,7 +116,7 @@ public class LunaWidgetProvider extends AppWidgetProvider {
         return c.getResources().getQuantityString(R.plurals.luna_when_in_days, days, days);
     }
 
-    private static String titleFor(Context c, LunaWidgetState s) {
+    static String titleFor(Context c, LunaWidgetState s) {
         switch (s.key) {
             case LunaWidgetState.HAPPY:
                 return c.getString(R.string.luna_happy_title);
@@ -148,7 +137,7 @@ public class LunaWidgetProvider extends AppWidgetProvider {
         }
     }
 
-    private static String subFor(Context c, LunaWidgetState s) {
+    static String subFor(Context c, LunaWidgetState s) {
         switch (s.key) {
             case LunaWidgetState.HAPPY:
                 return c.getString(R.string.luna_next_payment, s.nextName, whenText(c, s.nextDays));
@@ -169,40 +158,5 @@ public class LunaWidgetProvider extends AppWidgetProvider {
             default:
                 return c.getString(s.hasSnapshot ? R.string.luna_waving_sub : R.string.luna_waving_sub_open);
         }
-    }
-
-    // ── Mini anillo "hechos/total" (mismo trazo que LunaStrip.jsx) ─────────
-    private static Bitmap drawRing(Context c, LunaWidgetState s) {
-        final int size = 120;
-        final float stroke = size * 5f / 48f;
-        final float inset = size * 6f / 48f; // línea central del trazo (r=18 en un viewBox de 48)
-        boolean night = s.isNight();
-        int bg    = c.getColor(night ? R.color.luna_night_surface : R.color.luna_ring_bg);
-        int track = c.getColor(night ? R.color.luna_night_track   : R.color.luna_ring_track);
-        int ring  = c.getColor(night ? R.color.luna_night_accent
-                : LunaWidgetState.WORRIED.equals(s.key) ? R.color.luna_ring_danger
-                : (LunaWidgetState.DUSTY.equals(s.key) || LunaWidgetState.AWAY.equals(s.key)) ? R.color.luna_ring_idle
-                : R.color.luna_ring);
-
-        Bitmap bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
-        Canvas canvas = new Canvas(bmp);
-        Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-        p.setStyle(Paint.Style.FILL);
-        p.setColor(bg);
-        canvas.drawCircle(size / 2f, size / 2f, size / 2f, p);
-
-        RectF oval = new RectF(inset, inset, size - inset, size - inset);
-        p.setStyle(Paint.Style.STROKE);
-        p.setStrokeWidth(stroke);
-        p.setColor(track);
-        canvas.drawOval(oval, p);
-
-        float pct = s.total > 0 ? (float) s.done / s.total : 0f;
-        if (pct > 0f) {
-            p.setColor(ring);
-            p.setStrokeCap(Paint.Cap.ROUND);
-            canvas.drawArc(oval, -90f, 360f * Math.min(1f, pct), false, p);
-        }
-        return bmp;
     }
 }

@@ -35,6 +35,16 @@ describe('reglas del proyecto', () => {
     expect({ onlyEs, onlyPt }).toEqual({ onlyEs: [], onlyPt: [] })
   })
 
+  it('los textos del widget de Android existen en español, inglés y portugués', () => {
+    const names = lang => {
+      const xml = readFileSync(join(root, `android/app/src/main/res/${lang}/luna_widget_strings.xml`), 'utf8')
+      return [...xml.matchAll(/<(?:string|plurals) name="([^"]+)"/g)].map(m => m[1]).sort()
+    }
+    const es = names('values')
+    expect(names('values-en')).toEqual(es)
+    expect(names('values-pt')).toEqual(es)
+  })
+
   it('los textos de la interfaz en español no usan lenguaje informal ni mexicanismos (Regla 51)', () => {
     const es = JSON.parse(readFileSync(join(root, 'src/i18n/es.json'), 'utf8'))
     const flat = (o, p = '') => Object.entries(o).flatMap(([k, v]) =>

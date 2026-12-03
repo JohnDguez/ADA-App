@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Textos do widget em português (Brasil). Espelho de `luna.*` em src/i18n/pt.json. -->
+    <string name="luna_widget_label">LunaPay</string>
+    <string name="luna_widget_description">A Luna mostra o status dos seus pagamentos de relance</string>
+
+    <string name="luna_when_today">hoje</string>
+    <string name="luna_when_tomorrow">amanhã</string>
+    <plurals name="luna_when_in_days">
+        <item quantity="one">em %d dia</item>
+        <item quantity="other">em %d dias</item>
+    </plurals>
+    <string name="luna_next_payment">Próximo: %1$s, %2$s</string>
+    <string name="luna_progress">%1$d de %2$d pagamentos</string>
+
+    <string name="luna_happy_title">Você está em dia!</string>
+    <string name="luna_attentive_title_today">Hoje vence %1$s</string>
+    <string name="luna_attentive_title_tomorrow">Amanhã vence %1$s</string>
+    <plurals name="luna_attentive_sub_more">
+        <item quantity="one">E mais %d pagamento esta semana</item>
+        <item quantity="other">E mais %d pagamentos esta semana</item>
+    </plurals>
+    <string name="luna_attentive_sub_none">A Luna está de olho nos seus pagamentos</string>
+    <plurals name="luna_worried_title">
+        <item quantity="one">%d pagamento vencido</item>
+        <item quantity="other">%d pagamentos vencidos</item>
+    </plurals>
+    <string name="luna_worried_sub">A Luna precisa de você. Toque para vê-los</string>
+    <string name="luna_celebrating_title">Período concluído!</string>
+    <string name="luna_celebrating_sub">Você pagou tudo. Ótimo trabalho!</string>
+    <string name="luna_sleeping_title">Tudo tranquilo</string>
+    <string name="luna_sleeping_sub">A Luna está descansando. Próximo: %1$s, %2$s</string>
+    <string name="luna_waving_title">Oi, eu sou a Luna!</string>
+    <string name="luna_waving_sub">Adicione seus pagamentos para começar</string>
+    <string name="luna_waving_sub_open">Abra o LunaPay para começar</string>
+
+    <!-- Estados de ausência (só do widget) -->
+    <string name="luna_dusty_title">A Luna sente sua falta</string>
+    <plurals name="luna_dusty_sub">
+        <item quantity="one">Faz %d dia que você não abre o app</item>
+        <item quantity="other">Faz %d dias que você não abre o app</item>
+    </plurals>
+    <string name="luna_away_title">A Luna saiu para passear</string>
+    <string name="luna_away_sub">Volte logo. Seus pagamentos esperam por você</string>
+</resources>
