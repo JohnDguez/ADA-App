@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import { useTranslation } from 'react-i18next'
-import { ShoppingBag } from '@phosphor-icons/react/dist/csr/ShoppingBag'
+import { GooglePlayLogo } from '@phosphor-icons/react/dist/csr/GooglePlayLogo'
 import { Export } from '@phosphor-icons/react/dist/csr/Export'
 import { DownloadSimple } from '@phosphor-icons/react/dist/csr/DownloadSimple'
 import { PlusSquare } from '@phosphor-icons/react/dist/csr/PlusSquare'
@@ -21,8 +21,7 @@ import { usePresence } from '../lib/usePresence'
 import styles from './AppPromo.module.css'
 
 // Invitación a usar la app desde la web (v0.9.1086). Lógica y reglas en
-// lib/appPromo.js. El icono de Google Play es una bolsa genérica (no el logotipo
-// oficial, que es marca registrada).
+// lib/appPromo.js. El icono de Google Play es el glifo de Phosphor.
 
 function openPlay() { window.open(PLAY_URL, '_blank', 'noopener,noreferrer') }
 
@@ -32,11 +31,11 @@ function useCta(promo) {
   const [sheet, setSheet] = useState(false)
   const k = promo.kind
   const map = {
-    android: { title: t('appPromo.androidTitle'), text: t('appPromo.androidText'), label: t('appPromo.androidCta'), Icon: ShoppingBag, run: openPlay },
+    android: { title: t('appPromo.androidTitle'), text: t('appPromo.androidText'), label: t('appPromo.androidCta'), Icon: GooglePlayLogo, run: openPlay },
     ios: { title: t('appPromo.iosTitle'), text: t('appPromo.iosText'), label: t('appPromo.iosCta'), Icon: Export, run: () => setSheet(true) },
     desktop: { title: t('appPromo.desktopTitle'), text: t('appPromo.desktopText'), label: t('appPromo.desktopCta'), Icon: DownloadSimple, run: () => { promo.install() } },
   }
-  return { ...(map[k] || map.desktop), tile: k === 'ios' ? DeviceMobile : k === 'android' ? ShoppingBag : DownloadSimple, sheet, setSheet }
+  return { ...(map[k] || map.desktop), tile: k === 'ios' ? DeviceMobile : k === 'android' ? GooglePlayLogo : DownloadSimple, sheet, setSheet }
 }
 
 // Una novedad pendiente tiene prioridad: la invitación espera.
@@ -88,7 +87,7 @@ export function AppPromoCard({ variant = 'mobile' }) {
     <Collapse open={open}>
       <div className={`${styles.card} ${styles[variant]}`} data-testid="app-promo-card">
         <div className={styles.top}>
-          <span className={styles.tile}><cta.tile size={24} aria-hidden="true" /></span>
+          <span className={styles.tile}><cta.tile weight="fill" size={24} aria-hidden="true" /></span>
           <div className={styles.tx}>
             <h4>{cta.title}</h4>
             <p>{cta.text}</p>
@@ -117,7 +116,7 @@ export function AppPromoToast({ enabled = true }) {
       {render && createPortal(
         <div data-presence-wrap="" data-closing={closing ? '' : undefined}>
           <div className={styles.toast} role="status" aria-label={cta.title} data-testid="app-promo-toast">
-            <span className={styles.tileL}><cta.tile size={26} aria-hidden="true" /></span>
+            <span className={styles.tileL}><cta.tile weight="fill" size={26} aria-hidden="true" /></span>
             <div className={styles.toastBody}>
               <h4>{cta.title}</h4>
               <p>{cta.text}</p>
@@ -159,7 +158,7 @@ export function AuthAppPill({ className = '' }) {
   return (
     <div className={className}>
       <a className={styles.pill} href={PLAY_URL} target="_blank" rel="noopener noreferrer">
-        <ShoppingBag size={20} className={styles.pillIc} aria-hidden="true" />
+        <GooglePlayLogo weight="fill" size={20} className={styles.pillIc} aria-hidden="true" />
         <span>{t('appPromo.pill')}</span>
         <CaretRight size={16} className={styles.pillGo} aria-hidden="true" />
       </a>
@@ -173,11 +172,11 @@ function PlayCard({ onMinimize }) {
   return (
     <div className={styles.side} data-testid="play-zone">
       <div className={styles.sideTop}>
-        <span className={styles.tileS}><ShoppingBag size={20} aria-hidden="true" /></span>
+        <span className={styles.tileS}><GooglePlayLogo weight="fill" size={20} aria-hidden="true" /></span>
         <b>{t('appPromo.sideTitle')}</b>
       </div>
       <span className={styles.sideSub}>{t('appPromo.sideText')}</span>
-      <button type="button" className={styles.btn} onClick={openPlay}><ShoppingBag size={17} aria-hidden="true" />{t('appPromo.androidCta')}</button>
+      <button type="button" className={styles.btn} onClick={openPlay}><GooglePlayLogo weight="fill" size={17} aria-hidden="true" />{t('appPromo.androidCta')}</button>
       <button type="button" className={styles.min} aria-label={t('appPromo.minimize')} onClick={onMinimize}><CaretDown size={14} /></button>
     </div>
   )
@@ -188,7 +187,7 @@ function PlayStrip({ onExpand }) {
   return (
     <div className={styles.strip} data-testid="play-strip">
       <button type="button" className={styles.stripMain} onClick={openPlay}>
-        <span className={styles.tileS}><ShoppingBag size={18} aria-hidden="true" /></span>
+        <span className={styles.tileS}><GooglePlayLogo weight="fill" size={18} aria-hidden="true" /></span>
         <span>{t('appPromo.sideTitle')}</span>
       </button>
       <button type="button" className={styles.min2} aria-label={t('appPromo.expand')} onClick={onExpand}><CaretUp size={14} /></button>
