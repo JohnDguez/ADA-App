@@ -15,7 +15,7 @@ import { Modal } from './Modal'
 import { Collapse } from './Collapse'
 import { PremiumPromo } from './PremiumPromo'
 import mk from './Modal.module.css'
-import { useAppPromo, isAndroidWeb, PLAY_URL } from '../lib/appPromo'
+import { useAppPromo, detectKind, PLAY_URL } from '../lib/appPromo'
 import { useAnnouncements, annIsLater } from '../lib/announcements'
 import { usePresence } from '../lib/usePresence'
 import styles from './AppPromo.module.css'
@@ -136,16 +136,34 @@ export function AppPromoToast({ enabled = true }) {
   )
 }
 
-// Pastilla de la pantalla de acceso: solo para quien entra desde el navegador de Android.
-export function PlayStorePill() {
+// Pastilla de la pantalla de acceso (móvil, tablet y escritorio): Android y
+// computadora → Google Play; iPhone/iPad → pasos para instalar la PWA.
+// Va ARRIBA del formulario en móvil para que el teclado o el selector de Google no la tapen.
+export function AuthAppPill({ className = '' }) {
   const { t } = useTranslation()
-  if (!isAndroidWeb()) return null
+  const kind = detectKind()
+  const [sheet, setSheet] = useState(false)
+  if (!kind) return null
+  if (kind === 'ios') {
+    return (
+      <div className={className}>
+        <button type="button" className={styles.pill} onClick={() => setSheet(true)}>
+          <Export size={20} className={styles.pillIc} aria-hidden="true" />
+          <span>{t('appPromo.pillIos')}</span>
+          <CaretRight size={16} className={styles.pillGo} aria-hidden="true" />
+        </button>
+        <IosStepsSheet open={sheet} onClose={() => setSheet(false)} />
+      </div>
+    )
+  }
   return (
-    <a className={styles.pill} href={PLAY_URL} target="_blank" rel="noopener noreferrer">
-      <ShoppingBag size={20} className={styles.pillIc} aria-hidden="true" />
-      <span>{t('appPromo.pill')}</span>
-      <CaretRight size={16} className={styles.pillGo} aria-hidden="true" />
-    </a>
+    <div className={className}>
+      <a className={styles.pill} href={PLAY_URL} target="_blank" rel="noopener noreferrer">
+        <ShoppingBag size={20} className={styles.pillIc} aria-hidden="true" />
+        <span>{t('appPromo.pill')}</span>
+        <CaretRight size={16} className={styles.pillGo} aria-hidden="true" />
+      </a>
+    </div>
   )
 }
 

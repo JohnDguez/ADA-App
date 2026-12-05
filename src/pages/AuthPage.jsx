@@ -8,7 +8,7 @@ import { APP_NAME } from '../lib/constants'
 import { loadGoogleIdentityScript, generateNonce } from '../lib/googleAuth'
 import { isNativeAndroid, signInWithGoogleNative } from '../lib/nativeGoogleAuth'
 import { kbd, switchProps } from '../lib/a11y'
-import { PlayStorePill } from '../components/AppPromo'
+import { AuthAppPill } from '../components/AppPromo'
 import styles from './AuthPage.module.css'
 import { Modal } from '../components/Modal'
 import mk from '../components/Modal.module.css'
@@ -519,6 +519,7 @@ export function AuthPage() {
       <div className={`${styles.scroll} ${styles.scrollForm}`}>
         {(<>
           <img src="/Luna-Pay-logo-white.svg" alt={APP_NAME} className={`${styles.tabFormLogo} ${fade}`} />
+          {visibleMode !== 'forgot' && <AuthAppPill className={`${styles.getAppTop} ${fade}`} />}
           <div className={`${styles.form} ${fade}`}>
             {/* Switch Iniciar sesión/Registrarse — mismo patrón "track +
                 thumb deslizante" que ya usa HomePage.jsx para sus tabs de
@@ -661,7 +662,7 @@ export function AuthPage() {
             {' · '}
             <a href="/terminos.html" target="_blank" rel="noopener noreferrer">{t('authPage.landing.termsFull')}</a>
           </div>
-          <div className={styles.getApp}><PlayStorePill /></div>
+          <AuthAppPill className={styles.getAppBottom} />
         </>)}
       </div>
       {isDesktop && (

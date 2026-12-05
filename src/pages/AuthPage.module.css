@@ -489,6 +489,11 @@
   .deskLuna { position: absolute; left: 50%; bottom: 8px; height: 218px; transform: translateX(-50%); filter: drop-shadow(0 10px 16px var(--auth-glass-bg)); }
 }
 
-/* Pastilla «Disponible en Google Play» (solo navegador de Android, v0.9.1086) */
-.getApp { display: flex; justify-content: center; margin: 18px 0 8px; }
-.getApp:empty { display: none; }
+/* Pastilla de invitación a la app (v0.9.1087): arriba del formulario en móvil/tablet
+   (no la tapan el teclado ni el selector de Google); abajo, junto al pie legal, en escritorio. */
+.getAppTop { display: flex; justify-content: center; margin: 4px 0 2px; }
+.getAppBottom { display: none; }
+@media (min-width: 1024px) {
+  .getAppTop { display: none; }
+  .getAppBottom { display: flex; justify-content: center; margin-top: 16px; }
+}

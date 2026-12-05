@@ -3223,6 +3223,7 @@
     "sideText": "Lleva LunaPay en tu teléfono Android.",
     "minimize": "Minimizar",
     "expand": "Mostrar tarjeta",
-    "slide": "Mostrar aviso {{n}}"
+    "slide": "Mostrar aviso {{n}}",
+    "pillIos": "Instala la app en tu iPhone"
   }
 }

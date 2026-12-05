@@ -1,23 +1,32 @@
 .toast {
   position: fixed;
   bottom: 90px;
-  left: 50%;
-  transform: translateX(-50%) translateY(16px);
+  /* Centrado sin left:50% + translateX: con eso el ancho disponible era la mitad
+     de la pantalla y los textos largos se salían. Ahora se adapta al ancho. */
+  left: 16px;
+  right: 16px;
+  margin-inline: auto;
+  width: fit-content;
+  max-width: min(32rem, calc(100vw - 32px));
+  box-sizing: border-box;
+  text-align: center;
+  overflow-wrap: anywhere;
+  transform: translateY(16px);
   background: var(--text);
   color: var(--surface);
   font-size: 13px;
   font-weight: 500;
   padding: 9px 16px;
-  border-radius: var(--radius-full);
+  border-radius: 22px;
   z-index: 300;
   opacity: 0;
   transition: all .22s;
   pointer-events: none;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .visible {
-  transform: translateX(-50%) translateY(0);
+  transform: translateY(0);
   opacity: 1;
 }
 
@@ -26,8 +35,7 @@
   align-items: center;
   gap: 14px;
   pointer-events: auto;
-  white-space: normal;
-  max-width: calc(100vw - 32px);
+  text-align: left;
 }
 
 .action {

@@ -3223,6 +3223,7 @@
     "sideText": "Take LunaPay on your Android phone.",
     "minimize": "Minimize",
     "expand": "Show card",
-    "slide": "Show notice {{n}}"
+    "slide": "Show notice {{n}}",
+    "pillIos": "Install the app on your iPhone"
   }
 }
