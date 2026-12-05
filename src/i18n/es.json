@@ -549,6 +549,7 @@
     },
     "incomeModal": {
       "title": "Añadir Ingreso Extra",
+      "recurring": "Añadir ingreso extra recurrente",
       "typeLabel": "Tipo",
       "amountLabel": "Monto",
       "notePlaceholder": "Ej. Bono de productividad",
@@ -3062,6 +3063,25 @@
           {
             "title": "Pausa cuando quieras",
             "text": "Actívalo o detenlo en un toque."
+          }
+        ]
+      },
+      "recurrentes-1089": {
+        "title": "Ingresos extra que se repiten",
+        "text": "Si cobras algo más aparte de tu sueldo —un segundo trabajo, un mantenimiento semanal— LunaPay lo suma solo cada vez que toca.",
+        "cta": "Añadir uno",
+        "rows": [
+          {
+            "title": "Tú eliges cada cuándo",
+            "text": "Semanal, quincenal, mensual o cada cierto número de días."
+          },
+          {
+            "title": "En otra moneda",
+            "text": "Cobra en dólares y LunaPay lo convierte con el cambio del día."
+          },
+          {
+            "title": "Con control",
+            "text": "Pospón, omite o pausa un cobro sin borrarlo."
           }
         ]
       },

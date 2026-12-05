@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useMemo, useLayoutEffect } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ChevronLeft, ChevronRight, MoreVertical, Plus, CircleDollarSign, Pencil, RotateCcw, Trash2, Check, Eye, Users, ArrowUp, ArrowDown, ArrowUpLeft, PiggyBank, Loader2, CreditCard, Wallet } from 'lucide-react'
+import { ChevronLeft, ChevronRight, MoreVertical, Plus, CircleDollarSign, Pencil, RotateCcw, Trash2, Check, Eye, Users, ArrowUp, ArrowDown, ArrowUpLeft, PiggyBank, Loader2, CreditCard, Wallet, Repeat } from 'lucide-react'
 import { PageHeader } from '../components/PageHeader'
 import { NewSharedSpacePanel } from '../components/NewSharedSpacePanel'
 import { EmptyState } from '../components/EmptyState'
@@ -140,7 +140,7 @@ function ModalOrPop({ show, onClose, width = 460, title, desc, icon, tone, prima
   )
 }
 
-export function PaymentsPage({ payments, dataLoading = false, periodIncome, paymentMethodsList = [], paymentMethods = null, onChangeMethod, profile, spaceSwitcher, activeSpaceHeader, activeSpaceId = null, rawActiveSpaceId = null, sharedSpaces, spacePermissions, onOpenPremium, onSpaceReady, unreadCount, onOpenNotifs, onGoSettings, onMarkUnpaid, onDelete, onDeleteDirect, onUpdateProfile, onEdit, onViewSource, onSplit, onAdd, onStartAdd, onAddPrefilled, onMarkPaid, onGoRecurrents, onGoCategoryHistory, onImport, onGoCategories, onGoCards, sharedFund, slideClass, ensureMonthLoaded, oldestPaymentYear = null }) {
+export function PaymentsPage({ payments, dataLoading = false, periodIncome, paymentMethodsList = [], paymentMethods = null, onChangeMethod, profile, spaceSwitcher, activeSpaceHeader, activeSpaceId = null, rawActiveSpaceId = null, sharedSpaces, spacePermissions, onOpenPremium, onSpaceReady, unreadCount, onOpenNotifs, onGoSettings, onMarkUnpaid, onDelete, onDeleteDirect, onUpdateProfile, onEdit, onViewSource, onSplit, onAdd, onStartAdd, onAddPrefilled, onMarkPaid, onGoRecurrents, onGoCategoryHistory, onImport, onGoCategories, onGoCards, onGoRecurringIncome, sharedFund, slideClass, ensureMonthLoaded, oldestPaymentYear = null }) {
   const { t } = useTranslation()
   const isDesktop = useIsDesktop()
   const isMobile = useIsMobile()
@@ -965,6 +965,11 @@ export function PaymentsPage({ payments, dataLoading = false, periodIncome, paym
           <ModalAmount value={incomeAmount} onChange={setIncomeAmount} autoFocus onEnter={handleAddIncome} />
           <div className={mk.lab}><span>{t('paymentsPage.noteOptional')}</span></div>
           <input aria-label={t('paymentsPage.noteOptional')} type="text" className="field-input" placeholder={t('paymentsPage.incomeModal.notePlaceholder')} value={incomeNote} onChange={e => setIncomeNote(e.target.value)} />
+          {onGoRecurringIncome && !activeSpaceId && (
+            <button type="button" className={styles.recurLink} onClick={() => { setIncomeModal(false); onGoRecurringIncome() }}>
+              <Repeat size={16} aria-hidden="true" /><span>{t('paymentsPage.incomeModal.recurring')}</span><ChevronRight size={16} aria-hidden="true" />
+            </button>
+          )}
         </div>
       )}</ModalOrPop>
 

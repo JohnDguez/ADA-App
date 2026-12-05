@@ -549,6 +549,7 @@
     },
     "incomeModal": {
       "title": "Add Extra Income",
+      "recurring": "Add recurring extra income",
       "typeLabel": "Type",
       "amountLabel": "Amount",
       "notePlaceholder": "e.g. Productivity bonus",
@@ -3062,6 +3063,25 @@
           {
             "title": "Pause anytime",
             "text": "Turn it on or off in a tap."
+          }
+        ]
+      },
+      "recurrentes-1089": {
+        "title": "Extra income that repeats",
+        "text": "If you earn something besides your salary —a second job, a weekly retainer— LunaPay adds it for you every time it's due.",
+        "cta": "Add one",
+        "rows": [
+          {
+            "title": "You pick how often",
+            "text": "Weekly, twice a month, monthly or every set number of days."
+          },
+          {
+            "title": "In another currency",
+            "text": "Get paid in dollars and LunaPay converts it at the day's rate."
+          },
+          {
+            "title": "In control",
+            "text": "Postpone, skip or pause a payment without deleting it."
           }
         ]
       },

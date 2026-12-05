@@ -549,6 +549,7 @@
     },
     "incomeModal": {
       "title": "Adicionar renda extra",
+      "recurring": "Adicionar renda extra recorrente",
       "typeLabel": "Tipo",
       "amountLabel": "Valor",
       "notePlaceholder": "Ex.: Bônus de produtividade",
@@ -3062,6 +3063,25 @@
           {
             "title": "Pause quando quiser",
             "text": "Ative ou pare com um toque."
+          }
+        ]
+      },
+      "recurrentes-1089": {
+        "title": "Renda extra que se repete",
+        "text": "Se você recebe algo além do salário —um segundo trabalho, uma manutenção semanal— o LunaPay soma sozinho toda vez que chegar a data.",
+        "cta": "Adicionar uma",
+        "rows": [
+          {
+            "title": "Você escolhe a frequência",
+            "text": "Semanal, quinzenal, mensal ou a cada certo número de dias."
+          },
+          {
+            "title": "Em outra moeda",
+            "text": "Receba em dólares e o LunaPay converte pelo câmbio do dia."
+          },
+          {
+            "title": "Com controle",
+            "text": "Adie, pule ou pause um recebimento sem apagá-lo."
           }
         ]
       },

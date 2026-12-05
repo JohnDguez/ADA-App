@@ -2011,6 +2011,7 @@ export default function App() {
             onGoCategories={goToCategories}
             onImport={showImportLink ? openImport : undefined}
             onGoCards={goToCards}
+            onGoRecurringIncome={recurringIncomes.available ? () => goToSettingsSection('cobro') : undefined}
             ensureMonthLoaded={ensureMonthLoaded}
             oldestPaymentYear={oldestYear}
             sharedFund={sharedFund}

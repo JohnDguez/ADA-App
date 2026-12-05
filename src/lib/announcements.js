@@ -18,6 +18,7 @@ import { useEffect, useState } from 'react'
 // Estado: profiles.ann_state (jsonb) — SQL: ver HISTORIAL v0.9.1079 — con
 // espejo en localStorage por si aún no existe la columna.
 export const ANNOUNCEMENTS = [
+  { id: 'recurrentes-1089', kind: 'nov', icon: 'repeat', action: 'settings:cobro', rows: ['repeat', 'coins', 'clock'] },
   { id: 'voz-foto-1073', kind: 'nov', icon: 'mic', action: 'addmenu', rows: ['mic', 'scan', 'spark'] },
   { id: 'ahorros-1071', kind: 'nov', icon: 'piggy', action: 'tab:goals', rows: ['piggy', 'zap', 'pause'] },
   { id: 'tarjetas-1073', kind: 'nov', icon: 'card', action: 'settings:cards', rows: ['clock', 'bell', 'card'] },

@@ -2149,3 +2149,10 @@
 .mEdit label { background: var(--desk-card); }
 .mConfirm > span { font-size: 0.84375rem; color: var(--text); }
 @media (hover: hover) and (pointer: fine) { .mIb:hover { background: var(--desk-hover-fill); filter: none; } }
+
+/* Atajo «Añadir ingreso extra recurrente» dentro del modal de ingreso extra (v0.9.1092) */
+.recurLink { display: flex; align-items: center; gap: 0.5rem; width: 100%; margin-top: 0.25rem; padding: 0 0.875rem; height: 2.75rem; border: 0; border-radius: 1rem; background: var(--desk-chip); color: var(--text); font: inherit; font-size: 0.84375rem; font-weight: 600; text-align: left; cursor: pointer; }
+.recurLink span { flex: 1; min-width: 0; }
+.recurLink svg:first-child { color: var(--accent); flex: none; }
+.recurLink svg:last-child { color: var(--muted); flex: none; }
+@media (hover: hover) and (pointer: fine) { .recurLink:hover { background: var(--desk-hover-fill); } }
