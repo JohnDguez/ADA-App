@@ -3225,5 +3225,109 @@
     "expand": "Mostrar tarjeta",
     "slide": "Mostrar aviso {{n}}",
     "pillIos": "Instala la app en tu iPhone"
+  },
+  "recurringIncomes": {
+    "title": "Ingresos extra recurrentes",
+    "subtitle": "Pagos regulares además de tu ingreso por periodo. Se suman solos en su fecha.",
+    "add": "Añadir ingreso",
+    "newTitle": "Nuevo ingreso",
+    "editTitle": "Editar ingreso",
+    "save": "Guardar ingreso",
+    "name": "Nombre",
+    "namePh": "Ej. Mantenimiento web",
+    "amount": "Monto",
+    "paidIn": "Se paga en",
+    "freq": "Frecuencia",
+    "everyX": "Cada X días",
+    "freqSub": {
+      "weekly": "cada semana",
+      "biweekly": "dos veces al mes",
+      "monthly": "una vez al mes",
+      "days": "cada cierto número de días"
+    },
+    "interval": "Cada cuántos días",
+    "daysUnit_one": "{{count}} día",
+    "daysUnit_other": "{{count}} días",
+    "firstDate": "Primer cobro",
+    "firstLine": "Primer cobro: {{date}}",
+    "nextLine": "Próximo cobro: {{date}}",
+    "perCobro": "≈ {{amount}} por cobro",
+    "rateMode": "Tipo de cambio",
+    "rateEq": "1 {{from}} =",
+    "rate": {
+      "daily": "Cambio del día",
+      "fixed": "Fijo"
+    },
+    "rateHelp": "«Cambio del día»: cada cobro usa el cambio de referencia de ese día. «Fijo»: escribes el tuyo y no cambia. Lo que realmente te paguen puede variar un poco.",
+    "fx": {
+      "line": "1 {{from}} = {{value}} · {{when}}",
+      "today": "actualizado hoy",
+      "saved": "último cambio guardado",
+      "loading": "Buscando el cambio…",
+      "fail": "No pudimos traer el cambio. Elige «Fijo» y escribe el tuyo.",
+      "source": "Cambio de referencia: ExchangeRate-API"
+    },
+    "every": {
+      "weekly": "cada semana",
+      "biweekly": "cada quincena",
+      "monthly": "cada mes",
+      "days_one": "cada {{count}} día",
+      "days_other": "cada {{count}} días"
+    },
+    "nextCard": "Próximo cobro {{date}} · {{every}}",
+    "postponedLine": "Pospuesto: este cobro cae el {{date}}",
+    "paused": "Pausado",
+    "ask": {
+      "title": "¿Desde cuándo suma?",
+      "text": "Este ingreso cae hoy o ya pasó. Elige si entra a tu periodo actual o si empieza con su siguiente fecha.",
+      "nowT": "Sumarlo a este periodo",
+      "nowS": "Entran {{amount}} hoy y cuentan en tu disponible.",
+      "laterT": "Empezar desde la siguiente fecha",
+      "laterS": "El primer cobro será el {{date}}. Este periodo no cambia."
+    },
+    "menu": {
+      "open": "Opciones del ingreso",
+      "edit": "Editar",
+      "postpone": "Posponer este cobro",
+      "postponeSub": "Cae otro día; los siguientes no cambian",
+      "skip": "Omitir esta vez",
+      "skipSub": "Salta al siguiente cobro",
+      "pause": "Pausar",
+      "pauseSub": "No suma hasta que lo reactives",
+      "resume": "Reanudar",
+      "delete": "Eliminar"
+    },
+    "postpone": {
+      "title": "Posponer este cobro",
+      "other": "Otra fecha",
+      "only": "Solo cambia este cobro; los siguientes siguen su día.",
+      "action": "Posponer"
+    },
+    "del": {
+      "title": "¿Eliminar este ingreso?",
+      "text": "«{{name}}» dejará de sumarse. Lo que ya se sumó a tus periodos se queda; si no lo quieres, bórralo desde los ingresos de ese periodo.",
+      "confirm": "Eliminar"
+    },
+    "empty": "Aún no tienes ingresos extra recurrentes.",
+    "err": {
+      "name": "Escribe un nombre.",
+      "amount": "Escribe un monto.",
+      "interval": "Elige cada cuántos días.",
+      "firstDate": "Elige la fecha del primer cobro.",
+      "rate": "Escribe tu tipo de cambio.",
+      "save": "No se pudo guardar. Revisa tu conexión e inténtalo de nuevo."
+    },
+    "toast": {
+      "added": "Ingreso agregado",
+      "updated": "Ingreso actualizado",
+      "postponed": "Cobro pospuesto al {{date}}",
+      "skipped": "Listo, saltamos este cobro",
+      "paused": "Ingreso en pausa",
+      "resumed": "Ingreso reanudado",
+      "deleted": "Ingreso eliminado",
+      "noRate": "Ingreso agregado, pero no pudimos traer el cambio de hoy. Se sumará cuando haya conexión.",
+      "saveFail": "No se pudo guardar el ingreso. Inténtalo de nuevo."
+    },
+    "weekendDays": "Si un cobro cae en fin de semana, se recorre según lo que elijas."
   }
 }

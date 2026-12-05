@@ -32,6 +32,7 @@ import { useProfile } from './hooks/useProfile'
 import { useNotifications } from './hooks/useNotifications'
 import { useLocalNotifications, isLocalNotification } from './hooks/useLocalNotifications'
 import { usePeriodIncome } from './hooks/usePeriodIncome'
+import { useRecurringIncomes } from './hooks/useRecurringIncomes'
 import { usePaymentMethods } from './hooks/usePaymentMethods'
 import { supabase } from './lib/supabase'
 import { getFreshSession } from './lib/freshSession'
@@ -586,6 +587,13 @@ export default function App() {
   // Ingresos Extras del periodo (v0.9.484) — a nivel de App para que
   // persistan entre pestañas y sean optimistas (ver usePeriodIncome.js).
   const periodIncome = usePeriodIncome(user?.id, effectiveProfile, paymentsSpaceId, handleIncomeSyncError)
+  // Ingresos extra recurrentes (v0.9.1089): solo cuenta personal; se suman solos
+  // al abrir la app o volver a primer plano, y refrescan los ingresos del periodo.
+  const recurringIncomes = useRecurringIncomes({
+    userId: user?.id, profile,
+    onApplied: () => periodIncome.refetch(),
+    onError: () => showToast(t('recurringIncomes.toast.saveFail')),
+  })
 
   // Mis tarjetas (v0.9.486, entrega A) — a nivel de App porque en la
   // entrega B también las usará el formulario de pagos.
@@ -2074,6 +2082,7 @@ export default function App() {
           onUpdate={updateProfile}
           onUploadAvatar={uploadAvatar}
           onDataDeleted={() => { refetch() }}
+          recurringIncomes={recurringIncomes}
           slideClass={`page-slide-${slideDir}`}
           theme={theme}
           onThemeChange={setTheme}

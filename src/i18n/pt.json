@@ -3225,5 +3225,109 @@
     "expand": "Mostrar cartão",
     "slide": "Mostrar aviso {{n}}",
     "pillIos": "Instale o app no seu iPhone"
+  },
+  "recurringIncomes": {
+    "title": "Receitas extras recorrentes",
+    "subtitle": "Pagamentos regulares além da sua receita por período. São somados sozinhos na data.",
+    "add": "Adicionar receita",
+    "newTitle": "Nova receita",
+    "editTitle": "Editar receita",
+    "save": "Salvar receita",
+    "name": "Nome",
+    "namePh": "Ex.: Manutenção de site",
+    "amount": "Valor",
+    "paidIn": "Pago em",
+    "freq": "Frequência",
+    "everyX": "A cada X dias",
+    "freqSub": {
+      "weekly": "toda semana",
+      "biweekly": "duas vezes ao mês",
+      "monthly": "uma vez ao mês",
+      "days": "a cada certo número de dias"
+    },
+    "interval": "A cada quantos dias",
+    "daysUnit_one": "{{count}} dia",
+    "daysUnit_other": "{{count}} dias",
+    "firstDate": "Primeiro recebimento",
+    "firstLine": "Primeiro recebimento: {{date}}",
+    "nextLine": "Próximo recebimento: {{date}}",
+    "perCobro": "≈ {{amount}} por recebimento",
+    "rateMode": "Taxa de câmbio",
+    "rateEq": "1 {{from}} =",
+    "rate": {
+      "daily": "Câmbio do dia",
+      "fixed": "Fixo"
+    },
+    "rateHelp": "“Câmbio do dia”: cada recebimento usa a taxa de referência daquele dia. “Fixo”: você digita a sua e ela não muda. O que você de fato receber pode variar um pouco.",
+    "fx": {
+      "line": "1 {{from}} = {{value}} · {{when}}",
+      "today": "atualizado hoje",
+      "saved": "última taxa salva",
+      "loading": "Buscando o câmbio…",
+      "fail": "Não conseguimos buscar o câmbio. Escolha “Fixo” e digite a sua.",
+      "source": "Câmbio de referência: ExchangeRate-API"
+    },
+    "every": {
+      "weekly": "toda semana",
+      "biweekly": "a cada quinzena",
+      "monthly": "todo mês",
+      "days_one": "a cada {{count}} dia",
+      "days_other": "a cada {{count}} dias"
+    },
+    "nextCard": "Próximo recebimento {{date}} · {{every}}",
+    "postponedLine": "Adiado: este recebimento cai em {{date}}",
+    "paused": "Pausado",
+    "ask": {
+      "title": "A partir de quando conta?",
+      "text": "Esta receita cai hoje ou já passou. Escolha se entra no seu período atual ou se começa na próxima data.",
+      "nowT": "Somar a este período",
+      "nowS": "Entram {{amount}} hoje e contam no seu disponível.",
+      "laterT": "Começar na próxima data",
+      "laterS": "O primeiro recebimento será em {{date}}. Este período não muda."
+    },
+    "menu": {
+      "open": "Opções da receita",
+      "edit": "Editar",
+      "postpone": "Adiar este recebimento",
+      "postponeSub": "Cai em outro dia; os seguintes não mudam",
+      "skip": "Pular desta vez",
+      "skipSub": "Vai para o próximo recebimento",
+      "pause": "Pausar",
+      "pauseSub": "Não soma até você reativar",
+      "resume": "Retomar",
+      "delete": "Excluir"
+    },
+    "postpone": {
+      "title": "Adiar este recebimento",
+      "other": "Outra data",
+      "only": "Só este recebimento muda; os seguintes mantêm o dia.",
+      "action": "Adiar"
+    },
+    "del": {
+      "title": "Excluir esta receita?",
+      "text": "“{{name}}” deixará de ser somada. O que já foi somado aos seus períodos permanece; se não quiser, apague nas receitas daquele período.",
+      "confirm": "Excluir"
+    },
+    "empty": "Você ainda não tem receitas extras recorrentes.",
+    "err": {
+      "name": "Digite um nome.",
+      "amount": "Digite um valor.",
+      "interval": "Escolha a cada quantos dias.",
+      "firstDate": "Escolha a data do primeiro recebimento.",
+      "rate": "Digite sua taxa de câmbio.",
+      "save": "Não foi possível salvar. Verifique sua conexão e tente de novo."
+    },
+    "toast": {
+      "added": "Receita adicionada",
+      "updated": "Receita atualizada",
+      "postponed": "Recebimento adiado para {{date}}",
+      "skipped": "Pronto, pulamos este recebimento",
+      "paused": "Receita pausada",
+      "resumed": "Receita retomada",
+      "deleted": "Receita excluída",
+      "noRate": "Receita adicionada, mas não conseguimos buscar o câmbio de hoje. Será somada quando houver conexão.",
+      "saveFail": "Não foi possível salvar a receita. Tente de novo."
+    },
+    "weekendDays": "Se um recebimento cair no fim de semana, ele é ajustado conforme a sua escolha."
   }
 }

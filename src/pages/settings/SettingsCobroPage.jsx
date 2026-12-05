@@ -30,6 +30,7 @@ import home from '../DeskHome.module.css'
 import tb from './SettingsCobroTab.module.css'
 import wk from '../../components/WeekendShiftField.module.css'
 import { BiweeklyDaysPicker } from '../../components/BiweeklyDaysPicker'
+import { RecurringIncomes } from '../../components/RecurringIncomes'
 
 const BIWEEKLY_PRESETS = [
   { d1: 1,  d2: 16 },
@@ -40,7 +41,7 @@ const BIWEEKLY_PRESETS = [
 // Sub-página "Periodo de cobro e ingresos" dentro de Ajustes: Frecuencia,
 // Día(s) de cobro, Moneda, e Ingreso por periodo. Antes vivía todo esto
 // mezclado directo en SettingsPage.jsx, en dos secciones separadas.
-export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass }) {
+export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recurringIncomes }) {
   const { t } = useTranslation()
   const desk = useDeskSettings()
   const isMobile = useIsMobile()
@@ -221,6 +222,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass }) {
                 </Collapse>
               )}
             </div>
+            {recurringIncomes?.available && <RecurringIncomes profile={profile} ri={recurringIncomes} capClass={deskStyles.sec} onFill />}
           </div>
 
           <div className={dk.side}>
@@ -348,6 +350,8 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass }) {
             </div>
           </Collapse>
         </div>
+
+        {recurringIncomes?.available && <RecurringIncomes profile={profile} ri={recurringIncomes} capClass={mb.cap} />}
 
         <div className={mb.card} style={{ '--i': 7 }}>
           <button type="button" className={mb.curRow} onClick={() => setCurrencyOpen(true)}>
@@ -489,6 +493,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass }) {
             </div>
             <div className={tb.cap}>{t('settingsCobro.incomeSection')}</div>
             {incomeCard}
+            {recurringIncomes?.available && <RecurringIncomes profile={profile} ri={recurringIncomes} capClass={tb.cap} onFill />}
             <div className={tb.gap} />
             {currencyCard}
           </div>
@@ -523,6 +528,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass }) {
           <div className={tb.box}><div className={tb.boxCap}>{t('settingsCobro.incomeSection')}</div>{incomeCard}</div>
           <div className={tb.box}><div className={tb.boxCap}>{t('settingsCobro.currencySection')}</div>{currencyCard}</div>
         </div>
+        {recurringIncomes?.available && <div className={tb.box}><RecurringIncomes profile={profile} ri={recurringIncomes} capClass={tb.boxCap} onFill flush /></div>}
       </div>
       {sheet}
     </div>

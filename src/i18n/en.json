@@ -3225,5 +3225,109 @@
     "expand": "Show card",
     "slide": "Show notice {{n}}",
     "pillIos": "Install the app on your iPhone"
+  },
+  "recurringIncomes": {
+    "title": "Recurring extra income",
+    "subtitle": "Regular payments on top of your per-period income. They're added automatically on their date.",
+    "add": "Add income",
+    "newTitle": "New income",
+    "editTitle": "Edit income",
+    "save": "Save income",
+    "name": "Name",
+    "namePh": "E.g. Website maintenance",
+    "amount": "Amount",
+    "paidIn": "Paid in",
+    "freq": "Frequency",
+    "everyX": "Every X days",
+    "freqSub": {
+      "weekly": "every week",
+      "biweekly": "twice a month",
+      "monthly": "once a month",
+      "days": "every set number of days"
+    },
+    "interval": "Every how many days",
+    "daysUnit_one": "{{count}} day",
+    "daysUnit_other": "{{count}} days",
+    "firstDate": "First payment",
+    "firstLine": "First payment: {{date}}",
+    "nextLine": "Next payment: {{date}}",
+    "perCobro": "≈ {{amount}} per payment",
+    "rateMode": "Exchange rate",
+    "rateEq": "1 {{from}} =",
+    "rate": {
+      "daily": "Daily rate",
+      "fixed": "Fixed"
+    },
+    "rateHelp": "“Daily rate”: each payment uses that day's reference rate. “Fixed”: you type yours and it doesn't change. What you actually receive may differ a little.",
+    "fx": {
+      "line": "1 {{from}} = {{value}} · {{when}}",
+      "today": "updated today",
+      "saved": "last saved rate",
+      "loading": "Looking up the rate…",
+      "fail": "We couldn't get the rate. Choose “Fixed” and type yours.",
+      "source": "Reference rate: ExchangeRate-API"
+    },
+    "every": {
+      "weekly": "every week",
+      "biweekly": "every two weeks",
+      "monthly": "every month",
+      "days_one": "every {{count}} day",
+      "days_other": "every {{count}} days"
+    },
+    "nextCard": "Next payment {{date}} · {{every}}",
+    "postponedLine": "Postponed: this payment lands on {{date}}",
+    "paused": "Paused",
+    "ask": {
+      "title": "Since when does it count?",
+      "text": "This income lands today or has already passed. Choose whether it joins your current period or starts with its next date.",
+      "nowT": "Add it to this period",
+      "nowS": "{{amount}} comes in today and counts toward your available balance.",
+      "laterT": "Start from the next date",
+      "laterS": "The first payment will be on {{date}}. This period doesn't change."
+    },
+    "menu": {
+      "open": "Income options",
+      "edit": "Edit",
+      "postpone": "Postpone this payment",
+      "postponeSub": "Lands on another day; the next ones don't change",
+      "skip": "Skip this time",
+      "skipSub": "Jumps to the next payment",
+      "pause": "Pause",
+      "pauseSub": "Won't add until you resume it",
+      "resume": "Resume",
+      "delete": "Delete"
+    },
+    "postpone": {
+      "title": "Postpone this payment",
+      "other": "Other date",
+      "only": "Only this payment changes; the next ones keep their day.",
+      "action": "Postpone"
+    },
+    "del": {
+      "title": "Delete this income?",
+      "text": "“{{name}}” will stop being added. What was already added to your periods stays; if you don't want it, delete it from that period's income.",
+      "confirm": "Delete"
+    },
+    "empty": "You don't have recurring extra income yet.",
+    "err": {
+      "name": "Enter a name.",
+      "amount": "Enter an amount.",
+      "interval": "Choose every how many days.",
+      "firstDate": "Choose the date of the first payment.",
+      "rate": "Enter your exchange rate.",
+      "save": "Couldn't save. Check your connection and try again."
+    },
+    "toast": {
+      "added": "Income added",
+      "updated": "Income updated",
+      "postponed": "Payment postponed to {{date}}",
+      "skipped": "Done, we skipped this payment",
+      "paused": "Income paused",
+      "resumed": "Income resumed",
+      "deleted": "Income deleted",
+      "noRate": "Income added, but we couldn't get today's rate. It will be added once you're online.",
+      "saveFail": "Couldn't save the income. Try again."
+    },
+    "weekendDays": "If a payment lands on a weekend, it is shifted according to what you choose."
   }
 }
