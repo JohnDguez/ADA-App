@@ -50,6 +50,7 @@ import { BottomNav } from './components/BottomNav'
 import { NavRail } from './components/NavRail'
 import { RailFab } from './components/RailFab'
 import { DeskSidebar } from './components/DeskSidebar'
+import { AppPromoToast } from './components/AppPromo'
 import { useIsDesktop } from './hooks/useIsDesktop'
 import { NotificationsPanel } from './components/NotificationsPanel'
 import { DeskNotifications } from './pages/DeskNotifications'
@@ -2337,6 +2338,7 @@ export default function App() {
       <WebUpdatePrompt />
       <PushReminder userId={user?.id} ready={navReady && !!profile.coachmarks_seen?.home} blocked={premiumPageOpen} />
       <RateAppPrompt blocked={feedbackPromptOpen} />
+      <AppPromoToast enabled={isDesktop && tab === 'home' && !!profile && !profileLoading && !!profile.onboarding_completed && !!profile.coachmarks_seen?.home && !patchNotesOpen && !feedbackPromptOpen && !premiumPageOpen && !modalOpen} />
       <PullToRefresh />
       <Toast />
       {premiumPageOpen && <Suspense fallback={null}><PremiumPage profile={profile} onClose={closePremiumPage} refreshProfile={fetchProfile} onSubscribed={handlePremiumSubscribed} /></Suspense>}

@@ -346,3 +346,4 @@
 /* Móvil: selector de periodo (carrusel) arriba de la tarjeta principal */
 .mobPeriod { padding-top: 12px; }
 .mobPeriod > :first-child { padding: 0 14px; }
+.mobPromo { padding: 0 14px; }

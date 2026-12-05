@@ -23,6 +23,7 @@ import { getLunaState } from '../lib/lunaState'
 import { syncLunaWidget } from '../lib/lunaWidget'
 import { fmt, today, cobroPeriod, nextCobroPeriod, getPagarEsteCobro, daysDiff, dateOf, dateToStr, getMonths, getMonthsShort } from '../lib/utils'
 import { PeriodCarousel } from '../components/PeriodCarousel'
+import { AppPromoCard } from '../components/AppPromo'
 import styles from './HomePage.module.css'
 
 // Montos largos (ej. $300,000.80) bajan de tamaño por escalones para caber en
@@ -442,6 +443,7 @@ export function HomePage({ payments, dataLoading = false, profile, spaceSwitcher
             posiciones que se agregue después (ej. futuros toggles en
             Ajustes) — no repetir el estilo viejo de 5px para eso. */}
         {isMobile ? (
+          <>
           <div data-coachmark="home-metric-card" className={styles.mobPeriod}
             onTouchStart={e => setTouchStartX(e.touches[0].clientX)}
             onTouchEnd={e => {
@@ -465,6 +467,8 @@ export function HomePage({ payments, dataLoading = false, profile, spaceSwitcher
               onGoPayments={() => onGoTab?.('payments')}
             />
           </div>
+          <div className={styles.mobPromo}><AppPromoCard variant="mobile" /></div>
+          </>
         ) : (
         <div data-coachmark="home-metric-card" className={styles.metricCardSection}>
             <div className={styles.tabTrack}>

@@ -1,0 +1,76 @@
+/* Invitación a usar la app (v0.9.1086). Solo tokens de index.css. */
+
+/* ── botones ── */
+.btn { height: 44px; padding: 0 20px; border: 0; border-radius: var(--radius-full); display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: inherit; font-size: 0.9rem; font-weight: 600; white-space: nowrap; background: var(--accent); color: var(--on-color); cursor: pointer; transition: filter .12s; }
+.btn:active { filter: brightness(0.92); }
+.soft { background: var(--desk-chip); color: var(--text); }
+.x { position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--desk-chip); color: var(--text); cursor: pointer; }
+
+/* ── tarjeta de Inicio ── */
+.card { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 24px; background: var(--desk-card); box-shadow: var(--desk-shadow); color: var(--text); }
+.top { display: flex; gap: 12px; align-items: center; padding-right: 38px; }
+.tile { width: 48px; height: 48px; border-radius: 16px; background: var(--desk-chip); color: var(--accent); display: grid; place-items: center; flex: none; }
+.tx { min-width: 0; }
+.tx h4 { margin: 0; font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; line-height: 1.2; }
+.tx p { margin: 2px 0 0; font-size: 0.8125rem; line-height: 1.4; color: var(--muted); }
+.card .btn { width: 100%; }
+.mobile { margin-top: 12px; }
+/* tablet: junto al total, ocupa el 40 % (la rejilla la define DeskHome) */
+.tablet { height: 100%; justify-content: space-between; }
+/* tablet ancha (≥960): fila compacta sobre las fichas */
+@media (min-width: 960px) {
+  .tablet { flex-direction: row; align-items: center; justify-content: flex-start; gap: 14px; padding: 12px 14px; height: auto; }
+  .tablet .top { flex: 1; padding-right: 0; }
+  .tablet .btn { width: auto; }
+  .tablet .x { position: static; }
+}
+
+/* ── aviso flotante (como AnnouncementToast) ── */
+.toast { position: fixed; right: 24px; bottom: 24px; z-index: 300; width: 360px; max-width: calc(100vw - 48px); display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 28px; background: var(--desk-card); box-shadow: var(--desk-pop-shadow), 0 0 0 1px var(--desk-hair); color: var(--text); }
+.tileL { width: 52px; height: 52px; border-radius: 17px; background: var(--desk-chip); color: var(--accent); display: grid; place-items: center; flex: none; }
+.toastBody { min-width: 0; padding-right: 26px; }
+.toastBody h4 { margin: 0; font-family: var(--font-display); font-size: 1.1875rem; font-weight: 700; line-height: 1.2; }
+.toastBody p { margin: 3px 0 0; font-size: 0.8125rem; line-height: 1.4; color: var(--muted); }
+.acts { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.acts .btn { height: 38px; padding: 0 16px; font-size: 0.875rem; }
+.toastX { top: 12px; right: 12px; }
+
+/* ── hoja de pasos (iPhone / iPad) ── */
+.step { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 16px; background: var(--desk-chip); font-size: 0.84rem; font-weight: 500; line-height: 1.35; }
+.stepN { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--desk-pill); color: var(--desk-pill-ink); font-weight: 700; font-size: 0.8125rem; }
+.stepT { flex: 1; min-width: 0; }
+.stepIc { flex: none; color: var(--muted); }
+
+/* ── pastilla de la pantalla de acceso ── */
+.pill { display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px 12px 18px; border-radius: var(--radius-full); background: var(--desk-card); box-shadow: var(--desk-shadow); color: var(--text); font-size: 0.875rem; font-weight: 600; white-space: nowrap; text-decoration: none; }
+.pillIc { color: var(--accent); }
+.pillGo { color: var(--muted); }
+
+/* ── zona fija de la barra lateral ── */
+.side { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 14px; margin-bottom: 10px; border-radius: 20px; background: var(--desk-card); box-shadow: var(--desk-shadow); color: var(--text); }
+.sideTop { display: flex; align-items: center; gap: 10px; padding-right: 26px; }
+.sideTop b { font-size: 0.875rem; font-weight: 600; line-height: 1.2; }
+.sideSub { font-size: 0.75rem; line-height: 1.35; color: var(--muted); margin-top: -4px; }
+.tileS { width: 36px; height: 36px; border-radius: 12px; background: var(--desk-chip); color: var(--accent); display: grid; place-items: center; flex: none; }
+.side .btn { height: 38px; width: 100%; font-size: 0.84rem; }
+.min { position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--desk-chip); color: var(--text); cursor: pointer; }
+/* franja minimizada */
+.strip { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; padding: 6px 8px 6px 6px; border-radius: var(--radius-full); background: var(--desk-card); box-shadow: var(--desk-shadow); }
+.stripMain { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: 0.8125rem; font-weight: 600; text-align: left; cursor: pointer; }
+.stripMain .tileS { width: 32px; height: 32px; border-radius: 50%; }
+.min2 { width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--desk-chip); color: var(--text); cursor: pointer; }
+
+/* ── carrusel (pantallas bajas): las dos tarjetas comparten celda y alto ── */
+.car { margin-bottom: 10px; }
+.slides { display: grid; }
+.slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateX(16px); transition: opacity .4s cubic-bezier(0.22, 1, 0.36, 1), transform .4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s .4s; }
+.slide.before { transform: translateX(-16px); }
+.slide.on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.slides .slide > * { margin-bottom: 0; height: 100%; box-sizing: border-box; }
+.dots { display: flex; gap: 6px; justify-content: center; align-items: center; height: 14px; margin-top: 6px; }
+.dots button { width: 6px; height: 6px; padding: 0; border: 0; border-radius: var(--radius-full); background: var(--muted); opacity: .5; cursor: pointer; transition: width .25s, opacity .25s; }
+.dots .dotOn { width: 20px; background: var(--desk-pill); opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .slide, .dots button { transition: none; } }
+
+/* Regla 64: los botones sobre --desk-card definen su hover sólido */
+.pill:hover { background: var(--desk-hover-fill); filter: none; }

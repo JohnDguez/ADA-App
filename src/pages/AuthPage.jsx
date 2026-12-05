@@ -8,6 +8,7 @@ import { APP_NAME } from '../lib/constants'
 import { loadGoogleIdentityScript, generateNonce } from '../lib/googleAuth'
 import { isNativeAndroid, signInWithGoogleNative } from '../lib/nativeGoogleAuth'
 import { kbd, switchProps } from '../lib/a11y'
+import { PlayStorePill } from '../components/AppPromo'
 import styles from './AuthPage.module.css'
 import { Modal } from '../components/Modal'
 import mk from '../components/Modal.module.css'
@@ -660,6 +661,7 @@ export function AuthPage() {
             {' · '}
             <a href="/terminos.html" target="_blank" rel="noopener noreferrer">{t('authPage.landing.termsFull')}</a>
           </div>
+          <div className={styles.getApp}><PlayStorePill /></div>
         </>)}
       </div>
       {isDesktop && (

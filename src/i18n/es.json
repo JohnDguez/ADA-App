@@ -3199,5 +3199,30 @@
         ]
       }
     }
+  },
+  "appPromo": {
+    "androidTitle": "LunaPay para Android",
+    "androidText": "Descarga la app desde Google Play y lleva tus pagos a todas partes.",
+    "androidCta": "Abrir Google Play",
+    "iosTitle": "Instala LunaPay en tu iPhone",
+    "iosText": "Agrégala a tu pantalla de inicio y ábrela como una app.",
+    "iosCta": "Ver cómo",
+    "desktopTitle": "Instala LunaPay en tu computadora",
+    "desktopText": "Ábrela desde tu escritorio, en su propia ventana.",
+    "desktopCta": "Instalar",
+    "later": "Más tarde",
+    "hide": "Ocultar aviso",
+    "pill": "Disponible en Google Play",
+    "sheetTitle": "Instala LunaPay",
+    "sheetDesc": "Sigue estos pasos desde Safari.",
+    "step1": "Toca el botón Compartir de Safari",
+    "step2": "Elige «Agregar a pantalla de inicio»",
+    "step3": "Toca «Agregar» y abre LunaPay desde tu pantalla de inicio",
+    "done": "Entendido",
+    "sideTitle": "Disponible en Google Play",
+    "sideText": "Lleva LunaPay en tu teléfono Android.",
+    "minimize": "Minimizar",
+    "expand": "Mostrar tarjeta",
+    "slide": "Mostrar aviso {{n}}"
   }
 }

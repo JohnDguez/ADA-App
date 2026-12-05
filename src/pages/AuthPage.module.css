@@ -488,3 +488,7 @@
   .deskPanel .mobDots { margin-top: 18px; }
   .deskLuna { position: absolute; left: 50%; bottom: 8px; height: 218px; transform: translateX(-50%); filter: drop-shadow(0 10px 16px var(--auth-glass-bg)); }
 }
+
+/* Pastilla «Disponible en Google Play» (solo navegador de Android, v0.9.1086) */
+.getApp { display: flex; justify-content: center; margin: 18px 0 8px; }
+.getApp:empty { display: none; }

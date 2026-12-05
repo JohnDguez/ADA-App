@@ -80,7 +80,6 @@
 .itemPremium { color: var(--desk-gold-text); font-weight: 600; line-height: 1.15; }
 
 .promo { display: block; }
-@media (max-height: 840px) { .promo { display: none; } }
 
 .bottom { display: flex; flex-direction: column; gap: 2px; padding-top: 10px; }
 .iconWrap { position: relative; display: inline-flex; }

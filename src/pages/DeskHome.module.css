@@ -292,6 +292,17 @@
   .tablet .listBody { overflow: visible; flex: none; }
   .tablet .nextCard { display: none; }
 
+  /* Invitación a la app (v0.9.1086): junto al total, 40 % del ancho (total 60 %).
+     Rejilla de 20 columnas solo mientras la tarjeta está visible. */
+  .tablet .withPromo { grid-template-columns: repeat(20, minmax(0, 1fr)); grid-template-areas: none; }
+  .tablet .withPromo .tile_total { grid-area: auto; grid-row: 1; grid-column: 1 / 13; }
+  .tablet .withPromo .promoSlot { grid-row: 1; grid-column: 13 / 21; min-width: 0; }
+  .tablet .withPromo .gaugeCard { grid-area: auto; grid-row: 2 / 5; grid-column: 1 / 12; }
+  .tablet .withPromo .tile_paid { grid-area: auto; grid-row: 2; grid-column: 12 / 21; }
+  .tablet .withPromo .tile_pending { grid-area: auto; grid-row: 3; grid-column: 12 / 21; }
+  .tablet .withPromo .tile_overdue { grid-area: auto; grid-row: 4; grid-column: 12 / 21; }
+  .tablet .withPromo .list { grid-area: auto; grid-row: 5; grid-column: 1 / -1; }
+
   /* Franja azul de Total: monto a la izquierda; fechas y flecha a la derecha. */
   .tablet .tile_total {
     display: grid;
@@ -327,6 +338,7 @@
 }
 
 @media (min-width: 960px) {
+  .promoSlot { margin-bottom: 12px; }
   .root.tablet { height: calc(100dvh - 24px); padding: 16px; }
   .tablet .head { margin: -16px -16px 12px; min-height: 112px; }
   .tablet .hello { font-size: 34px; font-family: var(--font-display); }

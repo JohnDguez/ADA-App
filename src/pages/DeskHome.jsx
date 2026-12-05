@@ -16,6 +16,7 @@ import { useHeaderBackground, HEADER_IMAGES } from '../hooks/useHeaderBackground
 import { fmt, dateToStr, daysDiff } from '../lib/utils'
 import { PeriodGauge } from '../components/PeriodGauge'
 import { PeriodCarousel } from '../components/PeriodCarousel'
+import { AppPromoCard, useAppPromoVisible } from '../components/AppPromo'
 import styles from './DeskHome.module.css'
 import { LoadingDots } from '../components/LoadingDots'
 
@@ -46,6 +47,7 @@ export function DeskHome({
   tablet = false, periodDayNumber, periodDayTotal, nextStartsInDays, onUpdateProfile,
 }) {
   const { t, i18n } = useTranslation()
+  const promoVisible = useAppPromoVisible() && tablet
   const { pagarEsteCobro, vencidos, delPeriodo, pagadosEstePeriodo, pagadoMonto, pendingAmt, totalConocido, pctPagado, upcoming, nextPeriodKnownTotal, nextStart, nextEnd, pendingVariableCount, afterUpcoming, afterPeriodKnownTotal } = derived
   const [tab, setTab] = useState(0) // 0 periodo actual · 1 próximo periodo · 2 el siguiente al próximo
   const [paidExpanded, setPaidExpanded] = useState(false)
@@ -254,11 +256,12 @@ export function DeskHome({
       </header>
 
       <div className={`${styles.fill} ${slideClass || ''}`}>
-        <div className={`${styles.fill} ${tablet ? styles.tabBody : ''} ${spaceJustChanged ? 'content-slide-up' : ''}`}>
+        <div className={`${styles.fill} ${tablet ? styles.tabBody : ''} ${tablet && promoVisible ? styles.withPromo : ''} ${spaceJustChanged ? 'content-slide-up' : ''}`}>
           {activeSpaceId === 'new' ? (
             <NewSharedSpacePanel profile={profile} sharedSpaces={sharedSpaces} onOpenPremium={onOpenPremium} onCreated={onSpaceReady} onJoined={onSpaceReady} />
           ) : (
             <>
+              {tablet && promoVisible && <div className={styles.promoSlot}><AppPromoCard variant="tablet" /></div>}
               <section className={styles.tiles} data-coachmark="home-metric-card">
                 {shownTiles.map(tile => {
                   const Wrap = tile.onClick ? 'button' : 'div'

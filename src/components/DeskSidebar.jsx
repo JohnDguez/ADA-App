@@ -4,7 +4,7 @@ import { Bell, Settings, UserRound, Crown, UsersRound, Plus, Sun, Moon, Monitor,
 import { NAV_ITEMS } from '../lib/constants'
 import { useRailExpanded } from '../hooks/useRailExpanded'
 import { AvatarImg } from './AvatarImg'
-import { PremiumPromo } from './PremiumPromo'
+import { SidebarPromos } from './AppPromo'
 import { getSpaceItems } from './RailSpaceSwitcher'
 import { formatBadgeCount } from '../lib/formatBadgeCount'
 import styles from './DeskSidebar.module.css'
@@ -80,7 +80,7 @@ export function DeskSidebar({ active, onChange, profile, unreadCount, onOpenNoti
       </div>
 
       <div className={styles.bottom}>
-        {open && !profile?.is_premium && <div className={styles.promo}><PremiumPromo variant="side" onOpen={onOpenPremium} /></div>}
+        {open && <div className={styles.promo}><SidebarPromos isPremium={!!profile?.is_premium} onOpenPremium={onOpenPremium} /></div>}
         <button className={`${styles.item} ${active === 'notifications' ? styles.itemActive : ''}`} onClick={onOpenNotifs} aria-label={t('pageHeader.notificationsAriaLabel')}>
           <span className={styles.iconWrap}>
             <Bell size={20} strokeWidth={1.8} />
