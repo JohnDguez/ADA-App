@@ -229,7 +229,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
                 </Collapse>
               )}
             </div>
-            {recurringIncomes?.available && <RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={deskStyles.sec} onFill />}
+            {recurringIncomes?.available && <RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={deskStyles.sec} box="gray" />}
           </div>
 
           <div className={dk.side}>
@@ -358,7 +358,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
           </Collapse>
         </div>
 
-        {recurringIncomes?.available && <RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={mb.cap} />}
+        {recurringIncomes?.available && <RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={mb.cap} box="white" onFill />}
 
         <div className={mb.card} style={{ '--i': 7 }}>
           <button type="button" className={mb.curRow} onClick={() => setCurrencyOpen(true)}>

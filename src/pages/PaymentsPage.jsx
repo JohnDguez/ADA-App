@@ -964,7 +964,7 @@ export function PaymentsPage({ payments, dataLoading = false, periodIncome, paym
           <div className={mk.lab}><span>{t('paymentsPage.incomeModal.amountLabel')}</span></div>
           <ModalAmount value={incomeAmount} onChange={setIncomeAmount} autoFocus onEnter={handleAddIncome} />
           <div className={mk.lab}><span>{t('paymentsPage.noteOptional')}</span></div>
-          <input aria-label={t('paymentsPage.noteOptional')} type="text" className="field-input" placeholder={t('paymentsPage.incomeModal.notePlaceholder')} value={incomeNote} onChange={e => setIncomeNote(e.target.value)} />
+          <input aria-label={t('paymentsPage.noteOptional')} type="text" className={`field-input ${styles.noteField}`} placeholder={t('paymentsPage.incomeModal.notePlaceholder')} value={incomeNote} onChange={e => setIncomeNote(e.target.value)} />
           {onGoRecurringIncome && !activeSpaceId && (
             <button type="button" className={styles.recurLink} onClick={() => { setIncomeModal(false); onGoRecurringIncome() }}>
               <Repeat size={16} aria-hidden="true" /><span>{t('paymentsPage.incomeModal.recurring')}</span><ChevronRight size={16} aria-hidden="true" />

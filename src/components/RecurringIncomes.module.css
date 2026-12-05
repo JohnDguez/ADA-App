@@ -3,6 +3,13 @@
    y escritorio: el ancho lo da la columna donde se coloca. */
 .sec { margin-top: 1.25rem; margin-bottom: 0.75rem; }
 .flush { margin-top: 0; margin-bottom: 0; }
+/* Contenedor propio de la sección: blanco (móvil/tablet, tarjetas grises dentro) o gris (escritorio, donde el panel ya es blanco). */
+.boxWhite { padding: 1rem; border-radius: 1.5rem; background: var(--desk-card); box-shadow: var(--desk-shadow); }
+.boxGray { padding: 1rem; border-radius: 1.5rem; background: var(--desk-chip); }
+.boxGray .add { background: var(--desk-card); }
+.boxGray .sub { margin-bottom: 0.625rem; }
+.boxGray .empty { margin-bottom: 0.125rem; }
+.boxGray > :first-child, .boxWhite > :first-child { margin-top: 0; }
 /* «Señalar» la sección al llegar desde el atajo del modal de ingreso extra: el fondo se aclara un momento. */
 .sec { position: relative; }
 .flash::after { content: ''; position: absolute; inset: -0.375rem; border-radius: 1.75rem; pointer-events: none; background: var(--text); opacity: 0; animation: riFlash 2.4s ease-in-out both; }
@@ -111,6 +118,7 @@
 .btnSoft { height: 2.875rem; border-radius: 99px; border: 0; padding: 0 1.375rem; font: inherit; font-size: 0.90625rem; font-weight: 600; background: var(--desk-chip); color: var(--text); cursor: pointer; }
 
 @media (hover: hover) and (pointer: fine) {
+  .boxGray .add:hover { background: var(--desk-hair); }
   .onFill .card .dots:hover, .add:hover, .dots:hover, .x:hover, .btnSoft:hover, .opt:hover, .act:hover, .cur:hover, .stpBtns button:hover,
   .chip:not(.chipOn):hover, .tile:not(.tileOn):hover, .dot:not(.dotOn):hover { background: var(--desk-hover-fill); filter: none; }
   .btn:not(:disabled):hover { filter: brightness(0.94); }

@@ -340,7 +340,7 @@ function IncomeCard({ item, profile, ri, onEdit, leaving }) {
 // `flush`: sin margen superior (cuando la sección abre su propia caja).
 // `onFill`: va dentro de un contenedor blanco (escritorio / tablet): las tarjetas de la lista
 // pasan a relleno gris con piezas blancas, como el resto de esas pantallas (capas de DISENO.md).
-export function RecurringIncomes({ profile, ri, capClass = '', onFill = false, flush = false, flash = false }) {
+export function RecurringIncomes({ profile, ri, capClass = '', onFill = false, flush = false, flash = false, box = null }) {
   const { t } = useTranslation()
   const [mode, setMode] = useState(null)        // null | 'new' | id del ingreso en edición
   const [leaving, setLeaving] = useState(null)
@@ -375,7 +375,7 @@ export function RecurringIncomes({ profile, ri, capClass = '', onFill = false, f
   }
 
   return (
-    <section className={`${styles.sec} ${onFill ? styles.onFill : ''} ${flush ? styles.flush : ''} ${flash ? styles.flash : ''}`} data-testid="recurring-incomes" aria-label={t('recurringIncomes.title')}>
+    <section className={`${styles.sec} ${onFill ? styles.onFill : ''} ${flush ? styles.flush : ''} ${flash ? styles.flash : ''} ${box === 'white' ? styles.boxWhite : box === 'gray' ? styles.boxGray : ''}`} data-testid="recurring-incomes" aria-label={t('recurringIncomes.title')}>
       <div className={capClass || styles.cap}>{t('recurringIncomes.title')}</div>
       <p className={styles.sub}>{t('recurringIncomes.subtitle')}</p>
       <div className={styles.list}>
