@@ -288,7 +288,7 @@
       "biweekly": "duas vezes por mês",
       "monthly": "uma vez por mês"
     },
-    "nextPaydayLabel": "Próximo recebimento",
+    "nextPaydayLabel": "Próximo recebimento do período",
     "mobileDescription": "Defina de quanto em quanto tempo você recebe e quanto ganha.",
     "mobile": {
       "today": "Hoje",

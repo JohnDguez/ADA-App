@@ -288,7 +288,7 @@
       "biweekly": "twice a month",
       "monthly": "once a month"
     },
-    "nextPaydayLabel": "Next payday",
+    "nextPaydayLabel": "Next period payday",
     "mobileDescription": "Set how often you get paid and how much you earn.",
     "mobile": {
       "today": "Today",

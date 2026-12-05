@@ -288,7 +288,7 @@
       "biweekly": "dos veces al mes",
       "monthly": "una vez al mes"
     },
-    "nextPaydayLabel": "Próximo cobro",
+    "nextPaydayLabel": "Próximo cobro del periodo",
     "mobileDescription": "Define cada cuánto cobras y cuánto ganas.",
     "mobile": {
       "today": "Hoy",
