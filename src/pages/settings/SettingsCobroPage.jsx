@@ -155,11 +155,15 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
           <div>
             <div className={`${deskStyles.sec} ${deskStyles.secFirst}`}>{t('settingsCobro.frequencyLabel')}</div>
             <div className={dk.freq}>
-              {['weekly', 'biweekly', 'monthly'].map(val => (
-                <button key={val} type="button" aria-pressed={freq === val} onClick={() => handleFreq(val)} className={`${dk.fq} ${freq === val ? dk.fqOn : ''}`}>
-                  <b>{t(`frequency.${val}`)}</b><span>{t(`settingsCobro.freqSub.${val}`)}</span>
-                </button>
-              ))}
+              {['weekly', 'biweekly', 'monthly'].map(val => {
+                const FIcon = FREQ_ICON[val]
+                return (
+                  <button key={val} type="button" aria-pressed={freq === val} onClick={() => handleFreq(val)} className={`${dk.fq} ${freq === val ? dk.fqOn : ''}`}>
+                    <i className={dk.fqIc}><FIcon size={20} /></i>
+                    <b>{t(`frequency.${val}`)}</b><span>{t(`settingsCobro.freqSub.${val}`)}</span>
+                  </button>
+                )
+              })}
             </div>
 
             <div className={`${styles.focusBox} ${flash ? styles.flash : ''}`} data-cobro-focus>
@@ -397,11 +401,15 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
   )
   const freqTiles = (
     <div className={tb.freq} role="group" aria-label={t('settingsCobro.frequencyLabel')}>
-      {['weekly', 'biweekly', 'monthly'].map(val => (
-        <button key={val} type="button" aria-pressed={freq === val} onClick={() => handleFreq(val)} className={`${tb.fq} ${freq === val ? tb.fqOn : ''}`}>
-          <b>{t(`frequency.${val}`)}</b><span>{t(`settingsCobro.freqSub.${val}`)}</span>
-        </button>
-      ))}
+      {['weekly', 'biweekly', 'monthly'].map(val => {
+        const FIcon = FREQ_ICON[val]
+        return (
+          <button key={val} type="button" aria-pressed={freq === val} onClick={() => handleFreq(val)} className={`${tb.fq} ${freq === val ? tb.fqOn : ''}`}>
+            <i className={tb.fqIc}><FIcon size={18} /></i>
+            <b>{t(`frequency.${val}`)}</b><span>{t(`settingsCobro.freqSub.${val}`)}</span>
+          </button>
+        )
+      })}
     </div>
   )
   const dayCtlBlock = (

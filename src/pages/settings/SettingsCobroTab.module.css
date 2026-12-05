@@ -30,6 +30,8 @@
 .fq { flex: 1; min-width: 0; padding: 18px 10px; border: 0; border-radius: 22px; background: var(--desk-chip); color: var(--text); display: flex; flex-direction: column; align-items: center; gap: 3px; }
 .fq b { font-size: 15.5px; font-weight: 600; }
 .fq span { font-size: 12px; color: var(--muted); }
+.fqIc { width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--desk-card); color: var(--text); display: grid; place-items: center; margin-bottom: 0.25rem; }
+.fqOn .fqIc { background: var(--on-color); color: var(--accent); }
 .fqOn { background: var(--accent); color: var(--desk-ink-text); }
 .fqOn span { color: var(--desk-ink-text); opacity: 0.85; }
 .land .freq { gap: 10px; }

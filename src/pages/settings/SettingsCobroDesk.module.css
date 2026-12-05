@@ -6,6 +6,8 @@
 .fq { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 20px 12px; border: 0; border-radius: 22px; background: var(--desk-chip); color: var(--text); }
 .fq b { font-size: 16px; font-weight: 600; }
 .fq span { font-size: 12.5px; color: var(--muted); }
+.fqIc { width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--desk-card); color: var(--text); display: grid; place-items: center; margin-bottom: 0.25rem; }
+.fqOn .fqIc { background: var(--on-color); color: var(--accent); }
 .fqOn { background: var(--accent); color: var(--desk-ink-text); }
 .fqOn span { color: var(--desk-ink-text); opacity: 0.8; }
 .weekdays { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; }
