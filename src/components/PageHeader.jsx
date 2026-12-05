@@ -3,7 +3,8 @@ import i18n from '../i18n'
 import { Bell, Crown, Settings, Sparkles } from 'lucide-react'
 import { useHeaderBackground, HEADER_IMAGES } from '../hooks/useHeaderBackground'
 import styles from './PageHeader.module.css'
-import { holidayGreetingKey } from '../lib/seasonal'
+import { holidayGreetingKey, isChristmasSeason } from '../lib/seasonal'
+import { ChristmasLights } from './ChristmasLights'
 import { SeasonHat } from './SeasonHat'
 import { AvatarImg } from './AvatarImg'
 import { formatBadgeCount } from '../lib/formatBadgeCount'
@@ -31,7 +32,7 @@ function nameFontSize(name) {
   return 13
 }
 
-export function PageHeader({ profile, unreadCount, onOpenNotifs, onGoSettings, onOpenPremium, variant, title, hideAvatar }) {
+export function PageHeader({ profile, unreadCount, onOpenNotifs, onGoSettings, onOpenPremium, variant, title, hideAvatar, lights = false }) {
   const { t, i18n: i18nHook } = useTranslation()
   const initials = (profile?.name || 'U').slice(0, 2).toUpperCase()
 
@@ -49,11 +50,12 @@ export function PageHeader({ profile, unreadCount, onOpenNotifs, onGoSettings, o
     const dateStr = d.charAt(0).toUpperCase() + d.slice(1)
     const hello = greeting(profile?.currency).replace(/[¡!]/g, '').trim()
     return (
-      <div className={styles.homeRoot}>
+      <div className={`${styles.homeRoot} ${lights && isChristmasSeason() ? styles.homeRootLit : ''}`}>
         {mountedKeys.map(key => (
           <img key={key} src={HEADER_IMAGES[key]} alt="" className={styles.homeImg} style={{ opacity: timeOfDay === key ? 1 : 0 }} fetchPriority={timeOfDay === key ? 'high' : 'low'} />
         ))}
         <div className={styles.homeFade} />
+        {lights && <ChristmasLights className={styles.homeLights} />}
         <div className={styles.homeRow}>
           <div className={styles.homeText}>
             <div className={styles.homeDate}>{dateStr}</div>

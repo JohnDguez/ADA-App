@@ -1,5 +1,5 @@
 /* Gorro de Santa (v0.9.1095): se ancla al contenedor del avatar y se sale un poco por arriba. */
-.hat { position: absolute; width: 112%; left: calc(0% + 3px); top: -40%; pointer-events: none; z-index: 2; }
+.hat { position: absolute; width: 112%; left: calc(0% + 6px); top: -40%; pointer-events: none; z-index: 2; }
 .h1 { fill: var(--danger); }
 .h2 { fill: color-mix(in srgb, var(--danger) 82%, black); }
 .w { fill: var(--on-color); }

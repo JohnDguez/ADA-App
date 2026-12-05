@@ -470,3 +470,9 @@
   .metTab .tileHero > div { grid-area: track; margin-top: 8px; height: 8px; }
   .metTab .tile:not(.tileHero) .tileLabel { font-weight: 400; color: var(--muted); }
 }
+
+/* Luces de Navidad (v0.9.1095): van dentro del header y solo lo hacen un poco más alto. */
+.lights { position: absolute; top: 12px; left: 28px; width: calc(100% - 56px); z-index: 2; }
+.headLit { min-height: 156px; }
+.tablet .lights { top: 28px; }
+.tablet .headLit { min-height: 176px; }

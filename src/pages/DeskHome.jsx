@@ -12,6 +12,7 @@ import { LunaStrip } from '../components/LunaStrip'
 import { CutNotice } from '../components/CutNotice'
 import { SeasonCard } from '../components/SeasonCard'
 import { ChristmasLights } from '../components/ChristmasLights'
+import { isChristmasSeason } from '../lib/seasonal'
 import { AddDropdown, addDropdownHasExtras } from '../components/AddDropdown'
 import { RailSkeleton } from '../components/SkeletonLoader'
 import { useHeaderBackground, HEADER_IMAGES } from '../hooks/useHeaderBackground'
@@ -232,8 +233,8 @@ export function DeskHome({
 
   return (
     <div className={`${styles.root} ${tablet ? styles.tablet : ''}`}>
-      <ChristmasLights />
-      <header className={styles.head}>
+      <header className={`${styles.head} ${isChristmasSeason() ? styles.headLit : ''}`}>
+        <ChristmasLights className={styles.lights} />
         <div className={styles.band} aria-hidden="true">
           {mountedKeys.map(key => (
             <img key={key} src={HEADER_IMAGES[key]} alt="" className={`${styles.bandImg} ${timeOfDay === key ? styles.bandImgOn : ''}`} />

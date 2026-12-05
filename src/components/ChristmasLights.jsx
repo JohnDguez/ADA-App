@@ -1,21 +1,36 @@
+import { useLayoutEffect, useRef, useState } from 'react'
 import { isChristmasSeason } from '../lib/seasonal'
 import s from './ChristmasLights.module.css'
 
-// Hilo de luces arriba de Inicio (v0.9.1095), del 1 dic al 6 ene. Los focos se
-// encienden y apagan despacio por turnos (ciclo de 6 s, sin destellos); con
-// «reducir movimiento» quedan fijos. Decorativo: aria-hidden.
+// Hilo de luces de Inicio (v0.9.1095), del 1 dic al 6 ene. Se dibuja
+// PROCEDURALMENTE al ancho real del contenedor: los focos siempre miden lo
+// mismo y lo que cambia es CUÁNTOS caben (nada se estira). Se enciende y apaga
+// despacio por turnos (ciclo de 6 s, sin destellos); con «reducir movimiento»
+// queda fijo. Es del header: se coloca con `className` (posición absoluta).
 const COLORS = ['r', 'g', 'a', 'y']
-const N = 14
+const SPACING = 44 // separación objetivo entre focos, px
+const H = 34
 
 export function ChristmasLights({ className = '' }) {
+  const ref = useRef(null)
+  const [w, setW] = useState(0)
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return undefined
+    setW(Math.round(el.clientWidth))
+    if (typeof ResizeObserver === 'undefined') return undefined
+    const ro = new ResizeObserver(([e]) => setW(Math.round(e.contentRect.width)))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
   if (!isChristmasSeason()) return null
-  const W = 700
-  const step = W / N
-  const wire = `M0 4 ${Array.from({ length: N }, (_, k) => `Q${(k + 0.5) * step} ${k % 2 === 0 ? 16 : 10} ${(k + 1) * step} 6`).join(' ')}`
+  const n = Math.max(2, Math.round(w / SPACING))
+  const step = w / n
+  const wire = w ? `M0 4 ${Array.from({ length: n }, (_, k) => `Q${((k + 0.5) * step).toFixed(1)} ${k % 2 === 0 ? 16 : 10} ${((k + 1) * step).toFixed(1)} 6`).join(' ')}` : ''
   return (
-    <svg className={`${s.lights} ${className}`} viewBox={`0 0 ${W} 34`} preserveAspectRatio="none" aria-hidden="true" focusable="false">
-      <path className={s.wire} d={wire} />
-      {Array.from({ length: N - 1 }, (_, i) => {
+    <svg ref={ref} className={`${s.lights} ${className}`} width={w || undefined} height={H} viewBox={`0 0 ${w || 1} ${H}`} aria-hidden="true" focusable="false">
+      {w > 0 && <path className={s.wire} d={wire} />}
+      {w > 0 && Array.from({ length: n - 1 }, (_, i) => {
         const k = i + 1
         const x = k * step
         const y = 7 + (k % 2 === 0 ? 5 : 0)

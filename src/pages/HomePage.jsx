@@ -15,7 +15,6 @@ import { EmptyState } from '../components/EmptyState'
 import { TipCard } from '../components/TipCard'
 import { AnnouncementBanner } from '../components/Announcement'
 import { SeasonCard } from '../components/SeasonCard'
-import { ChristmasLights } from '../components/ChristmasLights'
 import { HalfRing } from '../components/HalfRing'
 import { LunaStrip } from '../components/LunaStrip'
 import { CutNotice } from '../components/CutNotice'
@@ -378,7 +377,6 @@ export function HomePage({ payments, dataLoading = false, profile, spaceSwitcher
 
   return (
     <div className={styles.pageRoot}>
-      <div className={styles.lightsWrap}><ChristmasLights /></div>
       {/* Oculto desde 768px (HomePage.module.css) — desde ahí, NavRail.jsx
           ya cubre foto de perfil, saludo, notificaciones y configuración
           (Regla 43/44); mostrar PageHeader también sería duplicar esa
@@ -393,6 +391,7 @@ export function HomePage({ payments, dataLoading = false, profile, spaceSwitcher
           onGoSettings={onGoSettings}
           onOpenPremium={onOpenPremium}
           variant="home"
+          lights
         />
       </div>
 
