@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { useEffect, useRef, useState } from 'react'
 import { Bell, Settings, Crown, ChevronRight, PanelLeftClose, UserRound, UsersRound, Plus, Pin, MoreVertical } from 'lucide-react'
 import { NAV_ITEMS } from '../lib/constants'
+import { SeasonHat } from './SeasonHat'
 import { AvatarImg } from './AvatarImg'
 import { getSpaceItems } from './RailSpaceSwitcher'
 import { usePresence } from '../lib/usePresence'
@@ -107,6 +108,7 @@ export function NavRail({ active, onChange, profile, unreadCount, onOpenNotifs, 
             fallback={<span className={`${styles.avatarFallback} ${profile?.is_premium ? styles.avatarPremium : ''}`}>{initials}</span>}
           />
           {profile?.is_premium && <span className={styles.crown}><Crown size={10} fill="currentColor" /></span>}
+          <SeasonHat />
         </button>
       </aside>
 
@@ -172,6 +174,7 @@ export function NavRail({ active, onChange, profile, unreadCount, onOpenNotifs, 
                     className={`${styles.avatar} ${profile?.is_premium ? styles.avatarPremium : ''}`}
                     fallback={<span className={`${styles.avatarFallback} ${profile?.is_premium ? styles.avatarPremium : ''}`}>{initials}</span>}
                   />
+                  <SeasonHat />
                 </span>
                 <span className={styles.meText}>
                   <b>{profile?.name || ''}</b>

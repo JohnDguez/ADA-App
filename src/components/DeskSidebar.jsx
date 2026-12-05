@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { Bell, Settings, UserRound, Crown, UsersRound, Plus, Sun, Moon, Monitor, PanelLeftClose, PanelLeftOpen } from 'lucide-react'
 import { NAV_ITEMS } from '../lib/constants'
 import { useRailExpanded } from '../hooks/useRailExpanded'
+import { SeasonHat } from './SeasonHat'
 import { AvatarImg } from './AvatarImg'
 import { SidebarPromos } from './AppPromo'
 import { getSpaceItems } from './RailSpaceSwitcher'
@@ -112,6 +113,7 @@ export function DeskSidebar({ active, onChange, profile, unreadCount, onOpenNoti
               fallback={<span className={`${styles.avatarFallback} ${profile?.is_premium ? styles.avatarPremium : ''}`}>{initials}</span>}
             />
             {profile?.is_premium && <span className={styles.crown}><Crown size={8} fill="currentColor" /></span>}
+            <SeasonHat />
           </span>
           {open && (
             <span className={styles.meText}>

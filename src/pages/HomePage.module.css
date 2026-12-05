@@ -347,3 +347,7 @@
 .mobPeriod { padding-top: 12px; }
 .mobPeriod > :first-child { padding: 0 14px; }
 .mobPromo { padding: 0 14px; }
+
+/* Luces de Navidad (v0.9.1095): solo móvil; tablet y escritorio las llevan en DeskHome. */
+.lightsWrap { display: block; }
+@media (min-width: 768px) { .lightsWrap { display: none; } }

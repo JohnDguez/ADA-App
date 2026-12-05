@@ -1,0 +1,12 @@
+/* Luces de Navidad (v0.9.1095). Solo tokens; encendido suave por turnos (R53: sin saltos). */
+.lights { display: block; width: 100%; height: 2.125rem; flex: none; pointer-events: none; }
+.wire { fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-linecap: round; }
+.cap { fill: var(--muted); }
+.bulb { animation: lightGlow 6s ease-in-out infinite; }
+.alt { animation-delay: -3s; }
+.r { fill: var(--danger); }
+.g { fill: var(--paid); }
+.a { fill: var(--accent); }
+.y { fill: var(--premium-gold); }
+@keyframes lightGlow { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .bulb { animation: none; } }

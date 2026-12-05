@@ -3,6 +3,8 @@ import i18n from '../i18n'
 import { Bell, Crown, Settings, Sparkles } from 'lucide-react'
 import { useHeaderBackground, HEADER_IMAGES } from '../hooks/useHeaderBackground'
 import styles from './PageHeader.module.css'
+import { holidayGreetingKey } from '../lib/seasonal'
+import { SeasonHat } from './SeasonHat'
 import { AvatarImg } from './AvatarImg'
 import { formatBadgeCount } from '../lib/formatBadgeCount'
 
@@ -11,7 +13,10 @@ import { formatBadgeCount } from '../lib/formatBadgeCount'
 // src/i18n/index.js), consistente con el resto de la app.
 // Exportada (adaptación tablet/desktop): NavRail.jsx la reutiliza para el
 // saludo del bloque de perfil expandido — mismo texto, una sola fuente.
-export function greeting() {
+export function greeting(currency = null) {
+  // Festividad de hoy (v0.9.1095): reemplaza el saludo por hora solo ese día.
+  const holiday = holidayGreetingKey(new Date(), currency)
+  if (holiday) return i18n.t(`seasonal.greeting.${holiday}`)
   const h = new Date().getHours()
   if (h < 12) return i18n.t('pageHeader.greetingMorning')
   if (h < 19) return i18n.t('pageHeader.greetingAfternoon')
@@ -42,7 +47,7 @@ export function PageHeader({ profile, unreadCount, onOpenNotifs, onGoSettings, o
     const firstName = (profile?.name || '').trim().split(/\s+/)[0]
     const d = new Date().toLocaleDateString(i18nHook.language, { weekday: 'long', day: 'numeric', month: 'long', ...(profile?.timezone ? { timeZone: profile.timezone } : {}) })
     const dateStr = d.charAt(0).toUpperCase() + d.slice(1)
-    const hello = greeting().replace(/[¡!]/g, '').trim()
+    const hello = greeting(profile?.currency).replace(/[¡!]/g, '').trim()
     return (
       <div className={styles.homeRoot}>
         {mountedKeys.map(key => (
@@ -79,6 +84,7 @@ export function PageHeader({ profile, unreadCount, onOpenNotifs, onGoSettings, o
                   fallback={<div className={`${styles.homeAvatarFallback} ${profile?.is_premium ? styles.photoBorderPremium : ''}`}>{initials}</div>}
                 />
                 {profile?.is_premium && <div className={styles.premiumBadge}><Crown size={11} fill="currentColor" /></div>}
+                <SeasonHat />
               </div>
             </button>
             )}
@@ -140,9 +146,10 @@ export function PageHeader({ profile, unreadCount, onOpenNotifs, onGoSettings, o
                 <Crown size={11} fill="currentColor" />
               </div>
             )}
+            <SeasonHat />
           </div>
           <div className={styles.textCol}>
-            <div className={styles.greetingText}>{greeting()}</div>
+            <div className={styles.greetingText}>{greeting(profile?.currency)}</div>
             <div className={styles.nameText} style={{ fontSize: nameFontSize(profile?.name) }}>
               {profile?.name || ''}
             </div>

@@ -3349,5 +3349,33 @@
       "saveFail": "Couldn't save the income. Try again."
     },
     "weekendDays": "If a payment lands on a weekend, it is shifted according to what you choose."
+  },
+  "seasonal": {
+    "greeting": {
+      "fiestas": "Happy holidays!",
+      "nochebuena": "Merry Christmas Eve!",
+      "navidad": "Merry Christmas!",
+      "finAnio": "Happy New Year's Eve!",
+      "anioNuevo": "Happy New Year!",
+      "reyes": "Happy Three Kings Day!",
+      "amor": "Happy Valentine's Day!",
+      "semanaSanta": "Happy Holy Week",
+      "nino": "Happy Children's Day!",
+      "viva": "Viva México!",
+      "halloween": "Happy Halloween!",
+      "muertos": "Happy Day of the Dead"
+    },
+    "card": {
+      "title": "Christmas is coming",
+      "text": "Log your holiday expenses so they don't catch you off guard.",
+      "chipGifts": "Gifts",
+      "chipDinner": "Dinner",
+      "chipTrip": "Trip",
+      "chipOther": "Other",
+      "nameGifts": "Gifts",
+      "nameDinner": "Christmas Eve dinner",
+      "nameTrip": "Trip",
+      "dismiss": "Dismiss reminder"
+    }
   }
 }

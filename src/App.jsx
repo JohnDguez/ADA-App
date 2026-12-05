@@ -1931,6 +1931,7 @@ export default function App() {
       {tab === 'home' && (
         <HomePage
           onUpdateProfile={updateProfile}
+          onAddPrefilled={openAddPrefilled}
           payments={visiblePayments}
           dataLoading={paymentsLoading}
           profile={effectiveProfile}

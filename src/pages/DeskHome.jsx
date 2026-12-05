@@ -10,6 +10,8 @@ import { EmptyState } from '../components/EmptyState'
 import { TipCard } from '../components/TipCard'
 import { LunaStrip } from '../components/LunaStrip'
 import { CutNotice } from '../components/CutNotice'
+import { SeasonCard } from '../components/SeasonCard'
+import { ChristmasLights } from '../components/ChristmasLights'
 import { AddDropdown, addDropdownHasExtras } from '../components/AddDropdown'
 import { RailSkeleton } from '../components/SkeletonLoader'
 import { useHeaderBackground, HEADER_IMAGES } from '../hooks/useHeaderBackground'
@@ -43,7 +45,7 @@ function splitMoney(str) {
 export function DeskHome({
   profile, dataLoading, activeSpaceId, spaceMembers, sharedSpaces, spacePermissions, derived, lunaState, handlers,
   cutsInPeriod, cutPeriodKey, paymentMethodsList, periodRangeLabel, nextRangeLabel, afterRangeLabel, afterStartsInDays, slideClass, spaceJustChanged,
-  onOpenPremium, onSpaceReady, onAdd, onImport, onStartAdd, onGoTab, onGoSettingsSection, onMarkUnpaid, onViewSource,
+  onOpenPremium, onSpaceReady, onAdd, onImport, onStartAdd, onGoTab, onGoSettingsSection, onAddPrefilled, onMarkUnpaid, onViewSource,
   tablet = false, periodDayNumber, periodDayTotal, nextStartsInDays, onUpdateProfile,
 }) {
   const { t, i18n } = useTranslation()
@@ -230,6 +232,7 @@ export function DeskHome({
 
   return (
     <div className={`${styles.root} ${tablet ? styles.tablet : ''}`}>
+      <ChristmasLights />
       <header className={styles.head}>
         <div className={styles.band} aria-hidden="true">
           {mountedKeys.map(key => (
@@ -238,7 +241,7 @@ export function DeskHome({
         </div>
         <div className={styles.headText}>
           <div className={styles.date}>{dateStr}{tablet && <> · <SpaceIcon size={14} aria-hidden="true" className={styles.dateIcon} />{spaceName}</>}</div>
-          <h1 className={styles.hello}>{greeting().replace(/[¡!]/g, '').trim()}{firstName ? `, ${firstName}` : ''}</h1>
+          <h1 className={styles.hello}>{greeting(profile?.currency).replace(/[¡!]/g, '').trim()}{firstName ? `, ${firstName}` : ''}</h1>
         </div>
         {tablet ? (
           <div className={styles.lunaPeek}><LunaStrip variant="peek" lunaState={lunaState} loading={dataLoading} onTap={goToList} /></div>
@@ -294,6 +297,7 @@ export function DeskHome({
                           <PaidCollapse payments={pagadosEstePeriodo} expanded={paidExpanded} onToggle={() => setPaidExpanded(v => !v)} onMarkUnpaid={onMarkUnpaid} onViewSource={onViewSource} spaceMembers={spaceMembers} paymentMethodsList={paymentMethodsList} />
                         </div>
                       )}
+                      {!activeSpaceId && <SeasonCard onAddPrefilled={onAddPrefilled} />}
                       <CutNotice cuts={cutsInPeriod} periodKey={cutPeriodKey} onOpen={() => onGoSettingsSection?.('cards')} />
                       {dataLoading ? <RailSkeleton count={3} /> : (
                         <>

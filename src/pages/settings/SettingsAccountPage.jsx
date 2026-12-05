@@ -1,3 +1,4 @@
+import { SeasonHat } from '../../components/SeasonHat'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { supabase } from '../../lib/supabase'
@@ -216,7 +217,10 @@ export function SettingsAccountPage({ onChangePhoto, uploadingAvatar, profile, u
     <SettingsSubLayout title={t('settingsAccount.title')} description={t('settingsAccount.description')}
       icon={UserCircle} onBack={onBack} slideClass={slideClass}>
       <section className={`${kit.hero} ${dk.who}`}>
-        <div className={dk.avatar}><AvatarImg src={profile.avatar_url} className={dk.img} fallback={<div className={dk.avatarFb}>{initial}</div>} /></div>
+        <span className={dk.avatarHat}>
+          <div className={dk.avatar}><AvatarImg src={profile.avatar_url} className={dk.img} fallback={<div className={dk.avatarFb}>{initial}</div>} /></div>
+          <SeasonHat />
+        </span>
         <div className={kit.heroText}>
           {profile.is_premium
             ? <em className={dk.badge}><Crown size={12} weight="fill" />{t('settingsPage.premiumBadge')}</em>

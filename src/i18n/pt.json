@@ -3349,5 +3349,33 @@
       "saveFail": "Não foi possível salvar a receita. Tente de novo."
     },
     "weekendDays": "Se um recebimento cair no fim de semana, ele é ajustado conforme a sua escolha."
+  },
+  "seasonal": {
+    "greeting": {
+      "fiestas": "Boas festas!",
+      "nochebuena": "Feliz Véspera de Natal!",
+      "navidad": "Feliz Natal!",
+      "finAnio": "Feliz Réveillon!",
+      "anioNuevo": "Feliz Ano Novo!",
+      "reyes": "Feliz Dia de Reis!",
+      "amor": "Feliz Dia dos Namorados!",
+      "semanaSanta": "Feliz Semana Santa",
+      "nino": "Feliz Dia da Criança!",
+      "viva": "Viva o México!",
+      "halloween": "Feliz Halloween!",
+      "muertos": "Feliz Dia dos Mortos"
+    },
+    "card": {
+      "title": "O Natal está chegando",
+      "text": "Anote seus gastos das festas para não ser pego de surpresa.",
+      "chipGifts": "Presentes",
+      "chipDinner": "Ceia",
+      "chipTrip": "Viagem",
+      "chipOther": "Outro",
+      "nameGifts": "Presentes",
+      "nameDinner": "Ceia de Natal",
+      "nameTrip": "Viagem",
+      "dismiss": "Fechar lembrete"
+    }
   }
 }

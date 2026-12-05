@@ -47,3 +47,6 @@
   .tab .item { padding: 6px 8px; font-size: 13.5px; }
   .tab .item i { width: 28px; height: 28px; border-radius: 9px; }
 }
+
+/* Contenedor del avatar (gorro de temporada, v0.9.1095) */
+.avatarWrap { position: relative; flex: none; display: block; }

@@ -3349,5 +3349,33 @@
       "saveFail": "No se pudo guardar el ingreso. Inténtalo de nuevo."
     },
     "weekendDays": "Si un cobro cae en fin de semana, se recorre según lo que elijas."
+  },
+  "seasonal": {
+    "greeting": {
+      "fiestas": "¡Felices fiestas!",
+      "nochebuena": "¡Feliz Nochebuena!",
+      "navidad": "¡Feliz Navidad!",
+      "finAnio": "¡Feliz fin de año!",
+      "anioNuevo": "¡Feliz año nuevo!",
+      "reyes": "¡Feliz Día de Reyes!",
+      "amor": "¡Feliz día del amor y la amistad!",
+      "semanaSanta": "Feliz Semana Santa",
+      "nino": "¡Feliz día del niño!",
+      "viva": "¡Viva México!",
+      "halloween": "¡Feliz Halloween!",
+      "muertos": "Feliz Día de Muertos"
+    },
+    "card": {
+      "title": "Se acerca la Navidad",
+      "text": "Anota tus gastos de las fiestas para que no te sorprendan.",
+      "chipGifts": "Regalos",
+      "chipDinner": "Cena",
+      "chipTrip": "Viaje",
+      "chipOther": "Otro",
+      "nameGifts": "Regalos",
+      "nameDinner": "Cena de Nochebuena",
+      "nameTrip": "Viaje",
+      "dismiss": "Cerrar recordatorio"
+    }
   }
 }

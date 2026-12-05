@@ -25,3 +25,6 @@
 .planRow b { font-size: 0.9375rem; font-weight: 600; color: var(--text); }
 .planRow span { font-size: 0.78125rem; color: var(--muted); }
 .planIco { background: var(--premium-gold); color: var(--premium-gold-text); }
+
+/* Contenedor del avatar (gorro de temporada, v0.9.1095): el .avatar recorta, el gorro no */
+.avatarHat { position: relative; flex: none; display: block; width: 60px; height: 60px; }

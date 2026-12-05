@@ -1,0 +1,12 @@
+/* Tarjeta «Se acerca la Navidad» (v0.9.1095). Tres capas: tarjeta blanca → fichas/controles --desk-chip. R64/R70/R53. */
+.card { display: flex; flex-direction: column; gap: 0.75rem; padding: clamp(0.875rem, 4vw, 1.125rem); border-radius: 1.5rem; background: var(--desk-card); box-shadow: var(--desk-shadow); margin-bottom: 0.75rem; }
+.top { display: flex; align-items: flex-start; gap: 0.75rem; }
+.fi { width: 2.75rem; height: 2.75rem; border-radius: 0.875rem; background: var(--desk-chip); color: var(--danger); display: grid; place-items: center; flex: none; }
+.tx { flex: 1; min-width: 0; }
+.tx b { display: block; font-family: var(--font-display); font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; color: var(--text); }
+.tx span { display: block; margin-top: 0.125rem; font-size: 0.8125rem; line-height: 1.4; color: var(--muted); }
+.x { width: 2rem; height: 2rem; border-radius: 50%; border: 0; padding: 0; background: var(--desk-chip); color: var(--text); display: grid; place-items: center; flex: none; cursor: pointer; transition: filter 0.2s; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip { height: 2.25rem; padding: 0 0.875rem; border-radius: 99px; border: 0; background: var(--desk-chip); color: var(--text); font: inherit; font-size: 0.8125rem; font-weight: 600; cursor: pointer; transition: filter 0.2s; }
+.chip:active, .x:active { filter: brightness(0.9); }
+@media (hover: hover) and (pointer: fine) { .chip:hover, .x:hover { background: var(--desk-hair); } }

@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { Crown, User, Tag, Calendar, Bell, SunMoon, HelpCircle, Sparkles, Users, MessageCircle, Download, Upload, CreditCard, Languages, LogOut } from 'lucide-react'
 import { AvatarImg } from '../components/AvatarImg'
+import { SeasonHat } from '../components/SeasonHat'
 import { DeskSettingsContext } from '../components/DeskSettingsContext'
 import { useHeaderBackground, HEADER_IMAGES } from '../hooks/useHeaderBackground'
 import home from './DeskHome.module.css'
@@ -45,8 +46,11 @@ export function DeskSettings({ d, tablet = false }) {
         </div>
         <div className={home.actions}>
           <div className={styles.profile}>
-            <AvatarImg src={profile.avatar_url} alt={t('buttons.profilePhoto')} className={styles.avatar}
-              fallback={<span className={styles.avatarFallback}>{initials}</span>} />
+            <span className={styles.avatarWrap}>
+              <AvatarImg src={profile.avatar_url} alt={t('buttons.profilePhoto')} className={styles.avatar}
+                fallback={<span className={styles.avatarFallback}>{initials}</span>} />
+              <SeasonHat />
+            </span>
             <div className={styles.who}><b>{profile.name}</b><span>{user?.email}</span></div>
             {profile.is_premium && <em className={styles.badge}><Crown size={11} fill="currentColor" />{t('settingsPage.premiumBadge')}</em>}
           </div>

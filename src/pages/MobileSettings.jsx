@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Camera, Crown, User, Tag, Calendar, Bell, SunMoon, HelpCircle, Sparkles, Users, MessageCircle, Download, Upload, CreditCard, Languages, LogOut, ChevronRight } from 'lucide-react'
+import { SeasonHat } from '../components/SeasonHat'
 import { PageHeader } from '../components/PageHeader'
 import { AvatarImg } from '../components/AvatarImg'
 import styles from './MobileSettings.module.css'
@@ -45,6 +46,7 @@ export function MobileSettings({
             <AvatarImg src={profile.avatar_url} alt={t('buttons.profilePhoto')}
               className={`${styles.avatar} ${profile.is_premium ? styles.avatarPremium : ''}`}
               fallback={<div className={`${styles.avatar} ${styles.avatarInitials} ${profile.is_premium ? styles.avatarPremium : ''}`}>{initials}</div>} />
+            <SeasonHat />
             <button type="button" className={styles.camera} onClick={onChangePhoto} aria-label={t('buttons.profilePhoto')}>
               {uploadingAvatar ? <span className={styles.spinner} /> : <Camera size={14} />}
             </button>

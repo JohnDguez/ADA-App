@@ -1,3 +1,4 @@
+import { SeasonHat } from '../components/SeasonHat'
 import { useTranslation } from 'react-i18next'
 import { Camera, Crown, User, Tag, Calendar, Bell, SunMoon, HelpCircle, Sparkles, Users, MessageCircle, Download, Upload, CreditCard, Languages, LogOut, ChevronRight } from 'lucide-react'
 import { AvatarImg } from '../components/AvatarImg'
@@ -47,6 +48,7 @@ export function TabSettings({ d }) {
             <div className={`${m.avatarWrap} ${styles.avatarWrap}`}>
               <AvatarImg src={profile.avatar_url} alt={t('buttons.profilePhoto')} className={desk.avatar}
                 fallback={<span className={desk.avatarFallback}>{initials}</span>} />
+              <SeasonHat />
               <button type="button" className={`${m.camera} ${styles.camera}`} onClick={onChangePhoto} aria-label={t('buttons.profilePhoto')}>
                 {uploadingAvatar ? <span className={m.spinner} /> : <Camera size={12} />}
               </button>
