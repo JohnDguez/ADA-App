@@ -73,13 +73,16 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
   const amountRef = useRef(null)
   // «Cámbialo en Ajustes» (ventana «Mover este cobro»): baja hasta la sección del día de cobro y la resalta un momento.
   const [flash, setFlash] = useState(false)
+  const [flashRi, setFlashRi] = useState(false)
   useEffect(() => {
-    if (!consumeCobroFocus()) return undefined
+    const target = consumeCobroFocus()
+    if (!target) return undefined
+    const recurring = target === 'recurring'
     const t1 = setTimeout(() => {
-      document.querySelector('[data-cobro-focus]')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-      setFlash(true)
+      document.querySelector(recurring ? '[data-testid="recurring-incomes"]' : '[data-cobro-focus]')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      if (recurring) setFlashRi(true); else setFlash(true)
     }, 450)
-    const t2 = setTimeout(() => setFlash(false), 3200)
+    const t2 = setTimeout(() => { setFlash(false); setFlashRi(false) }, 3200)
     return () => { clearTimeout(t1); clearTimeout(t2) }
   }, [])
   const salaryDirty = !!profile.salary_enabled && (parseFloat(salaryAmount) || 0) !== Number(profile.salary_amount || 0)
@@ -226,7 +229,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
                 </Collapse>
               )}
             </div>
-            {recurringIncomes?.available && <RecurringIncomes profile={profile} ri={recurringIncomes} capClass={deskStyles.sec} onFill />}
+            {recurringIncomes?.available && <RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={deskStyles.sec} onFill />}
           </div>
 
           <div className={dk.side}>
@@ -355,7 +358,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
           </Collapse>
         </div>
 
-        {recurringIncomes?.available && <RecurringIncomes profile={profile} ri={recurringIncomes} capClass={mb.cap} />}
+        {recurringIncomes?.available && <RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={mb.cap} />}
 
         <div className={mb.card} style={{ '--i': 7 }}>
           <button type="button" className={mb.curRow} onClick={() => setCurrencyOpen(true)}>
@@ -501,7 +504,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
             </div>
             <div className={tb.cap}>{t('settingsCobro.incomeSection')}</div>
             {incomeCard}
-            {recurringIncomes?.available && <RecurringIncomes profile={profile} ri={recurringIncomes} capClass={tb.cap} onFill />}
+            {recurringIncomes?.available && <RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={tb.cap} onFill />}
             <div className={tb.gap} />
             {currencyCard}
           </div>
@@ -536,7 +539,7 @@ export function SettingsCobroPage({ profile, onUpdate, onBack, slideClass, recur
           <div className={tb.box}><div className={tb.boxCap}>{t('settingsCobro.incomeSection')}</div>{incomeCard}</div>
           <div className={tb.box}><div className={tb.boxCap}>{t('settingsCobro.currencySection')}</div>{currencyCard}</div>
         </div>
-        {recurringIncomes?.available && <div className={tb.box}><RecurringIncomes profile={profile} ri={recurringIncomes} capClass={tb.boxCap} onFill flush /></div>}
+        {recurringIncomes?.available && <div className={tb.box}><RecurringIncomes flash={flashRi} profile={profile} ri={recurringIncomes} capClass={tb.boxCap} onFill flush /></div>}
       </div>
       {sheet}
     </div>
